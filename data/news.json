@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T16:04:56Z",
- "hash": "a8271d3cfe64d024f5f70454c91ae81878ad1f1a8fb0ecb1927566c07899060d",
+ "updated": "2026-12-06T16:15:02Z",
+ "hash": "6d2a9db90b754b8d19075e52c26a6b3015497dcb24ad3fce45822b44abce98f6",
  "sources": [
   {
    "name": "CISA",
@@ -92,7 +92,10 @@
    "published": "2026-12-06T09:06:57Z",
    "cves": [
     "CVE-2026-21413"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
   },
   {
    "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
@@ -216,7 +219,10 @@
    "source": "Cisco",
    "kind": "advisory",
    "published": "2026-12-04T21:28:40Z",
-   "cves": []
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
@@ -265,7 +271,10 @@
     "CVE-2026-76416",
     "CVE-2026-76417",
     "CVE-2026-76421"
-   ]
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -383,7 +392,10 @@
     "CVE-2026-80325",
     "CVE-2026-80326",
     "CVE-2026-139934"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -554,7 +566,10 @@
     "CVE-2026-105482",
     "CVE-2026-105483",
     "CVE-2026-106069"
-   ]
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
@@ -568,7 +583,10 @@
     "CVE-2026-123007",
     "CVE-2026-123633",
     "CVE-2026-123634"
-   ]
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
@@ -586,7 +604,10 @@
    "published": "2026-12-03T16:00:00Z",
    "cves": [
     "CVE-2026-69515"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
@@ -596,7 +617,10 @@
    "published": "2026-12-03T16:00:00Z",
    "cves": [
     "CVE-2026-133300"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
@@ -606,7 +630,10 @@
    "published": "2026-12-03T16:00:00Z",
    "cves": [
     "CVE-2026-118743"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
@@ -616,7 +643,10 @@
    "published": "2026-12-03T16:00:00Z",
    "cves": [
     "CVE-2026-139934"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
@@ -626,7 +656,10 @@
    "published": "2026-12-03T13:30:20Z",
    "cves": [
     "CVE-2026-20362"
-   ]
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -636,7 +669,10 @@
    "published": "2026-12-03T12:00:00Z",
    "cves": [
     "CVE-2026-87887"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
@@ -670,7 +706,10 @@
    "published": "2026-12-02T19:47:23Z",
    "cves": [
     "CVE-2026-114938"
-   ]
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
@@ -688,7 +727,10 @@
    "published": "2026-12-02T16:00:00Z",
    "cves": [
     "CVE-2026-112732"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -704,7 +746,10 @@
    "source": "CISA",
    "kind": "advisory",
    "published": "2026-12-02T12:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
@@ -722,7 +767,10 @@
    "published": "2026-12-01T22:30:00Z",
    "cves": [
     "CVE-2026-114938"
-   ]
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
@@ -732,7 +780,10 @@
    "published": "2026-12-01T16:11:16Z",
    "cves": [
     "CVE-2026-126714"
-   ]
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
@@ -752,7 +803,10 @@
     "CVE-2026-128050",
     "CVE-2026-128061",
     "CVE-2026-128062"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "OFFIS DCMTK (DICOM Toolkit)",
@@ -763,7 +817,10 @@
    "cves": [
     "CVE-2026-125130",
     "CVE-2026-126500"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "WAGO OS Linux",
@@ -774,7 +831,10 @@
    "cves": [
     "CVE-2026-80466",
     "CVE-2026-88850"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
@@ -793,7 +853,10 @@
    "cves": [
     "CVE-2026-61500",
     "CVE-2026-125160"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
@@ -801,7 +864,10 @@
    "source": "CISA",
    "kind": "advisory",
    "published": "2026-11-30T12:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
@@ -811,7 +877,10 @@
    "published": "2026-11-27T09:10:39Z",
    "cves": [
     "CVE-2026-62840"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
   },
   {
    "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
@@ -821,7 +890,10 @@
    "published": "2026-11-25T18:29:45Z",
    "cves": [
     "CVE-2026-20293"
-   ]
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -836,7 +908,10 @@
     "CVE-2026-103406",
     "CVE-2026-133275",
     "CVE-2026-133303"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
@@ -844,7 +919,10 @@
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-24T23:10:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
@@ -855,7 +933,10 @@
    "cves": [
     "CVE-2026-123633",
     "CVE-2026-123007"
-   ]
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "PAN-SA-2026-0005 Informational Bulletin: Precautionary Fixes for Non-Exploitable OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
@@ -863,7 +944,10 @@
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-24T19:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-69291 Windows Volume Manager Extension Driver Remote Code Execution Vulnerability",
@@ -873,7 +957,10 @@
    "published": "2026-11-23T16:00:00Z",
    "cves": [
     "CVE-2026-69291"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
   },
   {
    "title": "CVE-2026-78462 Visual Studio Code Security Feature Bypass Vulnerability",
@@ -883,7 +970,10 @@
    "published": "2026-11-23T16:00:00Z",
    "cves": [
     "CVE-2026-78462"
-   ]
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
   },
   {
    "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
@@ -893,7 +983,10 @@
    "published": "2026-11-23T15:51:28Z",
    "cves": [
     "CVE-2026-76466"
-   ]
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "NGINX vulnerabilities",
@@ -908,7 +1001,11 @@
     "CVE-2026-123634",
     "CVE-2026-113425",
     "CVE-2026-118899"
-   ]
+   ],
+   "rating": "",
+   "cvss": "8.1",
+   "revision": false,
+   "products": []
   },
   {
    "title": "Java4Shell Vulnerability - CVE-2026-114938",
@@ -918,7 +1015,11 @@
    "published": "2026-11-18T07:00:00Z",
    "cves": [
     "CVE-2026-114938"
-   ]
+   ],
+   "rating": "",
+   "cvss": "8.1",
+   "revision": false,
+   "products": []
   },
   {
    "title": "Cisco BroadWorks Out-of-Band Blind XML External Entity Injection Vulnerability",
@@ -928,7 +1029,10 @@
    "published": "2026-11-13T17:38:56Z",
    "cves": [
     "CVE-2026-20320"
-   ]
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability (Severity: MEDIUM)",
@@ -938,17 +1042,23 @@
    "published": "2026-11-11T17:00:00Z",
    "cves": [
     "CVE-2026-0331"
-   ]
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
-   ]
+    "CVE-2026-0325"
+   ],
+   "rating": "Low",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
@@ -958,7 +1068,10 @@
    "published": "2026-11-11T17:00:00Z",
    "cves": [
     "CVE-2026-0329"
-   ]
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing (Severity: LOW)",
@@ -968,17 +1081,23 @@
    "published": "2026-11-11T17:00:00Z",
    "cves": [
     "CVE-2026-0326"
-   ]
+   ],
+   "rating": "Low",
+   "cvss": "",
+   "revision": false
   },
   {
-   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0327"
-   ]
+    "CVE-2026-0330"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)",
@@ -988,7 +1107,10 @@
    "published": "2026-11-11T17:00:00Z",
    "cves": [
     "CVE-2026-0323"
-   ]
+   ],
+   "rating": "Low",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Improper certificate validation in RADIUS protocol",
@@ -996,7 +1118,17 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "7.5",
+   "revision": false,
+   "products": [
+    "FortiSASE Sovereign",
+    "FortiManager",
+    "Fortianalyzer",
+    "FortiManager Cloud",
+    "FortiAnalyzer Cloud"
+   ]
   },
   {
    "title": "Improper neutralization of special elements used in a template engine i",
@@ -1004,7 +1136,14 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "8.4",
+   "revision": false,
+   "products": [
+    "FortiManager",
+    "FortiManager Cloud"
+   ]
   },
   {
    "title": "Improper neutralization of special elements used in an OS command",
@@ -1012,7 +1151,16 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "7.2",
+   "revision": false,
+   "products": [
+    "FortiAnalyzer",
+    "FortiAnalyzer Cloud",
+    "FortiManager",
+    "FortiManager Cloud"
+   ]
   },
   {
    "title": "Improper neutralization of special elements used in an SQL command",
@@ -1020,7 +1168,16 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "8.8",
+   "revision": false,
+   "products": [
+    "FortiAnalyzer",
+    "FortiAnalyzer Cloud",
+    "FortiManager",
+    "FortiManager Cloud"
+   ]
   },
   {
    "title": "Unauthenticated adjacent command execution via HA",
@@ -1028,7 +1185,13 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "9.0",
+   "revision": false,
+   "products": [
+    "FortiOS"
+   ]
   },
   {
    "title": "Numeric truncation error",
@@ -1036,7 +1199,14 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "9.6",
+   "revision": false,
+   "products": [
+    "FortiOS",
+    "FortiSASE"
+   ]
   },
   {
    "title": "SSLVPN Improper Certificate Validation",
@@ -1044,7 +1214,13 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "7.7",
+   "revision": false,
+   "products": [
+    "FortiOS"
+   ]
   },
   {
    "title": "Allocation of resources without limits or throttling in fastapi",
@@ -1052,7 +1228,13 @@
    "source": "Fortinet PSIRT",
    "kind": "advisory",
    "published": "2026-11-10T07:00:00Z",
-   "cves": []
+   "cves": [],
+   "rating": "",
+   "cvss": "7.5",
+   "revision": false,
+   "products": [
+    "FortiAuthenticator"
+   ]
   }
  ],
  "kev": [
@@ -1416,5 +1598,11 @@
    "due_date": "2026-11-24",
    "ransomware": false
   }
- ]
+ ],
+ "last24": {
+  "since": "2026-12-05T16:15:02Z",
+  "kev": [],
+  "advisories": [],
+  "more": 0
+ }
 }

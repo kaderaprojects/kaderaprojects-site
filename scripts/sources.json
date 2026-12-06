@@ -6,7 +6,7 @@
   },
   "feeds": [
     {"name": "CISA", "kind": "advisory", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"},
-    {"name": "Microsoft MSRC", "kind": "advisory", "url": "https://api.msrc.microsoft.com/update-guide/rss"},
+    {"name": "Microsoft MSRC", "kind": "advisory", "url": "https://api.msrc.microsoft.com/update-guide/rss", "skip_title_prefix": ["Chromium"]},
     {"name": "Cisco", "kind": "advisory", "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml"},
     {"name": "Palo Alto Networks", "kind": "advisory", "url": "https://security.paloaltonetworks.com/rss.xml"},
     {"name": "Fortinet PSIRT", "kind": "advisory", "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml"},

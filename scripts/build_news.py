@@ -42,9 +42,9 @@ CVE_RE = re.compile(r"\bCVE-(\d{4})-(\d{4,7})\b", re.IGNORECASE)
 SENTINEL = "https://cvesentinel.com/report/{}"
 
 NEWS_DAYS = 7
-ADVISORY_DAYS = 14
+ADVISORY_DAYS = 30
 KEV_DAYS = 7
-PER_SOURCE = {"news": 12, "advisory": 15}
+PER_SOURCE = {"news": 12, "advisory": 10}
 SHOW = {"news": 40, "advisory": 30}
 
 
@@ -179,9 +179,12 @@ def parse_feed(data):
 def build_items(source, data, now):
     kind = source["kind"]
     window = now - timedelta(days=NEWS_DAYS if kind == "news" else ADVISORY_DAYS)
+    skip = tuple(p.lower() for p in source.get("skip_title_prefix", []))
     items = []
     for raw in parse_feed(data):
         title = clean_text(raw["title"], 220)
+        if skip and title.lower().startswith(skip):
+            continue
         url = safe_url(clean_text(raw["link"], 2000))
         published = parse_date(raw["date"])
         if not title or not url or published is None:
@@ -297,7 +300,7 @@ def render_index(doc, now):
         kev_list = doc["kev"][:8]
 
     news_html = "".join(render_item(i) for i in news) or '<p class="empty">No headlines right now.</p>'
-    adv_html = "".join(render_item(i) for i in advisories) or '<p class="empty">No advisories in the last 14 days.</p>'
+    adv_html = "".join(render_item(i) for i in advisories) or '<p class="empty">No advisories in the last 30 days.</p>'
     kev_html = "".join(render_kev(k) for k in kev_list) or '<li class="empty">Catalog unavailable right now.</li>'
 
     updated = datetime.strptime(doc["updated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ET_ZONE)

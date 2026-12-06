@@ -275,18 +275,25 @@ def render_item(item):
     )
 
 
+def kev_label(entry):
+    vendor, product = entry["vendor"], entry["product"]
+    if product.lower().startswith(vendor.lower()):
+        return product
+    return ("%s %s" % (vendor, product)).strip()
+
+
 def render_kev(entry):
     flag = '<span class="flag">Ransomware use known</span>' if entry["ransomware"] else ""
     due = " &middot; Federal due date %s" % e(fmt_day(entry["due_date"])) if entry["due_date"] else ""
     return (
         '<li class="kev">'
         '<a class="cve" href="%s">%s</a>'
-        '<p class="kev-name"><strong>%s %s</strong></p>'
+        '<p class="kev-name"><strong>%s</strong></p>'
         '<p class="kev-desc">%s</p>'
         '<p class="kev-meta">Added %s%s %s</p></li>'
     ) % (
         e(SENTINEL.format(entry["cve"])), e(entry["cve"]),
-        e(entry["vendor"]), e(entry["product"]), e(entry["name"]),
+        e(kev_label(entry)), e(entry["name"]),
         e(fmt_day(entry["date_added"])), due, flag,
     )
 

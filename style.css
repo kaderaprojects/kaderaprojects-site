@@ -46,7 +46,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* Layout */
 .layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 40px; }
-@media (max-width: 860px) { .layout { grid-template-columns: 1fr; gap: 16px; } }
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; gap: 16px; }
+  .col-side { order: -1; }
+}
 
 .section-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin: 22px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 

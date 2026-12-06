@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T15:36:58Z",
- "hash": "c0ab5de32f4afeca44e16d0f42c8a8d57e70470ed7703ae252bad660ff7214d3",
+ "updated": "2026-12-06T15:38:34Z",
+ "hash": "07f0db07a388e2ad2a7472448ec817bc60d2a80ea68edde3eb926305aa051ad3",
  "sources": [
   {
    "name": "CISA",
@@ -83,56 +83,6 @@
    "kind": "news",
    "published": "2026-12-06T15:13:25Z",
    "cves": []
-  },
-  {
-   "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:18:01Z",
-   "cves": [
-    "CVE-2021-24112"
-   ]
-  },
-  {
-   "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:10:11Z",
-   "cves": [
-    "CVE-2024-21907"
-   ]
-  },
-  {
-   "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:10:05Z",
-   "cves": [
-    "CVE-2024-21626"
-   ]
-  },
-  {
-   "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:07:57Z",
-   "cves": [
-    "CVE-2023-50387"
-   ]
-  },
-  {
-   "title": "CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:07:01Z",
-   "cves": [
-    "CVE-2026-111497"
-   ]
   },
   {
    "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
@@ -731,6 +681,16 @@
    "cves": []
   },
   {
+   "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-02T16:00:00Z",
+   "cves": [
+    "CVE-2026-112732"
+   ]
+  },
+  {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "source": "Krebs on Security",
@@ -844,6 +804,16 @@
    "cves": []
   },
   {
+   "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-11-27T09:10:39Z",
+   "cves": [
+    "CVE-2026-62840"
+   ]
+  },
+  {
    "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20UCS%20and%20UCS-Based%20Appliances%20UEFI%20Shell%20Secure%20Boot%20Bypass%20Vulnerability%26vs_k=1",
    "source": "Cisco",
@@ -894,6 +864,26 @@
    "kind": "advisory",
    "published": "2026-11-24T19:00:00Z",
    "cves": []
+  },
+  {
+   "title": "CVE-2026-69291 Windows Volume Manager Extension Driver Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69291",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-11-23T16:00:00Z",
+   "cves": [
+    "CVE-2026-69291"
+   ]
+  },
+  {
+   "title": "CVE-2026-78462 Visual Studio Code Security Feature Bypass Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78462",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-11-23T16:00:00Z",
+   "cves": [
+    "CVE-2026-78462"
+   ]
   },
   {
    "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
@@ -951,13 +941,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
+    "CVE-2026-0325"
    ]
   },
   {
@@ -981,13 +971,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0327"
+    "CVE-2026-0330"
    ]
   },
   {

@@ -1,53 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TheKader</title>
-    <!-- Security-focused meta hint -->
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TheKader | Cybersecurity news, advisories and exploited vulnerabilities</title>
+<meta name="description" content="Security headlines, vendor advisories and newly exploited vulnerabilities, updated through the day.">
+<link rel="icon" type="image/png" href="/img/favicon-64.png">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-
-<header>
-    <nav>
-        <div class="logo">TheKader</div>
-        <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/posts/welcome.html">Posts</a></li>
-            <li><a href="/privacy.html">Privacy</a></li>
-        </ul>
-    </nav>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/img/mark-96.png" alt="" width="36" height="48"><span>TheKader</span></a>
+    <nav aria-label="Main"><ul><li><a href="/" aria-current="page">News</a></li><li><a href="/posts/welcome.html">Posts</a></li><li><a href="/about.html">About</a></li><li><a href="/security.html">Security</a></li></ul></nav>
+  </div>
 </header>
 
-<img src="TheKader.png" alt="TheKader Logo" class="logo-img">
+<main class="wrap">
+  <div class="dateline">
+    <span>Sunday, December 6, 2026</span>
+    <span>Updated Dec 6, 10:34 AM ET</span>
+  </div>
+  <div class="layout">
+    <section class="col-main" aria-labelledby="latest">
+      <h2 id="latest" class="section-title">Latest security news</h2>
+      <p class="empty">No headlines right now.</p>
+    </section>
+    <aside class="col-side" aria-labelledby="kev">
+      <h2 id="kev" class="section-title">Known exploited, latest</h2>
+      <p class="note">No additions to the CISA catalog in the last 7 days. Most recent entries: Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>.</p>
+      <ul class="kev-list"><li class="empty">Catalog unavailable right now.</li></ul>
+    </aside>
+  </div>
+  <section class="advisories" aria-labelledby="adv">
+    <h2 id="adv" class="section-title">Vendor and government advisories</h2>
+    <div class="adv-grid"><p class="empty">No advisories in the last 14 days.</p></div>
+  </section>
+</main>
 
-<section class="hero">
-    <h1>Welcome to TheKader Blog</h1>
-    <p>This is the first post. I’ll use this space to document projects, learning paths, home lab work, and anything worth sharing as I build.</p>
-
-    <p>Cybersecurity has always been a core part of my work and my curiosity. I enjoy breaking down complex vulnerabilities, testing tools in my home lab, and learning how attackers think so I can build stronger defenses. My goal with this blog is to share what I learn, explain concepts in plain language, and help others strengthen their own security skills.</p>
-
-    <p>Over time, I’ll be posting walkthroughs, security notes, and my thoughts on real-world risks, cloud security, and building a strong cyber mindset.</p>
-</section>
-
-<!-- Security callout removed -->
-
-<section class="posts-section">
-    <h2>Latest Posts</h2>
-
-    <div class="post-card">
-        <a href="posts/welcome.html">
-            <h3>Welcome to the Blog</h3>
-            <p>A quick intro to what this site is about and what comes next.</p>
-        </a>
-    </div>
-</section>
-
-<footer>
-    <p>© 2025 TheKader</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Headlines link to the original publishers. TheKader shows titles, sources and dates only.</p>
+    <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>.</p>
+    <p><a href="/about.html">About</a> &middot; <a href="/security.html">Security</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; 2026 TheKader</p>
+  </div>
 </footer>
-
 </body>
 </html>

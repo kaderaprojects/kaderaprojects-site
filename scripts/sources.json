@@ -1,0 +1,22 @@
+{
+  "kev": {
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "home": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  },
+  "feeds": [
+    {"name": "CISA", "kind": "advisory", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"},
+    {"name": "Microsoft MSRC", "kind": "advisory", "url": "https://api.msrc.microsoft.com/update-guide/rss"},
+    {"name": "Cisco", "kind": "advisory", "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml"},
+    {"name": "Palo Alto Networks", "kind": "advisory", "url": "https://security.paloaltonetworks.com/rss.xml"},
+    {"name": "Fortinet PSIRT", "kind": "advisory", "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml"},
+
+    {"name": "BleepingComputer", "kind": "news", "url": "https://www.bleepingcomputer.com/feed/"},
+    {"name": "The Record", "kind": "news", "url": "https://therecord.media/feed"},
+    {"name": "SecurityWeek", "kind": "news", "url": "https://www.securityweek.com/feed/"},
+    {"name": "Krebs on Security", "kind": "news", "url": "https://krebsonsecurity.com/feed/"},
+    {"name": "The Hacker News", "kind": "news", "url": "https://feeds.feedburner.com/TheHackersNews"},
+    {"name": "Help Net Security", "kind": "news", "url": "https://www.helpnetsecurity.com/feed/"},
+    {"name": "SANS ISC", "kind": "news", "url": "https://isc.sans.edu/rssfeed.xml"}
+  ]
+}

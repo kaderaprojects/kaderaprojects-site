@@ -1,60 +1,51 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Security — TheKader</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security | TheKader</title>
+<meta name="description" content="How TheKader is secured and how to report a security issue.">
+<link rel="icon" type="image/png" href="/img/favicon-64.png">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<header>
-  <nav>
-    <div class="logo">TheKader</div>
-    <ul>
-      <li><a href="/">Home</a></li>
-      <li><a href="/posts/welcome.html">Posts</a></li>
-      <li><a href="/privacy.html">Privacy</a></li>
-    </ul>
-  </nav>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/img/mark-96.png" alt="" width="36" height="48"><span>TheKader</span></a>
+    <nav aria-label="Main"><ul><li><a href="/">News</a></li><li><a href="/posts/welcome.html">Posts</a></li><li><a href="/about.html">About</a></li><li><a href="/security.html" aria-current="page">Security</a></li></ul></nav>
+  </div>
 </header>
 
-<main class="hero">
-  <h1>Security & Responsible Disclosure</h1>
+<main class="wrap prose">
+  <h1>Security</h1>
+  <p class="lede">TheKader is a static site. It has no login, no database, no forms and no scripts.</p>
 
-  <p>This site aims to be transparent about security practices and how to report vulnerabilities.</p>
-
-  <!-- Reporting and acknowledgement section removed per request -->
-
-  <h2>Recommended security headers (server-side)</h2>
-  <p>These are things we recommend enabling on the server for better protection:</p>
+  <h2>Response headers</h2>
+  <p>Every page is served with these headers:</p>
   <ul>
-    <li><strong>Strict-Transport-Security</strong> (HSTS) — enforce HTTPS</li>
-    <li><strong>Content-Security-Policy</strong> (CSP) — restrict allowed sources</li>
-    <li><strong>Referrer-Policy</strong> — limit referrer leakage</li>
-    <li><strong>Permissions-Policy</strong> — disable unused powerful APIs</li>
-    <li><strong>X-Frame-Options</strong> — prevent clickjacking</li>
+    <li><code>Content-Security-Policy</code>: only the site's own styles and images can load, scripts are blocked, and the site cannot be framed.</li>
+    <li><code>Strict-Transport-Security</code>: browsers must use HTTPS.</li>
+    <li><code>X-Content-Type-Options: nosniff</code></li>
+    <li><code>Referrer-Policy: strict-origin-when-cross-origin</code></li>
+    <li><code>Permissions-Policy</code>: camera, microphone, location and similar features are turned off.</li>
   </ul>
 
-  <h2>Automated scans & badges</h2>
-  <p>Consider adding badges from automated scanning tools (Dependabot, Snyk, etc.) to increase trust. Those can be linked from this page.</p>
-  <div class="badges">
-    <a href="#" title="Dependabot report"><img class="badge" src="https://img.shields.io/badge/Dependabot-up_to_date-brightgreen.svg" alt="Dependabot status"></a>
-    <a href="#" title="Snyk report"><img class="badge" src="https://img.shields.io/badge/Snyk-clean-brightgreen.svg" alt="Snyk status"></a>
-    <a href="#" title="CodeQL report"><img class="badge" src="https://img.shields.io/badge/CodeQL-scan_passed-brightgreen.svg" alt="CodeQL status"></a>
-    <p class="small">Badges above are placeholders — replace links with your scanner report URLs.</p>
-  </div>
+  <h2>Feed content</h2>
+  <p>Headlines come from outside feeds, so the build treats them as untrusted. Markup is stripped, all text is escaped, and only web links are kept.</p>
 
-  <h2>PGP / Encryption</h2>
-  <p>We accept encrypted reports. See the <a href="/.well-known/security.txt">security.txt</a> for a link to a PGP public key.</p>
+  <h2>Reporting a security issue</h2>
+  <p>See <a href="/.well-known/security.txt">security.txt</a>.</p>
 
-  <h2>CVE Intelligence</h2>
-  <p>For latest intel on CVE information for vulnerability researchers, check out <a href="https://cvesentinel.com/">CVEIntel</a>.</p>
-
-  <p class="small">Note: Security controls are enforced server-side; this page documents policy and contact info rather than replacing server configuration.</p>
+  <h2>CVE lookups</h2>
+  <p>For details on a specific CVE, use <a href="https://cvesentinel.com/">CVE Sentinel</a>.</p>
 </main>
 
-<footer>
-  <p>© 2025 TheKader — <a href="/">Home</a></p>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Headlines link to the original publishers. TheKader shows titles, sources and dates only.</p>
+    <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>.</p>
+    <p><a href="/about.html">About</a> &middot; <a href="/security.html">Security</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; 2026 TheKader</p>
+  </div>
 </footer>
 </body>
 </html>

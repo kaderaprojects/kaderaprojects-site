@@ -9,6 +9,7 @@ on:
     branches: [main, "claude/**"]
     paths:
       - "scripts/**"
+      - "content/**"
       - ".github/workflows/update-news.yml"
 
 permissions: {}

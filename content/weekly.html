@@ -1,0 +1,29 @@
+<!-- Weekly write-up. Plain HTML only: no scripts, no style attributes, no event handlers.
+     Replace this file each week. The build adds it to the front page as-is. -->
+<p class="weekly-kicker">The week in security</p>
+<h2 class="weekly-title">Week of Nov 29 to Dec 6, 2026</h2>
+<p class="weekly-lede">Most of this week's urgent work is in identity and build systems. Two KEV deadlines land Monday, Dec 7.</p>
+
+<h3>Azure API Management Classic tiers: rotate your secrets</h3>
+<p>Microsoft says <a href="https://cvesentinel.com/report/CVE-2026-139934">CVE-2026-139934</a> let an unauthorized attacker run admin operations on Classic tier APIM instances, including secrets management. Microsoft fixed the platform on Nov 19, but that fix does not invalidate credentials that were already exposed. CISA added it to the KEV catalog on Dec 4 with a federal due date of Dec 7. Source: <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934">Microsoft</a>.</p>
+<p><strong>What to do:</strong> If you run APIM Classic Developer, Basic, Standard or Premium, read the Azure Service Health notice with Tracking ID MZK9-GH0. For exposed instances, rotate the credentials and secrets stored in APIM and the Key Vault secrets APIM references. Then review activity on whatever those secrets unlock. The v2 and Consumption tiers are not affected.</p>
+
+<h3>PingIDM: two exploited flaws, same Monday deadline</h3>
+<p><a href="https://cvesentinel.com/report/CVE-2026-80325">CVE-2026-80325</a> lets an authenticated user run arbitrary scripts on the IDM server through policy object validation. <a href="https://cvesentinel.com/report/CVE-2026-80326">CVE-2026-80326</a> lets a lower-privileged user bypass field-level access controls by copying managed objects. Ping rates both 9.3 (CVSS 4.0). Both went into the KEV catalog on Dec 4, due Dec 7. Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a>.</p>
+<p><strong>What to do:</strong> Find every PingIDM 7.x and 8.x instance. Apply the fixes in Ping's advisory PingIDM-SECADV202607 (<a href="https://support.pingidentity.com/s/article/PingIDM-SECADV202607">support login required</a>). Review which accounts can authenticate to IDM, since both bugs start from a logged-in user.</p>
+
+<h3>TeamCity On-Premises: attackers can pose as build agents</h3>
+<p>JetBrains disclosed <a href="https://cvesentinel.com/report/CVE-2026-136858">CVE-2026-136858</a> on Dec 2. An unauthenticated attacker who can reach the server over HTTP(S) can impersonate an existing build agent, take its builds, read the secrets passed to it and tamper with artifacts. Every on-prem version is affected. Source: <a href="https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/">JetBrains</a>. watchTowr told <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/">SecurityWeek</a> it saw attackers trying to guess build agent IDs against its honeypots about a day later.</p>
+<p><strong>What to do:</strong> Update to 2026.1.7, 2026.2.3 or 2026.3, or install the security patch plugin. Allow <code>/app/agents</code> only from your known agent IPs. Search <code>teamcity-server.log</code> for "of the existing agent, but different authorization token" with a non-empty token. If you find one, rotate the secrets those builds used and treat their artifacts as untrusted.</p>
+
+<h3>Veeam Service Provider Console: August bugs now exploited</h3>
+<p>Canada's Cyber Centre updated its <a href="https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777">advisory</a> on Dec 2 to say <a href="https://cvesentinel.com/report/CVE-2026-58072">CVE-2026-58072</a> and <a href="https://cvesentinel.com/report/CVE-2026-58073">CVE-2026-58073</a> are being exploited in the wild, citing open-source reporting. Veeam's <a href="https://www.veeam.com/kb4893">KB4893</a> rates both critical. One allows an arbitrary file write on the management server that can lead to remote code execution. The other lets an unauthenticated attacker impersonate a managed agent and get its credentials. Veeam's advisory does not yet mark them as exploited.</p>
+<p><strong>What to do:</strong> Confirm every Service Provider Console server is on 9.3.0.35057 or later. If you are an MSP, start here.</p>
+
+<h3>Entra ID: device code phishing that survives a password reset</h3>
+<p><a href="https://www.huntress.com/blog/device-code-phishing-m365-registrations">Huntress</a> reported on Dec 3 that it saw 468 rogue device registrations across 305 organizations in November. Victims approved a device code prompt. The attacker used the tokens to register a Windows device and got a Primary Refresh Token. Huntress says a password reset alone does not remove that access. The device has to be deleted.</p>
+<p><strong>What to do:</strong> Search Entra audit logs for device registrations named <code>MH-</code> followed by 16 hex characters. Delete rogue devices, revoke sessions, then reset credentials. Block device code flow with Conditional Access where you don't need it, and require MFA to register devices.</p>
+
+<h3>Chrome will distrust P-256 CA keys on March 15, 2027</h3>
+<p>Google's Chrome security team <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">announced</a> on Dec 3 that Chrome will stop trusting certificate authority keys that use ECDSA P-256. Sites whose chain leads to one will get a full-page warning.</p>
+<p><strong>What to do:</strong> Check every public certificate chain you own. If any CA in the chain uses a P-256 key, get a replacement from a CA that doesn't, well before March.</p>

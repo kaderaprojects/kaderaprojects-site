@@ -6,11 +6,11 @@
   },
   "feeds": [
     {"name": "CISA", "kind": "advisory", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"},
-    {"name": "Microsoft MSRC", "kind": "advisory", "url": "https://api.msrc.microsoft.com/update-guide/rss", "skip_title_prefix": ["Chromium"],
+    {"name": "Microsoft MSRC", "kind": "advisory", "url": "https://api.msrc.microsoft.com/update-guide/rss", "skip_title_prefix": ["Chromium"], "revision_attr": true,
      "skip_title_regex": "^CVE-\\d{4}-\\d+ [^:]{2,40}: CVE-", "max_cve_age_years": 1},
     {"name": "Cisco", "kind": "advisory", "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml"},
     {"name": "Palo Alto Networks", "kind": "advisory", "url": "https://security.paloaltonetworks.com/rss.xml"},
-    {"name": "Fortinet PSIRT", "kind": "advisory", "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml"},
+    {"name": "Fortinet PSIRT", "kind": "advisory", "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml", "product_regex": "\\bin ((?:Forti[A-Za-z0-9-]+(?: Cloud| Sovereign)?(?:, | and |, and )?)+)", "product_word": "Forti[A-Za-z0-9-]+(?: Cloud| Sovereign)?"},
 
     {"name": "BleepingComputer", "kind": "news", "url": "https://www.bleepingcomputer.com/feed/"},
     {"name": "The Record", "kind": "news", "url": "https://therecord.media/feed"},

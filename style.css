@@ -47,8 +47,12 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* Layout */
 .layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 40px; }
 @media (max-width: 860px) {
-  .layout { grid-template-columns: 1fr; gap: 16px; }
-  .col-side { order: -1; }
+  .layout { display: flex; flex-direction: column; gap: 16px; }
+  .col-main, .col-side { display: contents; }
+  .weekly { order: 1; }
+  .last24 { order: 2; }
+  .news-block { order: 3; }
+  .kev-block { order: 4; }
 }
 
 .section-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin: 22px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
@@ -69,7 +73,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .cve:hover { border-color: var(--accent); }
 
 /* KEV sidebar */
-.col-side .note { color: var(--muted); font-size: 0.85rem; margin: 6px 0 4px; }
+.col-side .note, .last24 .note { color: var(--muted); font-size: 0.85rem; margin: 6px 0 4px; }
 .kev-list { list-style: none; margin: 0; padding: 0; }
 .kev { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .kev .cve { color: var(--kev); }
@@ -101,3 +105,30 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .site-footer p { margin: 4px 0; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--text); }
+
+/* Last 24 hours */
+.last24 { margin: 22px 0 8px; padding: 2px 16px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.last24 .note { color: var(--muted); font-size: 0.85rem; margin: 6px 0 4px; }
+.l24-grid { display: block; }
+.l24-sub { font-size: 0.95rem; margin: 14px 0 4px; color: var(--text); }
+.l24-list { list-style: none; margin: 0; padding: 0; }
+.l24-item { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.l24-item:last-child { border-bottom: 0; }
+.l24-item h3 { font-size: 1rem; line-height: 1.35; margin: 4px 0 6px; }
+.l24-item h3 a { color: var(--text); text-decoration: none; }
+.l24-item h3 a:hover { color: var(--accent); }
+.facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.fact { font-size: 0.78rem; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px; padding: 1px 7px; }
+.fact-hot { color: var(--warn); border-color: var(--kev); }
+.tag-kev { color: var(--kev); border-color: var(--kev); }
+
+/* Weekly write-up */
+.weekly { margin: 22px 0 10px; padding: 18px 22px 8px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; }
+.weekly-kicker { margin: 0; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); font-weight: 700; }
+.weekly-title { font-size: 1.45rem; line-height: 1.25; margin: 4px 0 8px; }
+.weekly-lede { color: var(--muted); margin: 0 0 6px; }
+.weekly h3 { font-size: 1.05rem; margin: 18px 0 6px; padding-top: 14px; border-top: 1px solid var(--line); }
+.weekly p { margin: 0 0 10px; line-height: 1.55; }
+.weekly a { color: var(--accent); }
+.weekly code { font: 0.85em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
+.weekly strong { color: var(--text); }

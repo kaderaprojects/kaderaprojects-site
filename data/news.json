@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-06T15:36:09Z",
- "hash": "05755e9321fab63afb196770470a84903f8f5907eb74a762529829f7c8b39ab6",
+ "updated": "2026-12-06T15:36:58Z",
+ "hash": "c0ab5de32f4afeca44e16d0f42c8a8d57e70470ed7703ae252bad660ff7214d3",
  "sources": [
   {
    "name": "CISA",
    "kind": "advisory",
    "status": "ok",
-   "items": 15
+   "items": 10
   },
   {
    "name": "Microsoft MSRC",
    "kind": "advisory",
    "status": "ok",
-   "items": 15
+   "items": 10
   },
   {
    "name": "Cisco",
    "kind": "advisory",
    "status": "ok",
-   "items": 9
+   "items": 10
   },
   {
    "name": "Palo Alto Networks",
    "kind": "advisory",
    "status": "ok",
-   "items": 4
+   "items": 10
   },
   {
    "name": "Fortinet PSIRT",
    "kind": "advisory",
    "status": "ok",
-   "items": 0
+   "items": 10
   },
   {
    "name": "BleepingComputer",
@@ -85,96 +85,6 @@
    "cves": []
   },
   {
-   "title": "Chromium CVE-2026-91745: Use after free",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:32:02Z",
-   "cves": [
-    "CVE-2026-91745"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-91728: Integer overflow",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:31:54Z",
-   "cves": [
-    "CVE-2026-91728"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-87625: Use after free in V8",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:28:06Z",
-   "cves": [
-    "CVE-2026-87625"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-87612: Type confusion in V8",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:28:00Z",
-   "cves": [
-    "CVE-2026-87612"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-87601: Race condition in V8",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:27:55Z",
-   "cves": [
-    "CVE-2026-87601"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-87587: Use after free in V8",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:27:49Z",
-   "cves": [
-    "CVE-2026-87587"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-87536: Use after free in V8",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:27:43Z",
-   "cves": [
-    "CVE-2026-87536"
-   ]
-  },
-  {
-   "title": "Chromium CVE-2026-87489: Memory corruption in V8",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:27:37Z",
-   "cves": [
-    "CVE-2026-87489"
-   ]
-  },
-  {
-   "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-06T09:24:38Z",
-   "cves": [
-    "CVE-2023-1531"
-   ]
-  },
-  {
    "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
    "source": "Microsoft MSRC",
@@ -185,53 +95,53 @@
    ]
   },
   {
-   "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
+   "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
    "source": "Microsoft MSRC",
    "kind": "advisory",
-   "published": "2026-12-06T09:17:45Z",
+   "published": "2026-12-06T09:10:11Z",
    "cves": [
-    "CVE-2025-10502"
+    "CVE-2024-21907"
    ]
   },
   {
-   "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+   "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
    "source": "Microsoft MSRC",
    "kind": "advisory",
-   "published": "2026-12-06T09:14:56Z",
+   "published": "2026-12-06T09:10:05Z",
    "cves": [
-    "CVE-2024-4558"
+    "CVE-2024-21626"
    ]
   },
   {
-   "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+   "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
    "source": "Microsoft MSRC",
    "kind": "advisory",
-   "published": "2026-12-06T09:14:37Z",
+   "published": "2026-12-06T09:07:57Z",
    "cves": [
-    "CVE-2024-4058"
+    "CVE-2023-50387"
    ]
   },
   {
-   "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+   "title": "CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
    "source": "Microsoft MSRC",
    "kind": "advisory",
-   "published": "2026-12-06T09:14:34Z",
+   "published": "2026-12-06T09:07:01Z",
    "cves": [
-    "CVE-2025-6558"
+    "CVE-2026-111497"
    ]
   },
   {
-   "title": "Chromium: CVE-2026-1220 Race in V8",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+   "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
    "source": "Microsoft MSRC",
    "kind": "advisory",
-   "published": "2026-12-06T09:11:29Z",
+   "published": "2026-12-06T09:06:57Z",
    "cves": [
-    "CVE-2026-1220"
+    "CVE-2026-21413"
    ]
   },
   {
@@ -719,6 +629,46 @@
    "cves": []
   },
   {
+   "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-03T16:00:00Z",
+   "cves": [
+    "CVE-2026-69515"
+   ]
+  },
+  {
+   "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-03T16:00:00Z",
+   "cves": [
+    "CVE-2026-133300"
+   ]
+  },
+  {
+   "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-03T16:00:00Z",
+   "cves": [
+    "CVE-2026-118743"
+   ]
+  },
+  {
+   "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-03T16:00:00Z",
+   "cves": [
+    "CVE-2026-139934"
+   ]
+  },
+  {
    "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
    "source": "Cisco",
@@ -919,6 +869,14 @@
    ]
   },
   {
+   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-24T23:10:00Z",
+   "cves": []
+  },
+  {
    "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
    "source": "Palo Alto Networks",
@@ -930,50 +888,12 @@
    ]
   },
   {
-   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-24T23:10:00Z",
-   "cves": []
-  },
-  {
    "title": "PAN-SA-2026-0005 Informational Bulletin: Precautionary Fixes for Non-Exploitable OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0005",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-24T19:00:00Z",
    "cves": []
-  },
-  {
-   "title": "Danfoss AK-SM 8xxA Series",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-11-24T12:00:00Z",
-   "cves": [
-    "CVE-2026-129713"
-   ]
-  },
-  {
-   "title": "AutomationDirect C-More EA9 Programming Software",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-11-24T12:00:00Z",
-   "cves": [
-    "CVE-2026-127280"
-   ]
-  },
-  {
-   "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-11-24T12:00:00Z",
-   "cves": [
-    "CVE-2026-119055"
-   ]
   },
   {
    "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
@@ -984,6 +904,165 @@
    "cves": [
     "CVE-2026-76466"
    ]
+  },
+  {
+   "title": "NGINX vulnerabilities",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-20T07:00:00Z",
+   "cves": [
+    "CVE-2026-123007",
+    "CVE-2026-123633",
+    "CVE-2026-121810",
+    "CVE-2026-123634",
+    "CVE-2026-113425",
+    "CVE-2026-118899"
+   ]
+  },
+  {
+   "title": "Java4Shell Vulnerability - CVE-2026-114938",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-18T07:00:00Z",
+   "cves": [
+    "CVE-2026-114938"
+   ]
+  },
+  {
+   "title": "Cisco BroadWorks Out-of-Band Blind XML External Entity Injection Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20BroadWorks%20Out-of-Band%20Blind%20XML%20External%20Entity%20Injection%20Vulnerability%26vs_k=1",
+   "source": "Cisco",
+   "kind": "advisory",
+   "published": "2026-11-13T17:38:56Z",
+   "cves": [
+    "CVE-2026-20320"
+   ]
+  },
+  {
+   "title": "CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0331",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0331"
+   ]
+  },
+  {
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0330"
+   ]
+  },
+  {
+   "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0329"
+   ]
+  },
+  {
+   "title": "CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0326",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0326"
+   ]
+  },
+  {
+   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0327"
+   ]
+  },
+  {
+   "title": "CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0323",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0323"
+   ]
+  },
+  {
+   "title": "Improper certificate validation in RADIUS protocol",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-247",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "Improper neutralization of special elements used in a template engine i",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-225",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "Improper neutralization of special elements used in an OS command",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-246",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "Improper neutralization of special elements used in an SQL command",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-221",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "Unauthenticated adjacent command execution via HA",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-273",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "Numeric truncation error",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-268",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "SSLVPN Improper Certificate Validation",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-193",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "Allocation of resources without limits or throttling in fastapi",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-258",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-11-10T07:00:00Z",
+   "cves": []
   }
  ],
  "kev": [

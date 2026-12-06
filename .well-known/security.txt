@@ -1,7 +1,3 @@
-# security.txt for TheKader (RFC 9116)
-# TODO: add a Contact line before publishing, for example:
-# Contact: mailto:security@your-domain
-# A Contact line is required by RFC 9116.
 Expires: 2027-12-06T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://thekader.com/.well-known/security.txt

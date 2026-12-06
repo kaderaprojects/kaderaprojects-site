@@ -523,6 +523,11 @@ def render_index(doc, now):
     <span>%(today)s</span>
     <span>Updated %(updated)s ET</span>
   </div>
+  <form class="cve-lookup" action="/cve" method="get" role="search" aria-label="Look up a CVE">
+    <label for="cve-id">Look up a CVE</label>
+    <input id="cve-id" name="id" type="text" required maxlength="20" pattern="[Cc][Vv][Ee]-[0-9]{4}-[0-9]{4,7}" title="A CVE ID, for example CVE-2026-139934" placeholder="CVE-2026-139934" autocomplete="off" spellcheck="false">
+    <button type="submit">Open on CVE Sentinel</button>
+  </form>
   <div class="layout">
     <div class="col-main">%(weekly)s
       <section class="news-block" aria-labelledby="latest">
@@ -584,7 +589,7 @@ def page(title, description, active, body, year):
 <body>
 <header class="masthead">
   <div class="wrap bar">
-    <a class="brand" href="/"><img src="/img/mark-96.png" alt="" width="36" height="48"><span>TheKader</span></a>
+    <div class="brand-wrap"><a class="brand" href="/"><img src="/img/mark-96.png" alt="" width="36" height="48"><span>TheKader</span></a><a class="partner" href="https://cvesentinel.com/">CVE intelligence by CVE Sentinel</a></div>
     <nav aria-label="Main"><ul>%(nav)s</ul></nav>
   </div>
 </header>
@@ -592,7 +597,7 @@ def page(title, description, active, body, year):
 <footer class="site-footer">
   <div class="wrap">
     <p>Headlines link to the original publishers. TheKader shows titles, sources and dates only.</p>
-    <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>.</p>
+    <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>, which Kal also runs.</p>
     <p><a href="/about.html">About</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; %(year)d TheKader</p>
   </div>
 </footer>

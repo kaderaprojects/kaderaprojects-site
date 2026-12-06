@@ -132,3 +132,23 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .weekly a { color: var(--accent); }
 .weekly code { font: 0.85em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
 .weekly strong { color: var(--text); }
+
+/* CVE Sentinel strip next to the logo */
+.brand-wrap { display: flex; align-items: center; gap: 6px 14px; flex-wrap: wrap; }
+.partner { color: var(--muted); font-size: 0.8rem; text-decoration: none; border-left: 1px solid var(--line); padding-left: 14px; }
+.partner:hover { color: var(--text); text-decoration: underline; }
+@media (max-width: 560px) {
+  .brand-wrap { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .partner { border-left: 0; padding-left: 46px; }
+}
+
+/* Look up a CVE */
+.cve-lookup { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin: 14px 0 4px; padding: 12px 14px; background: var(--surface, #0f1a30); border: 1px solid var(--line); border-radius: 8px; }
+.cve-lookup label { font-weight: 600; font-size: 0.95rem; }
+.cve-lookup input { flex: 1 1 200px; min-width: 0; padding: 8px 10px; font: inherit; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--text); background: #070d1b; border: 1px solid var(--line); border-radius: 6px; }
+.cve-lookup input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cve-lookup button { padding: 8px 14px; font: inherit; font-weight: 600; color: #070d1b; background: var(--accent); border: 0; border-radius: 6px; cursor: pointer; }
+.cve-lookup button:hover { filter: brightness(1.1); }
+
+/* Weekly box: CVE Sentinel links */
+.weekly .weekly-more { font-size: 0.85rem; color: var(--muted); margin-top: -2px; }

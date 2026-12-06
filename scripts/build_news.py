@@ -33,10 +33,15 @@ SOURCES = os.path.join(ROOT, "scripts", "sources.json")
 DATA = os.path.join(ROOT, "data", "news.json")
 INDEX = os.path.join(ROOT, "index.html")
 WEEKLY = os.path.join(ROOT, "content", "weekly.html")
+WEEKLY_ARCHIVE_SRC = os.path.join(ROOT, "content", "weekly")
+WEEKLY_DIR = os.path.join(ROOT, "weekly")
+PT_DATA = os.path.join(ROOT, "data", "patch-tuesday.json")
+PT_DIR = os.path.join(ROOT, "patch-tuesday")
 
 USER_AGENT = "TheKaderNewsBot/1.0 (+https://thekader.com/about.html)"
 TIMEOUT = 25
 MAX_BYTES = 8 * 1024 * 1024
+MSRC_MAX_BYTES = 40 * 1024 * 1024  # a month of Microsoft CVRF data can run past 8 MB
 ET_ZONE = ZoneInfo("America/New_York")
 
 CVE_RE = re.compile(r"\bCVE-(\d{4})-(\d{4,7})\b", re.IGNORECASE)
@@ -58,10 +63,29 @@ RATING_RE = re.compile(
 CVSS_RE = re.compile(r"CVSS\s*v?3(?:\.\d)?\s*(?:Base\s*)?Score\s*:\s*(\d{1,2}\.\d)", re.IGNORECASE)
 RANK = {"critical": 4, "high": 3, "medium": 2, "moderate": 2, "low": 1}
 
+# EPSS scores from FIRST (public API, no key).
+EPSS_API = "https://api.first.org/data/v1/epss?cve={}"
+EPSS_BATCH = 50
+EPSS_NUM_RE = re.compile(r"(?:0(?:\.\d{1,12})?|1(?:\.0{1,12})?)")
+
+# Trending CVEs: distinct news sources naming a CVE in the last 7 days.
+TRENDING_MIN_SOURCES = 2
+TRENDING_MAX = 10
+
+# Patch Tuesday pages from Microsoft's own CVRF API.
+MSRC_UPDATES = "https://api.msrc.microsoft.com/cvrf/v3.0/updates"
+MSRC_DOC = "https://api.msrc.microsoft.com/cvrf/v3.0/document/{}"
+MSRC_NOTES = "https://msrc.microsoft.com/update-guide/releaseNote/{}"
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MONTH_ID_RE = re.compile(r"(\d{4})-(%s)" % "|".join(MONTHS))
+PT_BACKFILL = 3
+MS_SEVERITY = {"critical": 4, "important": 3, "moderate": 2, "low": 1}
+THIRD_PARTY_TITLE_RE = re.compile(r"^([A-Za-z][A-Za-z0-9 .()-]{1,40}):\s*CVE-\d{4}-\d{4,7}\b")
+
 
 # ---------------------------------------------------------------- fetching
 
-def fetch(url, fixtures=None):
+def fetch(url, fixtures=None, accept=None, max_bytes=MAX_BYTES):
     if fixtures is not None:
         name = hashlib.sha1(url.encode()).hexdigest()[:12]
         path = os.path.join(fixtures, name)
@@ -71,13 +95,13 @@ def fetch(url, fixtures=None):
         raise ValueError("only https sources are allowed")
     req = urllib.request.Request(url, headers={
         "User-Agent": USER_AGENT,
-        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json;q=0.9, */*;q=0.5",
+        "Accept": accept or "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json;q=0.9, */*;q=0.5",
     })
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
         if urlsplit(resp.geturl()).scheme != "https":
             raise ValueError("redirected to a non-https address")
-        data = resp.read(MAX_BYTES + 1)
-    if len(data) > MAX_BYTES:
+        data = resp.read(max_bytes + 1)
+    if len(data) > max_bytes:
         raise ValueError("response too large")
     return data
 
@@ -262,7 +286,7 @@ def build_items(source, data, now):
                 item["products"] = found[:5]
         items.append(item)
     items.sort(key=lambda i: i["published"], reverse=True)
-    return items[: PER_SOURCE[kind]]
+    return items
 
 
 def build_kev(data, now):
@@ -323,6 +347,283 @@ def build_last24(items, kev, kev_ids, now):
             "more": len(fresh) - len(picked)}
 
 
+# ---------------------------------------------------------------- EPSS
+
+def fetch_epss(cves, previous, fixtures):
+    """EPSS score and percentile per CVE from FIRST. A failed batch keeps earlier scores."""
+    out, failed = {}, 0
+    cves = sorted({c for c in cves if CVE_RE.fullmatch(c)})
+    for start in range(0, len(cves), EPSS_BATCH):
+        batch = cves[start:start + EPSS_BATCH]
+        try:
+            doc = json.loads(fetch(EPSS_API.format(",".join(batch)), fixtures, accept="application/json"))
+            for row in doc.get("data") or []:
+                cve = str(row.get("cve") or "").upper()
+                score = str(row.get("epss") or "")
+                pct = str(row.get("percentile") or "")
+                day = str(row.get("date") or "")[:10]
+                if cve not in batch or not EPSS_NUM_RE.fullmatch(score) or not EPSS_NUM_RE.fullmatch(pct):
+                    continue
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+                    continue
+                out[cve] = {"epss": round(float(score), 5), "percentile": round(float(pct), 5), "date": day}
+        except Exception as exc:  # keep what we had for this batch
+            failed += 1
+            print("%-20s batch failed, kept previous (%s)" % ("EPSS", type(exc).__name__))
+            for cve in batch:
+                if cve in previous:
+                    out[cve] = previous[cve]
+    print("%-20s %d of %d CVEs scored%s" % ("EPSS", len(out), len(cves), ", %d batch(es) failed" % failed if failed else ""))
+    return out
+
+
+# ---------------------------------------------------------------- trending
+
+def news_mentions(items):
+    out = []
+    for i in items:
+        if i["kind"] != "news":
+            continue
+        for cve in i["cves"]:
+            out.append({"cve": cve, "source": i["source"], "url": i["url"],
+                        "title": i["title"], "published": i["published"]})
+    return out
+
+
+def merge_mentions(previous, fresh, now):
+    """Keep a rolling 7-day record of which news source named which CVE."""
+    cutoff = (now - timedelta(days=NEWS_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ceiling = (now + timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    merged = {}
+    for m in list(previous) + list(fresh):
+        try:
+            if not CVE_RE.fullmatch(m["cve"]) or not safe_url(m["url"]):
+                continue
+            if not (cutoff <= m["published"] <= ceiling):
+                continue
+            merged[(m["cve"], m["source"], m["url"])] = {
+                "cve": m["cve"], "source": clean_text(m["source"], 60), "url": m["url"],
+                "title": clean_text(m["title"], 220), "published": m["published"]}
+        except (KeyError, TypeError):
+            continue
+    return sorted(merged.values(), key=lambda m: (m["published"], m["cve"], m["source"]), reverse=True)
+
+
+def build_trending(mentions, kev_ids):
+    by_cve = {}
+    for m in mentions:  # newest first, so the first one seen per source is its latest
+        by_cve.setdefault(m["cve"], {}).setdefault(m["source"], m)
+    kev_set = set(kev_ids)
+    rows = []
+    for cve, per_source in by_cve.items():
+        if len(per_source) < TRENDING_MIN_SOURCES:
+            continue
+        latest = max(per_source.values(), key=lambda m: m["published"])
+        rows.append({"cve": cve, "count": len(per_source), "sources": sorted(per_source),
+                     "kev": cve in kev_set,
+                     "latest": {"title": latest["title"], "url": latest["url"],
+                                "source": latest["source"], "published": latest["published"]}})
+    rows.sort(key=lambda r: (r["count"], r["latest"]["published"]), reverse=True)
+    return rows[:TRENDING_MAX]
+
+
+# ---------------------------------------------------------------- Patch Tuesday
+
+def month_key(msrc_id):
+    m = MONTH_ID_RE.fullmatch(msrc_id or "")
+    if not m:
+        return None
+    return "%s-%02d" % (m.group(1), MONTHS.index(m.group(2)) + 1)
+
+
+def month_name(key):
+    return datetime.strptime(key, "%Y-%m").strftime("%B %Y")
+
+
+PT_PARSER = 2
+
+
+def second_tuesday(key):
+    first = datetime.strptime(key + "-01", "%Y-%m-%d").date()
+    return first + timedelta(days=(1 - first.weekday()) % 7 + 7)
+
+
+def parse_cvrf(doc, msrc_id, key):
+    """Pull per-CVE facts from Microsoft's CVRF JSON, as Microsoft states them.
+
+    A month's CVRF document also carries every older CVE Microsoft revised that month,
+    so keep only CVEs first published on that month's Patch Tuesday (second Tuesday).
+    The assigning CNA comes from the note with Type 8.
+    """
+    pt_day = second_tuesday(key).isoformat()
+    rows, cnas, firsts = [], {}, {}
+    for v in doc.get("Vulnerability") or []:
+        cve = str(v.get("CVE") or "").upper().strip()
+        if not CVE_RE.fullmatch(cve):
+            continue
+        dates = sorted(str(r.get("Date") or "")[:10] for r in (v.get("RevisionHistory") or [])
+                       if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(r.get("Date") or "")[:10]))
+        first = dates[0] if dates else ""
+        firsts[first[:7]] = firsts.get(first[:7], 0) + 1
+        if first != pt_day:
+            continue
+        cna = ""
+        for n in v.get("Notes") or []:
+            if n.get("Type") == 8:
+                cna = clean_text(str(n.get("Title") or ""), 40)
+        cnas[cna or "(none)"] = cnas.get(cna or "(none)", 0) + 1
+        raw_title = ((v.get("Title") or {}).get("Value")) or ""
+        title = clean_text(raw_title, 220)
+        severity, sev_rank, impacts = "", 0, []
+        exploited = disclosed = False
+        for t in v.get("Threats") or []:
+            value = str(((t.get("Description") or {}).get("Value")) or "")
+            ttype = t.get("Type")
+            if ttype == 1:
+                if re.search(r"\bExploited:\s*Yes\b", value):
+                    exploited = True
+                if re.search(r"\bPublicly Disclosed:\s*Yes\b", value):
+                    disclosed = True
+            elif ttype == 3:
+                rank = MS_SEVERITY.get(value.strip().lower(), 0)
+                if rank > sev_rank:
+                    sev_rank, severity = rank, value.strip().capitalize()
+            elif ttype == 0:
+                imp = clean_text(value, 60)
+                if imp and imp not in impacts:
+                    impacts.append(imp)
+        vendor = ""
+        if cna and cna.lower() != "microsoft":
+            vendor = cna
+        elif not cna:
+            m = THIRD_PARTY_TITLE_RE.match(clean_text(raw_title, 300))
+            if m and m.group(1).strip().lower() != "microsoft":
+                vendor = m.group(1).strip()
+        rows.append({"cve": cve, "title": title, "severity": severity, "impact": impacts[:2],
+                     "exploited": exploited, "disclosed": disclosed, "vendor": vendor})
+    rows.sort(key=lambda r: r["cve"])
+    revised = str((doc.get("DocumentTracking") or {}).get("CurrentReleaseDate") or "")[:10]
+    print("%-20s %s: %d CVEs first published %s, by CNA %s; first-published months %s" % (
+        "MSRC CVRF", msrc_id, len(rows), pt_day, sorted(cnas.items(), key=lambda kv: -kv[1])[:10],
+        sorted(firsts.items(), key=lambda kv: -kv[1])[:6]))
+    return {
+        "id": msrc_id,
+        "parser": PT_PARSER,
+        "released": pt_day,
+        "revised": revised if re.fullmatch(r"\d{4}-\d{2}-\d{2}", revised) else "",
+        "cves": rows,
+    }
+
+
+def load_patch_tuesday():
+    try:
+        with open(PT_DATA, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def update_patch_tuesday(stored, fixtures, now):
+    """Refresh the latest month and fill in any missing recent months. Failures keep stored data."""
+    try:
+        listing = json.loads(fetch(MSRC_UPDATES, fixtures, accept="application/json"))
+    except Exception as exc:
+        print("%-20s failed, kept previous (%s)" % ("MSRC CVRF", type(exc).__name__))
+        return stored
+    releases = []
+    for u in listing.get("value") or []:
+        key = month_key(str(u.get("ID") or ""))
+        released = parse_date(str(u.get("InitialReleaseDate") or ""))
+        current = str(u.get("CurrentReleaseDate") or "")[:40]
+        if key and released and second_tuesday(key) <= now.date():
+            releases.append((released, key, u["ID"], current))
+    releases.sort(reverse=True)
+    out = {k: v for k, v in stored.items() if v.get("parser") == PT_PARSER}
+    for released, key, msrc_id, current in releases[:PT_BACKFILL]:
+        # Only download a month again when Microsoft has revised it since our copy.
+        if key in out and out[key].get("listing_current") == current and out[key].get("parser") == PT_PARSER:
+            continue
+        try:
+            doc = json.loads(fetch(MSRC_DOC.format(msrc_id), fixtures, accept="application/json",
+                                   max_bytes=MSRC_MAX_BYTES))
+            parsed = parse_cvrf(doc, msrc_id, key)
+            parsed["listing_current"] = current
+            if parsed["cves"]:
+                out[key] = parsed
+        except Exception as exc:
+            print("%-20s %s failed, kept previous (%s)" % ("MSRC CVRF", msrc_id, type(exc).__name__))
+    return out
+
+
+def pt_counts(month):
+    ms = [r for r in month["cves"] if not r["vendor"]]
+    other = [r for r in month["cves"] if r["vendor"]]
+    return {
+        "microsoft": len(ms),
+        "other": len(other),
+        "other_vendors": sorted({r["vendor"] for r in other}),
+        "exploited": sum(1 for r in ms if r["exploited"]),
+        "disclosed": sum(1 for r in ms if r["disclosed"]),
+        "critical": sum(1 for r in ms if r["severity"] == "Critical"),
+    }
+
+
+# ---------------------------------------------------------------- weekly archive
+
+WEEK_END_RE = re.compile(r"to\s+([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2}),\s+(\d{4})")
+WEEKLY_TITLE_RE = re.compile(r'<h2 class="weekly-title">(.*?)</h2>', re.DOTALL)
+
+
+def weekly_key(text):
+    m = WEEKLY_TITLE_RE.search(text)
+    if not m:
+        return None
+    d = WEEK_END_RE.search(clean_text(m.group(1)))
+    if not d or d.group(1) not in MONTHS:
+        return None
+    try:
+        return datetime(int(d.group(3)), MONTHS.index(d.group(1)) + 1, int(d.group(2))).strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+
+
+def check_partial(text, name):
+    if UNSAFE_PARTIAL.search(text):
+        raise ValueError("%s contains markup that is not allowed" % name)
+    for href in re.findall(r'href="([^"]*)"', text):
+        if not href.startswith(("https://", "/")):
+            raise ValueError("%s has a link that is not https or site-relative: %s" % (name, href))
+
+
+def archive_weekly(current):
+    """Keep a frozen copy of each weekly write-up. Only the current week's copy is refreshed."""
+    if current:
+        key = weekly_key(current)
+        if key:
+            os.makedirs(WEEKLY_ARCHIVE_SRC, exist_ok=True)
+            path = os.path.join(WEEKLY_ARCHIVE_SRC, key + ".html")
+            old = None
+            if os.path.exists(path):
+                with open(path, encoding="utf-8") as fh:
+                    old = fh.read()
+            if old != current + "\n":
+                with open(path, "w", encoding="utf-8") as fh:
+                    fh.write(current + "\n")
+        else:
+            print("Weekly write-up has no 'to Mon D, YYYY' end date in its title, so it was not archived.")
+    entries = []
+    if os.path.isdir(WEEKLY_ARCHIVE_SRC):
+        for name in sorted(os.listdir(WEEKLY_ARCHIVE_SRC), reverse=True):
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}\.html", name):
+                continue
+            with open(os.path.join(WEEKLY_ARCHIVE_SRC, name), encoding="utf-8") as fh:
+                text = fh.read().strip()
+            check_partial(text, "content/weekly/" + name)
+            entries.append({"key": name[:-5], "html": text})
+    return entries
+
+
 # ---------------------------------------------------------------- rendering
 
 e = lambda s: html.escape(s or "", quote=True)
@@ -337,12 +638,33 @@ def fmt_day(day):
     return datetime.strptime(day, "%Y-%m-%d").strftime("%b %-d")
 
 
-def cve_links(cves):
+def fmt_epss(score):
+    pct = score * 100
+    if pct >= 10:
+        return "%.0f%%" % pct
+    if pct >= 1:
+        return "%.1f%%" % pct
+    if pct >= 0.01:
+        return "%.2f%%" % pct
+    return "<0.01%"
+
+
+def cve_link(cve, epss=None):
+    """A CVE ID linked to CVE Sentinel, with the EPSS score inside the same link when known."""
+    score = (epss or {}).get(cve)
+    if not score:
+        return '<a class="cve" href="%s">%s</a>' % (e(SENTINEL.format(cve)), e(cve))
+    label = fmt_epss(score["epss"])
+    hint = "EPSS %s: FIRST's estimate of the chance of exploitation in the next 30 days, as of %s. Opens on CVE Sentinel." % (
+        label, fmt_long_day(score["date"]))
+    return '<a class="cve" href="%s" title="%s">%s <span class="epss">EPSS %s</span></a>' % (
+        e(SENTINEL.format(cve)), e(hint), e(cve), e(label))
+
+
+def cve_links(cves, epss=None):
     if not cves:
         return ""
-    links = "".join(
-        '<a class="cve" href="%s">%s</a>' % (e(SENTINEL.format(c)), e(c)) for c in cves)
-    return '<div class="cves">%s</div>' % links
+    return '<div class="cves">%s</div>' % "".join(cve_link(c, epss) for c in cves)
 
 
 LABEL = {"news": "News", "advisory": "Advisory"}
@@ -369,19 +691,19 @@ def kev_label(entry):
     return ("%s %s" % (vendor, product)).strip()
 
 
-def render_kev(entry):
-    flag = '<span class="flag">Ransomware use known</span>' if entry["ransomware"] else ""
+def render_kev(entry, epss=None):
+    flag = '<span class="flag">Known ransomware use</span>' if entry["ransomware"] else ""
     due = " &middot; Federal due date %s" % e(fmt_day(entry["due_date"])) if entry["due_date"] else ""
     return (
         '<li class="kev">'
-        '<a class="cve" href="%s">%s</a>'
+        '<div class="kev-top">%s%s</div>'
         '<p class="kev-name"><strong>%s</strong></p>'
         '<p class="kev-desc">%s</p>'
-        '<p class="kev-meta">Added %s%s %s</p></li>'
+        '<p class="kev-meta">Added %s%s</p></li>'
     ) % (
-        e(SENTINEL.format(entry["cve"])), e(entry["cve"]),
+        cve_link(entry["cve"], epss), flag,
         e(kev_label(entry)), e(entry["name"]),
-        e(fmt_day(entry["date_added"])), due, flag,
+        e(fmt_day(entry["date_added"])), due,
     )
 
 
@@ -396,7 +718,7 @@ def fact(text, hot=False):
     return '<span class="fact%s">%s</span>' % (" fact-hot" if hot else "", e(text))
 
 
-def render_last24_kev(entry):
+def render_last24_kev(entry, epss=None):
     facts = [fact("Actively exploited (CISA KEV)", hot=True)]
     if entry["ransomware"]:
         facts.append(fact("Known ransomware use", hot=True))
@@ -414,11 +736,11 @@ def render_last24_kev(entry):
     ) % (
         e(fmt_day(entry["date_added"])),
         e(SENTINEL.format(entry["cve"])), e(entry["name"] or entry["cve"]),
-        "".join(facts), cve_links([entry["cve"]]),
+        "".join(facts), cve_links([entry["cve"]], epss),
     )
 
 
-def render_last24_advisory(item):
+def render_last24_advisory(item, epss=None):
     facts = []
     if item.get("kev_cves"):
         facts.append(fact("Actively exploited (CISA KEV): %s" % ", ".join(item["kev_cves"]), hot=True))
@@ -438,7 +760,7 @@ def render_last24_advisory(item):
         e(item["source"]), e(item["published"]), e(fmt_dt(item["published"])),
         e(item["url"]), e(title),
         '<p class="facts">%s</p>' % "".join(facts) if facts else "",
-        cve_links(item["cves"]),
+        cve_links(item["cves"], epss),
     )
 
 
@@ -451,9 +773,10 @@ def render_last24(doc):
         inner = ('<p class="empty">Nothing new in the last 24 hours as of %s ET. '
                  'No additions to the CISA KEV catalog and no new advisories from %s.</p>') % (e(as_of), e(vendors))
     else:
-        kev_html = "".join(render_last24_kev(k) for k in box["kev"]) or (
+        epss = doc.get("epss") or {}
+        kev_html = "".join(render_last24_kev(k, epss) for k in box["kev"]) or (
             '<li class="empty">No additions to the CISA KEV catalog in this window.</li>')
-        adv_html = "".join(render_last24_advisory(i) for i in box["advisories"]) or (
+        adv_html = "".join(render_last24_advisory(i, epss) for i in box["advisories"]) or (
             '<li class="empty">No new advisories from %s in this window.</li>' % e(vendors))
         more = ""
         if box.get("more"):
@@ -484,12 +807,44 @@ def load_weekly():
     except OSError:
         return ""
     text = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL).strip()
-    if UNSAFE_PARTIAL.search(text):
-        raise ValueError("content/weekly.html contains markup that is not allowed")
-    for href in re.findall(r'href="([^"]*)"', text):
-        if not href.startswith(("https://", "/")):
-            raise ValueError("content/weekly.html has a link that is not https or site-relative: %s" % href)
+    check_partial(text, "content/weekly.html")
     return text
+
+
+def render_trending(doc):
+    rows = doc.get("trending") or []
+    epss = doc.get("epss") or {}
+    if rows:
+        items = []
+        for r in rows:
+            kev = '<span class="flag">In CISA KEV</span>' if r["kev"] else ""
+            latest = r["latest"]
+            items.append(
+                '<li class="trend"><div class="trend-top">%s<span class="trend-count">%d sources</span>%s</div>'
+                '<p class="trend-latest">Latest: <a href="%s">%s</a> <span class="src">%s</span></p></li>' % (
+                    cve_link(r["cve"], epss), r["count"], kev,
+                    e(latest["url"]), e(latest["title"]), e(latest["source"])))
+        inner = '<ol class="trend-list">%s</ol>' % "".join(items)
+    else:
+        inner = '<p class="empty">No CVE was named by more than one news source in the last 7 days.</p>'
+    return """
+      <section class="trending" aria-labelledby="trending">
+        <h2 id="trending" class="section-title">Trending CVEs</h2>
+        <p class="note">CVE IDs named by the most news sources in the last 7 days, counted from headlines and summaries.</p>
+        %s
+      </section>""" % inner
+
+
+def render_pt_teaser(pt):
+    if not pt:
+        return ""
+    key = max(pt)
+    c = pt_counts(pt[key])
+    return """
+      <section class="pt-teaser" aria-labelledby="pt-latest">
+        <h2 id="pt-latest" class="section-title">Patch Tuesday</h2>
+        <p><a href="/patch-tuesday/%s.html">%s</a>: Microsoft fixed %s CVEs. %d exploited, %d publicly disclosed, %d rated Critical.</p>
+      </section>""" % (e(key), e(month_name(key)), "{:,}".format(c["microsoft"]), c["exploited"], c["disclosed"], c["critical"])
 
 
 def render_index(doc, now):
@@ -502,6 +857,9 @@ def render_index(doc, now):
     if kev_week:
         kev_title = "Known exploited this week"
         kev_note = "%d added to the CISA catalog in the last 7 days." % len(kev_week)
+        ransom = sum(1 for k in kev_week if k["ransomware"])
+        if ransom:
+            kev_note += " %d with known ransomware use." % ransom
         kev_list = kev_week
     else:
         kev_title = "Known exploited, latest"
@@ -510,11 +868,12 @@ def render_index(doc, now):
 
     news_html = "".join(render_item(i) for i in news) or '<p class="empty">No headlines right now.</p>'
     adv_html = "".join(render_item(i) for i in advisories) or '<p class="empty">No advisories in the last 30 days.</p>'
-    kev_html = "".join(render_kev(k) for k in kev_list) or '<li class="empty">Catalog unavailable right now.</li>'
+    epss = doc.get("epss") or {}
+    kev_html = "".join(render_kev(k, epss) for k in kev_list) or '<li class="empty">Catalog unavailable right now.</li>'
 
     updated = datetime.strptime(doc["updated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ET_ZONE)
     weekly = load_weekly()
-    weekly_html = ('\n      <article class="weekly" aria-labelledby="weekly-title">%s</article>' % weekly.replace(
+    weekly_html = ('\n      <article class="weekly" aria-labelledby="weekly-title">%s\n<p class="weekly-archive"><a href="/weekly/">All weekly write-ups</a></p></article>' % weekly.replace(
         '<h2 class="weekly-title">', '<h2 id="weekly-title" class="weekly-title">', 1)) if weekly else ""
 
     body = """
@@ -535,12 +894,12 @@ def render_index(doc, now):
         %(news)s
       </section>
     </div>
-    <div class="col-side">%(last24)s
+    <div class="col-side">%(last24)s%(trending)s
       <section class="kev-block" aria-labelledby="kev">
         <h2 id="kev" class="section-title">%(kev_title)s</h2>
-        <p class="note">%(kev_note)s Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>.</p>
+        <p class="note">%(kev_note)s Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>. EPSS scores from <a href="https://www.first.org/epss/">FIRST</a>.</p>
         <ul class="kev-list">%(kev)s</ul>
-      </section>
+      </section>%(pt)s
     </div>
   </div>
   <section class="advisories" aria-labelledby="adv">
@@ -558,6 +917,8 @@ def render_index(doc, now):
         "adv": adv_html,
         "last24": render_last24(doc),
         "weekly": weekly_html,
+        "trending": render_trending(doc),
+        "pt": render_pt_teaser(doc.get("_pt") or {}),
     }
     return page(
         title="TheKader | Cybersecurity news, advisories and exploited vulnerabilities",
@@ -568,8 +929,146 @@ def render_index(doc, now):
     )
 
 
-NAV = [("news", "/", "News"), ("posts", "/posts/welcome.html", "Posts"),
+NAV = [("news", "/", "News"), ("weekly", "/weekly/", "Weekly"),
+       ("patch", "/patch-tuesday/", "Patch Tuesday"), ("posts", "/posts/welcome.html", "Posts"),
        ("about", "/about.html", "About")]
+
+
+def render_weekly_page(entry, year):
+    text = WEEKLY_TITLE_RE.sub(lambda m: '<h1 class="weekly-title">%s</h1>' % m.group(1), entry["html"], count=1)
+    title_m = WEEKLY_TITLE_RE.search(entry["html"])
+    heading = clean_text(title_m.group(1), 120) if title_m else entry["key"]
+    body = """
+<main class="wrap prose">
+  <article class="weekly weekly-page">%s</article>
+  <p class="note"><a href="/weekly/">All weekly write-ups</a></p>
+</main>
+""" % text
+    return page(title="%s | TheKader" % heading,
+                description="The week in security: %s." % heading,
+                active="weekly", body=body, year=year)
+
+
+def render_weekly_index(entries, year):
+    rows = []
+    for entry in entries:
+        t = WEEKLY_TITLE_RE.search(entry["html"])
+        lede = re.search(r'<p class="weekly-lede">(.*?)</p>', entry["html"], re.DOTALL)
+        rows.append('<li><a href="/weekly/%s.html">%s</a>%s</li>' % (
+            e(entry["key"]), e(clean_text(t.group(1), 120) if t else entry["key"]),
+            '<p class="note">%s</p>' % e(clean_text(lede.group(1), 300)) if lede else ""))
+    body = """
+<main class="wrap prose">
+  <h1>The week in security</h1>
+  <p class="lede">Every weekly write-up, newest first, as it appeared on the front page.</p>
+  <ul class="archive-list">%s</ul>
+</main>
+""" % ("".join(rows) or '<li class="empty">No write-ups yet.</li>')
+    return page(title="Weekly write-ups | TheKader",
+                description="Every weekly security write-up on TheKader, newest first.",
+                active="weekly", body=body, year=year)
+
+
+def primary_impact(r):
+    """Microsoft can state a different impact per product. Prefer the one the title names."""
+    for imp in r["impact"]:
+        if imp.lower() in r["title"].lower():
+            return imp
+    return r["impact"][0] if r["impact"] else ""
+
+
+def pt_row(r):
+    facts = []
+    if r["exploited"]:
+        facts.append(fact("Exploited", hot=True))
+    if r["disclosed"]:
+        facts.append(fact("Publicly disclosed", hot=True))
+    if r["severity"]:
+        facts.append(fact(r["severity"], hot=r["severity"] == "Critical"))
+    if primary_impact(r):
+        facts.append(fact(primary_impact(r)))
+    if r["vendor"]:
+        facts.append(fact("Issued by %s" % r["vendor"]))
+    return '<li class="pt-row">%s <span class="pt-title">%s</span><p class="facts">%s</p></li>' % (
+        cve_link(r["cve"]), e(r["title"]), "".join(facts))
+
+
+def pt_section(title, rows, empty):
+    if not rows:
+        return '\n  <h2>%s</h2>\n  <p class="note">%s</p>' % (e(title), e(empty))
+    return '\n  <h2>%s (%d)</h2>\n  <ul class="pt-list">%s</ul>' % (e(title), len(rows), "".join(pt_row(r) for r in rows))
+
+
+def render_pt_page(key, month, year):
+    c = pt_counts(month)
+    ms = [r for r in month["cves"] if not r["vendor"]]
+    other = [r for r in month["cves"] if r["vendor"]]
+    exploited = [r for r in ms if r["exploited"]]
+    disclosed = [r for r in ms if r["disclosed"]]
+    critical = [r for r in ms if r["severity"] == "Critical"]
+    impacts = {}
+    for r in ms:
+        name = primary_impact(r) or "Not stated"
+        impacts[name] = impacts.get(name, 0) + 1
+    impact_rows = "".join('<li><span>%s</span><strong>%d</strong></li>' % (e(k), v)
+                          for k, v in sorted(impacts.items(), key=lambda kv: (-kv[1], kv[0])))
+    released = fmt_long_day(month["released"]) if month.get("released") else "date not stated"
+    if other and len(other) <= 40:
+        other_html = """
+  <h2>Also listed: %d CVEs from other CNAs</h2>
+  <p class="note">Microsoft lists these because they affect its products. They are not counted above.</p>
+  <ul class="pt-list">%s</ul>""" % (len(other), "".join(pt_row(r) for r in sorted(other, key=lambda r: r["cve"])))
+    elif other:
+        other_html = """
+  <h2>Also listed: %d CVEs from other CNAs</h2>
+  <p class="note">Assigned by %s. Microsoft lists these because they affect its products. They are not counted above.</p>""" % (
+            len(other), e(", ".join(c["other_vendors"])))
+    else:
+        other_html = ""
+    body = """
+<main class="wrap prose pt-page">
+  <h1>Patch Tuesday, %(name)s</h1>
+  <p class="lede">Microsoft released this update on %(released)s. The counts cover CVEs Microsoft assigned and first published that day. Labels are as Microsoft states them in its update data.</p>
+  <div class="pt-stats">
+    <div><strong>%(ms_n)s</strong><span>CVEs fixed</span></div>
+    <div><strong>%(exploited)d</strong><span>Exploited</span></div>
+    <div><strong>%(disclosed)d</strong><span>Publicly disclosed</span></div>
+    <div><strong>%(critical)d</strong><span>Rated Critical</span></div>
+  </div>%(exploited_list)s%(disclosed_list)s%(critical_list)s
+  <h2>All %(ms_n)s by impact</h2>
+  <ul class="pt-impact">%(impacts)s</ul>
+  <p class="note">The full list, with affected products and KB numbers, is in Microsoft's <a href="%(notes)s">release notes</a>. Each CVE ID above opens on CVE Sentinel.</p>%(other)s
+  <p class="note"><a href="/patch-tuesday/">All Patch Tuesday months</a></p>
+</main>
+""" % {"name": e(month_name(key)), "released": e(released),
+       "notes": e(MSRC_NOTES.format(month["id"])), "ms_n": "{:,}".format(c["microsoft"]), "exploited": c["exploited"],
+       "disclosed": c["disclosed"], "critical": c["critical"],
+       "exploited_list": pt_section("Exploited", exploited, "Microsoft lists none as exploited."),
+       "disclosed_list": pt_section("Publicly disclosed", disclosed, "Microsoft lists none as publicly disclosed."),
+       "critical_list": pt_section("Rated Critical", critical, "Microsoft rates none as Critical."),
+       "impacts": impact_rows, "other": other_html}
+    return page(title="Patch Tuesday %s | TheKader" % month_name(key),
+                description="Microsoft's %s security update: %s CVEs, %d exploited, %d publicly disclosed, %d Critical." % (
+                    month_name(key), "{:,}".format(c["microsoft"]), c["exploited"], c["disclosed"], c["critical"]),
+                active="patch", body=body, year=year)
+
+
+def render_pt_index(pt, year):
+    rows = []
+    for key in sorted(pt, reverse=True):
+        c = pt_counts(pt[key])
+        rows.append('<li><a href="/patch-tuesday/%s.html">%s</a><p class="note">%s CVEs fixed, %d exploited, %d publicly disclosed, %d rated Critical.</p></li>' % (
+            e(key), e(month_name(key)), "{:,}".format(c["microsoft"]), c["exploited"], c["disclosed"], c["critical"]))
+    body = """
+<main class="wrap prose">
+  <h1>Patch Tuesday</h1>
+  <p class="lede">Microsoft's monthly security updates, built from Microsoft's own update data. Counts are as Microsoft states them.</p>
+  <ul class="archive-list">%s</ul>
+</main>
+""" % ("".join(rows) or '<li class="empty">Microsoft data unavailable right now.</li>')
+    return page(title="Patch Tuesday | TheKader",
+                description="Microsoft's monthly security updates: CVEs fixed, exploited, publicly disclosed and Critical.",
+                active="patch", body=body, year=year)
 
 
 def page(title, description, active, body, year):
@@ -627,10 +1126,13 @@ def main(argv):
         config = json.load(fh)
     previous = load_previous()
 
-    items, status, ok = [], [], 0
+    items, status, ok, all_news = [], [], 0, []
     for source in config["feeds"]:
         try:
             got = build_items(source, fetch(source["url"], fixtures), now)
+            if source["kind"] == "news":
+                all_news.extend(got)
+            got = got[: PER_SOURCE[source["kind"]]]
             items.extend(got)
             ok += 1
             status.append({"name": source["name"], "kind": source["kind"], "status": "ok", "items": len(got)})
@@ -671,10 +1173,24 @@ def main(argv):
     picked = [[k["cve"] for k in last24["kev"]], [i["url"] for i in last24["advisories"]], last24["more"]]
     # An empty box says "as of <time>", so refresh it on every run while it is empty.
     stamp = now.isoformat() if not (last24["kev"] or last24["advisories"]) else ""
-    weekly_hash = hashlib.sha256(load_weekly().encode()).hexdigest()
+    weekly_text = load_weekly()
+    weekly_entries = archive_weekly(weekly_text)
+
+    mentions = merge_mentions(previous.get("mentions") or [], news_mentions(all_news), now)
+    trending = build_trending(mentions, kev_ids)
+
+    wanted = [k["cve"] for k in kev] + [r["cve"] for r in trending]
+    for i in last24["advisories"]:
+        wanted.extend(i["cves"])
+    epss = fetch_epss(wanted, previous.get("epss") or {}, fixtures)
+
+    pt = update_patch_tuesday(load_patch_tuesday(), fixtures, now)
+
     content_hash = hashlib.sha256(
-        json.dumps([unique, kev, picked, stamp, script_hash, weekly_hash], sort_keys=True).encode()).hexdigest()
-    if content_hash == previous.get("hash") and not force and os.path.exists(INDEX):
+        json.dumps([unique, kev, picked, stamp, script_hash, weekly_entries, trending, epss, pt],
+                   sort_keys=True).encode()).hexdigest()
+    outputs = [INDEX, os.path.join(WEEKLY_DIR, "index.html"), os.path.join(PT_DIR, "index.html")]
+    if content_hash == previous.get("hash") and not force and all(os.path.exists(o) for o in outputs):
         print("No new headlines. Nothing written.")
         return 0
 
@@ -685,15 +1201,39 @@ def main(argv):
         "items": unique,
         "kev": kev,
         "last24": last24,
+        "trending": trending,
+        "epss": epss,
+        "mentions": mentions,
     }
+    year = now.astimezone(ET_ZONE).year
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
     with open(DATA, "w", encoding="utf-8") as fh:
         json.dump(doc, fh, indent=1, ensure_ascii=False)
         fh.write("\n")
-    with open(INDEX, "w", encoding="utf-8") as fh:
-        fh.write(render_index(doc, now))
-    print("Wrote %d headlines and %d KEV entries." % (len(unique), len(kev)))
+    if pt:
+        with open(PT_DATA, "w", encoding="utf-8") as fh:
+            json.dump(pt, fh, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+            fh.write("\n")
+    write_page(INDEX, render_index(dict(doc, _pt=pt), now))
+    for entry in weekly_entries:
+        write_page(os.path.join(WEEKLY_DIR, entry["key"] + ".html"), render_weekly_page(entry, year))
+    write_page(os.path.join(WEEKLY_DIR, "index.html"), render_weekly_index(weekly_entries, year))
+    for key, month in pt.items():
+        write_page(os.path.join(PT_DIR, key + ".html"), render_pt_page(key, month, year))
+    if os.path.isdir(PT_DIR):  # drop pages for months no longer in the data
+        for name in os.listdir(PT_DIR):
+            if re.fullmatch(r"\d{4}-\d{2}\.html", name) and name[:-5] not in pt:
+                os.remove(os.path.join(PT_DIR, name))
+    write_page(os.path.join(PT_DIR, "index.html"), render_pt_index(pt, year))
+    print("Wrote %d headlines, %d KEV entries, %d trending CVEs, %d EPSS scores, %d Patch Tuesday months, %d weekly pages." % (
+        len(unique), len(kev), len(trending), len(epss), len(pt), len(weekly_entries)))
     return 0
+
+
+def write_page(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(text)
 
 
 if __name__ == "__main__":

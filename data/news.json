@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T16:34:44Z",
- "hash": "99a49c736a525ce7e54cbd3b2c2c51a353dd005123adde27c8f8c55e3b882634",
+ "updated": "2026-12-06T19:09:56Z",
+ "hash": "b08cb19f9e3e3bda43ed6942cfc0d4c59a5f33775578cb99d356fff855c9f2e5",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-06T18:36:49Z",
+   "cves": []
+  },
+  {
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-06T17:23:14Z",
+   "cves": []
+  },
   {
    "title": "Monash IVF data breach exposes fertility, patient data",
    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
@@ -359,14 +375,6 @@
    "cves": []
   },
   {
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-04T13:05:24Z",
-   "cves": []
-  },
-  {
    "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
    "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
    "source": "Help Net Security",
@@ -456,14 +464,6 @@
    "cves": [
     "CVE-2026-136858"
    ]
-  },
-  {
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-04T10:50:25Z",
-   "cves": []
   },
   {
    "title": "UK Advances Targeted Ransomware Payment Ban",
@@ -1061,19 +1061,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-11T17:00:00Z",
-   "cves": [
-    "CVE-2026-0328"
-   ],
-   "rating": "Low",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
    "source": "Palo Alto Networks",
@@ -1083,6 +1070,19 @@
     "CVE-2026-0329"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0326",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0326"
+   ],
+   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1100,15 +1100,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
+   "title": "CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0323",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0324"
+    "CVE-2026-0323"
    ],
-   "rating": "Medium",
+   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1600,9 +1600,363 @@
   }
  ],
  "last24": {
-  "since": "2026-12-05T16:34:44Z",
+  "since": "2026-12-05T19:09:56Z",
   "kev": [],
   "advisories": [],
   "more": 0
- }
+ },
+ "trending": [
+  {
+   "cve": "CVE-2026-136858",
+   "count": 3,
+   "sources": [
+    "BleepingComputer",
+    "SecurityWeek",
+    "The Hacker News"
+   ],
+   "kev": false,
+   "latest": {
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "source": "BleepingComputer",
+    "published": "2026-12-04T19:18:19Z"
+   }
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "The Hacker News"
+   ],
+   "kev": true,
+   "latest": {
+    "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+    "source": "Help Net Security",
+    "published": "2026-12-04T10:56:23Z"
+   }
+  }
+ ],
+ "epss": {
+  "CVE-2026-90817": {
+   "epss": 0.37584,
+   "percentile": 0.98573,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-90436": {
+   "epss": 0.66633,
+   "percentile": 0.99303,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-87887": {
+   "epss": 0.01841,
+   "percentile": 0.79733,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-80326": {
+   "epss": 0.00605,
+   "percentile": 0.5041,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-80325": {
+   "epss": 0.00697,
+   "percentile": 0.54434,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-76466": {
+   "epss": 0.02697,
+   "percentile": 0.86401,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-61500": {
+   "epss": 0.5532,
+   "percentile": 0.99052,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-40217": {
+   "epss": 0.83124,
+   "percentile": 0.99678,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-20320": {
+   "epss": 0.02678,
+   "percentile": 0.86296,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-139934": {
+   "epss": 0.01499,
+   "percentile": 0.75151,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-136858": {
+   "epss": 0.01352,
+   "percentile": 0.72506,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-136716": {
+   "epss": 0.05559,
+   "percentile": 0.93067,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-134624": {
+   "epss": 0.0186,
+   "percentile": 0.79957,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-133968": {
+   "epss": 0.62874,
+   "percentile": 0.99216,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-133469": {
+   "epss": 0.33324,
+   "percentile": 0.98412,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-133324": {
+   "epss": 0.00973,
+   "percentile": 0.63224,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-133323": {
+   "epss": 0.12422,
+   "percentile": 0.96325,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-133311": {
+   "epss": 0.01128,
+   "percentile": 0.67433,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-133303": {
+   "epss": 0.01551,
+   "percentile": 0.75962,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-133275": {
+   "epss": 0.00903,
+   "percentile": 0.60984,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-132224": {
+   "epss": 0.01121,
+   "percentile": 0.67291,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-132165": {
+   "epss": 0.14952,
+   "percentile": 0.96807,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-131914": {
+   "epss": 0.04238,
+   "percentile": 0.91304,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-129448": {
+   "epss": 0.51769,
+   "percentile": 0.98974,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-129243": {
+   "epss": 0.71195,
+   "percentile": 0.99419,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-125350": {
+   "epss": 0.068,
+   "percentile": 0.9417,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-125160": {
+   "epss": 0.00857,
+   "percentile": 0.59679,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-124194": {
+   "epss": 0.24894,
+   "percentile": 0.9796,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-123890": {
+   "epss": 0.0493,
+   "percentile": 0.92367,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-123039": {
+   "epss": 0.03269,
+   "percentile": 0.88795,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-120705": {
+   "epss": 0.22743,
+   "percentile": 0.97785,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-116606": {
+   "epss": 0.77091,
+   "percentile": 0.99558,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-115731": {
+   "epss": 0.12579,
+   "percentile": 0.96354,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-114713": {
+   "epss": 0.10202,
+   "percentile": 0.95799,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-111793": {
+   "epss": 0.01316,
+   "percentile": 0.71762,
+   "date": "2026-12-04"
+  },
+  "CVE-2026-103406": {
+   "epss": 0.01822,
+   "percentile": 0.79512,
+   "date": "2026-12-04"
+  },
+  "CVE-2025-42884": {
+   "epss": 0.01102,
+   "percentile": 0.66808,
+   "date": "2026-12-04"
+  },
+  "CVE-2025-41450": {
+   "epss": 0.05092,
+   "percentile": 0.92584,
+   "date": "2026-12-04"
+  },
+  "CVE-2024-10441": {
+   "epss": 0.0309,
+   "percentile": 0.8813,
+   "date": "2026-12-04"
+  },
+  "CVE-2023-25915": {
+   "epss": 0.0294,
+   "percentile": 0.87558,
+   "date": "2026-12-04"
+  },
+  "CVE-2023-25914": {
+   "epss": 0.02184,
+   "percentile": 0.82999,
+   "date": "2026-12-04"
+  }
+ },
+ "mentions": [
+  {
+   "cve": "CVE-2026-58072",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "published": "2026-12-05T11:04:59Z"
+  },
+  {
+   "cve": "CVE-2026-80325",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "published": "2026-12-05T05:51:09Z"
+  },
+  {
+   "cve": "CVE-2026-136858",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "published": "2026-12-04T19:18:19Z"
+  },
+  {
+   "cve": "CVE-2026-114938",
+   "source": "SANS ISC",
+   "url": "https://isc.sans.edu/diary/rss/33576",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "published": "2026-12-04T17:26:31Z"
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+   "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+   "published": "2026-12-04T10:56:23Z"
+  },
+  {
+   "cve": "CVE-2026-136858",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "published": "2026-12-04T10:51:24Z"
+  },
+  {
+   "cve": "CVE-2026-124194",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+   "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+   "published": "2026-12-04T07:37:09Z"
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "published": "2026-12-04T04:19:14Z"
+  },
+  {
+   "cve": "CVE-2026-139281",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "published": "2026-12-03T18:23:43Z"
+  },
+  {
+   "cve": "CVE-2026-137330",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "published": "2026-12-03T09:33:45Z"
+  },
+  {
+   "cve": "CVE-2026-136858",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "published": "2026-12-03T06:44:42Z"
+  },
+  {
+   "cve": "CVE-2026-137285",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "published": "2026-12-02T14:57:04Z"
+  },
+  {
+   "cve": "CVE-2026-124827",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "published": "2026-12-02T13:30:23Z"
+  },
+  {
+   "cve": "CVE-2026-97631",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "published": "2026-12-01T16:31:45Z"
+  },
+  {
+   "cve": "CVE-2026-125812",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "published": "2026-12-01T06:20:22Z"
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "published": "2026-12-01T05:10:24Z"
+  }
+ ]
 }

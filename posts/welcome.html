@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Welcome to TheKader | TheKader</title>
-<meta name="description" content="Why TheKader exists and what it covers.">
+<meta name="description" content="What TheKader is, what is on the front page and how it is built.">
 <link rel="icon" type="image/png" href="/img/favicon-64.png">
 <link rel="stylesheet" href="/style.css">
 </head>
@@ -18,9 +18,22 @@
 
 <main class="wrap prose">
   <h1>Welcome to TheKader</h1>
-  <p>I'll use this space to document projects, learning paths, home lab work, and anything worth sharing as I build.</p>
-  <p>Cybersecurity has always been a core part of my work and my curiosity. I enjoy breaking down complex vulnerabilities, testing tools in my home lab, and learning how attackers think so I can build stronger defenses. My goal with this blog is to share what I learn, explain concepts in plain language, and help others strengthen their own security skills.</p>
-  <p>Over time, I'll be posting walkthroughs, security notes, and my thoughts on real-world risks, cloud security, and building a strong cyber mindset.</p>
+  <p class="lede">TheKader is a cybersecurity news page for people who find, fix and report on security risk. I run it. I work in vulnerability management, and I built this to show in one place what changed and what needs action.</p>
+
+  <h2>What's on the front page</h2>
+  <ul>
+    <li>The week in security is my write-up of the past seven days. Each item says what happened and what to do about it, with the sources linked.</li>
+    <li>Latest security news lists headlines from BleepingComputer, The Record, SecurityWeek, Krebs on Security, The Hacker News, Help Net Security and the SANS Internet Storm Center. Each one links to the original story.</li>
+    <li>Last 24 hours shows what CISA added to its Known Exploited Vulnerabilities catalog and what Microsoft, Cisco, Palo Alto Networks and Fortinet published in the past day, as each source states it. If nothing changed, it says so.</li>
+    <li>Known exploited this week lists the vulnerabilities CISA added to that catalog in the last seven days, with the federal patch deadline for each.</li>
+    <li>Vendor and government advisories come from CISA, Microsoft, Cisco, Palo Alto Networks and Fortinet.</li>
+  </ul>
+
+  <h2>How it is built</h2>
+  <p>The page rebuilds itself from public feeds five times a day. It shows the title, source and time of each story and links to the publisher. It does not copy articles.</p>
+
+  <h2>CVE Sentinel</h2>
+  <p>Every CVE ID on this site opens its report on <a href="https://cvesentinel.com/">CVE Sentinel</a>, which shows scoring, exploitation data and fix guidance for that vulnerability.</p>
 </main>
 
 <footer class="site-footer">

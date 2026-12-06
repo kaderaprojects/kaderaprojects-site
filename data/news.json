@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T16:33:07Z",
- "hash": "d78f68d81beaa57c127b5867cadad07d8ca401b1be2ca1091833e5765ced60c0",
+ "updated": "2026-12-06T16:34:44Z",
+ "hash": "99a49c736a525ce7e54cbd3b2c2c51a353dd005123adde27c8f8c55e3b882634",
  "sources": [
   {
    "name": "CISA",
@@ -1087,13 +1087,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0326",
+   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0326"
+    "CVE-2026-0327"
    ],
    "rating": "Low",
    "cvss": "",
@@ -1600,7 +1600,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-05T16:33:07Z",
+  "since": "2026-12-05T16:34:44Z",
   "kev": [],
   "advisories": [],
   "more": 0

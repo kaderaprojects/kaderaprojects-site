@@ -180,11 +180,19 @@ def build_items(source, data, now):
     kind = source["kind"]
     window = now - timedelta(days=NEWS_DAYS if kind == "news" else ADVISORY_DAYS)
     skip = tuple(p.lower() for p in source.get("skip_title_prefix", []))
+    skip_re = re.compile(source["skip_title_regex"]) if source.get("skip_title_regex") else None
+    max_age = source.get("max_cve_age_years")
     items = []
     for raw in parse_feed(data):
         title = clean_text(raw["title"], 220)
         if skip and title.lower().startswith(skip):
             continue
+        if skip_re and skip_re.search(title):
+            continue
+        if max_age is not None:
+            years = [int(m.group(1)) for m in CVE_RE.finditer(title)]
+            if years and max(years) < now.year - max_age:
+                continue
         url = safe_url(clean_text(raw["link"], 2000))
         published = parse_date(raw["date"])
         if not title or not url or published is None:

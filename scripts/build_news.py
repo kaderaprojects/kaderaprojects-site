@@ -455,7 +455,10 @@ def main(argv):
         seen_titles.add(key)
         unique.append(item)
 
-    content_hash = hashlib.sha256(json.dumps([unique, kev], sort_keys=True).encode()).hexdigest()
+    # Include this script in the hash so a layout change also rebuilds the page.
+    with open(os.path.abspath(__file__), "rb") as fh:
+        script_hash = hashlib.sha256(fh.read()).hexdigest()
+    content_hash = hashlib.sha256(json.dumps([unique, kev, script_hash], sort_keys=True).encode()).hexdigest()
     if content_hash == previous.get("hash") and not force and os.path.exists(INDEX):
         print("No new headlines. Nothing written.")
         return 0

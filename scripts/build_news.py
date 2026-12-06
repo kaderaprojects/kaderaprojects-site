@@ -564,7 +564,7 @@ def render_index(doc, now):
 
 
 NAV = [("news", "/", "News"), ("posts", "/posts/welcome.html", "Posts"),
-       ("about", "/about.html", "About"), ("security", "/security.html", "Security")]
+       ("about", "/about.html", "About")]
 
 
 def page(title, description, active, body, year):
@@ -593,7 +593,7 @@ def page(title, description, active, body, year):
   <div class="wrap">
     <p>Headlines link to the original publishers. TheKader shows titles, sources and dates only.</p>
     <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>.</p>
-    <p><a href="/about.html">About</a> &middot; <a href="/security.html">Security</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; %(year)d TheKader</p>
+    <p><a href="/about.html">About</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; %(year)d TheKader</p>
   </div>
 </footer>
 </body>

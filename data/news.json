@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T19:09:56Z",
- "hash": "b08cb19f9e3e3bda43ed6942cfc0d4c59a5f33775578cb99d356fff855c9f2e5",
+ "updated": "2026-12-06T19:14:20Z",
+ "hash": "3aabb7a43893db76b0e21732ba995bfd3bb4332f9cd436c93462a26335f7047e",
  "sources": [
   {
    "name": "CISA",
@@ -1048,15 +1048,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
+    "CVE-2026-0325"
    ],
-   "rating": "Medium",
+   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1087,15 +1087,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0327"
+    "CVE-2026-0330"
    ],
-   "rating": "Low",
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1600,7 +1600,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-05T19:09:56Z",
+  "since": "2026-12-05T19:14:20Z",
   "kev": [],
   "advisories": [],
   "more": 0

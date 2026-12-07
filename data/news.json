@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:03:25Z",
- "hash": "b261228d3ac56ca9492e935ddc7a0b46f9bb410f3e06318eb9583edbbad9e5e6",
+ "updated": "2026-12-07T16:05:53Z",
+ "hash": "e729edb889be8c7fc76fe48bc9c330c63472eee19385ff61fcc811e39b5f9d81",
  "sources": [
   {
    "name": "CISA",
@@ -94,9 +94,7 @@
    "kind": "news",
    "published": "2026-12-07T14:51:42Z",
    "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
+   "themes": []
   },
   {
    "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
@@ -138,9 +136,7 @@
    "kind": "news",
    "published": "2026-12-07T14:30:00Z",
    "cves": [],
-   "themes": [
-    "policy"
-   ]
+   "themes": []
   },
   {
    "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
@@ -268,9 +264,7 @@
    "kind": "news",
    "published": "2026-12-07T12:36:48Z",
    "cves": [],
-   "themes": [
-    "supply-chain"
-   ]
+   "themes": []
   },
   {
    "title": "TeamViewer urges customers to patch max severity RCE chain",
@@ -398,10 +392,7 @@
    "kind": "news",
    "published": "2026-12-07T08:28:10Z",
    "cves": [],
-   "themes": [
-    "identity",
-    "policy"
-   ]
+   "themes": []
   },
   {
    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -432,9 +423,7 @@
    "cves": [
     "CVE-2026-129817"
    ],
-   "themes": [
-    "ai-security"
-   ]
+   "themes": []
   },
   {
    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
@@ -483,9 +472,7 @@
    "kind": "news",
    "published": "2026-12-06T18:36:49Z",
    "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
+   "themes": []
   },
   {
    "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -1066,6 +1053,17 @@
    "revision": false
   },
   {
+   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-24T23:10:00Z",
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
    "source": "Palo Alto Networks",
@@ -1076,17 +1074,6 @@
     "CVE-2026-123007"
    ],
    "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-24T23:10:00Z",
-   "cves": [],
-   "rating": "Informational",
    "cvss": "",
    "revision": false
   },
@@ -1213,6 +1200,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0328"
+   ],
+   "rating": "Low",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
    "source": "Palo Alto Networks",
@@ -1222,19 +1222,6 @@
     "CVE-2026-0329"
    ],
    "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0326",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-11T17:00:00Z",
-   "cves": [
-    "CVE-2026-0326"
-   ],
-   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1252,15 +1239,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0323",
+   "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0323"
+    "CVE-2026-0324"
    ],
-   "rating": "Low",
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1752,7 +1739,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-06T16:03:25Z",
+  "since": "2026-12-06T16:05:53Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -2194,15 +2181,6 @@
    ]
   },
   {
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T14:51:42Z",
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
    "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
    "source": "Help Net Security",
@@ -2218,15 +2196,6 @@
    "published": "2026-12-07T14:32:00Z",
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "url": "https://therecord.media/reddit-online-safety-uk-fine",
-   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-   "source": "The Record",
-   "published": "2026-12-07T14:30:00Z",
-   "themes": [
-    "policy"
    ]
   },
   {
@@ -2304,15 +2273,6 @@
    ]
   },
   {
-   "url": "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/",
-   "title": "Hisense TV keeps tracking what you watch even with personalised ads turned off",
-   "source": "Help Net Security",
-   "published": "2026-12-07T12:36:48Z",
-   "themes": [
-    "supply-chain"
-   ]
-  },
-  {
    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
    "source": "SecurityWeek",
@@ -2378,25 +2338,6 @@
    ]
   },
   {
-   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "source": "The Hacker News",
-   "published": "2026-12-07T08:28:10Z",
-   "themes": [
-    "identity",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "source": "The Hacker News",
-   "published": "2026-12-07T05:42:14Z",
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
    "source": "BleepingComputer",
@@ -2410,15 +2351,6 @@
    "title": "Liberty Mutual investigates data breach after hackers email customers",
    "source": "BleepingComputer",
    "published": "2026-12-06T21:01:30Z",
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "source": "BleepingComputer",
-   "published": "2026-12-06T18:36:49Z",
    "themes": [
     "data-breaches"
    ]
@@ -2576,16 +2508,6 @@
    ]
   },
   {
-   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "source": "The Hacker News",
-   "published": "2026-12-04T11:01:47Z",
-   "themes": [
-    "supply-chain",
-    "ai-security"
-   ]
-  },
-  {
    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "source": "The Hacker News",
@@ -2601,15 +2523,6 @@
    "published": "2026-12-04T07:08:57Z",
    "themes": [
     "ransomware"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "source": "The Hacker News",
-   "published": "2026-12-04T04:19:14Z",
-   "themes": [
-    "policy"
    ]
   },
   {
@@ -2677,15 +2590,6 @@
    ]
   },
   {
-   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "title": "Patches Take Weeks, Here's What to Do Until Then",
-   "source": "The Hacker News",
-   "published": "2026-12-03T12:03:32Z",
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
    "source": "The Hacker News",
@@ -2712,15 +2616,6 @@
    "published": "2026-12-03T06:44:42Z",
    "themes": [
     "supply-chain"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "source": "The Hacker News",
-   "published": "2026-12-03T05:44:47Z",
-   "themes": [
-    "edge-devices"
    ]
   },
   {
@@ -2816,15 +2711,6 @@
    ]
   },
   {
-   "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-   "source": "The Hacker News",
-   "published": "2026-12-01T09:37:01Z",
-   "themes": [
-    "identity"
-   ]
-  },
-  {
    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
    "source": "The Hacker News",
@@ -2853,5 +2739,5 @@
    ]
   }
  ],
- "themes_hash": "e8fa6d84a35507badf8c0a83578e0fe1a6587f2daac5314a361674025bebe1e5"
+ "themes_hash": "358646b54651002484de8ab42d62840b46bbaddb62551dfbe16262e5513e8d46"
 }

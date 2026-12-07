@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T19:14:20Z",
- "hash": "3aabb7a43893db76b0e21732ba995bfd3bb4332f9cd436c93462a26335f7047e",
+ "updated": "2026-12-07T01:13:45Z",
+ "hash": "021c367a1c46c63afed3285f90c9b4c52c7b2cb11365deeb3341edfb5bfffbb5",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,38 @@
   }
  ],
  "items": [
+  {
+   "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-06T23:15:50Z",
+   "cves": []
+  },
+  {
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-06T21:27:55Z",
+   "cves": []
+  },
+  {
+   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "url": "https://isc.sans.edu/diary/rss/33578",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-06T21:21:01Z",
+   "cves": []
+  },
+  {
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-06T21:01:30Z",
+   "cves": []
+  },
   {
    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
@@ -327,27 +359,11 @@
    "cves": []
   },
   {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-04T15:00:10Z",
-   "cves": []
-  },
-  {
    "title": "Texas investigating cyberattack on state environmental agency",
    "url": "https://therecord.media/texas-cyberattack-environmental-outage",
    "source": "The Record",
    "kind": "news",
    "published": "2026-12-04T15:00:00Z",
-   "cves": []
-  },
-  {
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-04T14:15:23Z",
    "cves": []
   },
   {
@@ -529,14 +545,6 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-04T07:26:58Z",
-   "cves": []
-  },
-  {
-   "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T06:30:51Z",
    "cves": []
   },
   {
@@ -837,14 +845,6 @@
    "revision": false
   },
   {
-   "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33560",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-01T02:00:02Z",
-   "cves": []
-  },
-  {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -1048,15 +1048,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0325"
+    "CVE-2026-0330"
    ],
-   "rating": "Low",
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1087,15 +1087,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
+    "CVE-2026-0327"
    ],
-   "rating": "Medium",
+   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1600,7 +1600,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-05T19:14:20Z",
+  "since": "2026-12-06T01:13:45Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1641,208 +1641,208 @@
  "epss": {
   "CVE-2026-90817": {
    "epss": 0.37584,
-   "percentile": 0.98573,
-   "date": "2026-12-04"
+   "percentile": 0.98576,
+   "date": "2026-12-06"
   },
   "CVE-2026-90436": {
    "epss": 0.66633,
-   "percentile": 0.99303,
-   "date": "2026-12-04"
+   "percentile": 0.99305,
+   "date": "2026-12-06"
   },
   "CVE-2026-87887": {
    "epss": 0.01841,
-   "percentile": 0.79733,
-   "date": "2026-12-04"
+   "percentile": 0.79779,
+   "date": "2026-12-06"
   },
   "CVE-2026-80326": {
-   "epss": 0.00605,
-   "percentile": 0.5041,
-   "date": "2026-12-04"
+   "epss": 0.02527,
+   "percentile": 0.85449,
+   "date": "2026-12-06"
   },
   "CVE-2026-80325": {
-   "epss": 0.00697,
-   "percentile": 0.54434,
-   "date": "2026-12-04"
+   "epss": 0.03063,
+   "percentile": 0.88063,
+   "date": "2026-12-06"
   },
   "CVE-2026-76466": {
    "epss": 0.02697,
-   "percentile": 0.86401,
-   "date": "2026-12-04"
+   "percentile": 0.8643,
+   "date": "2026-12-06"
   },
   "CVE-2026-61500": {
    "epss": 0.5532,
-   "percentile": 0.99052,
-   "date": "2026-12-04"
+   "percentile": 0.99054,
+   "date": "2026-12-06"
   },
   "CVE-2026-40217": {
-   "epss": 0.83124,
-   "percentile": 0.99678,
-   "date": "2026-12-04"
+   "epss": 0.84032,
+   "percentile": 0.99695,
+   "date": "2026-12-06"
   },
   "CVE-2026-20320": {
    "epss": 0.02678,
-   "percentile": 0.86296,
-   "date": "2026-12-04"
+   "percentile": 0.86327,
+   "date": "2026-12-06"
   },
   "CVE-2026-139934": {
-   "epss": 0.01499,
-   "percentile": 0.75151,
-   "date": "2026-12-04"
+   "epss": 0.02827,
+   "percentile": 0.8708,
+   "date": "2026-12-06"
   },
   "CVE-2026-136858": {
-   "epss": 0.01352,
-   "percentile": 0.72506,
-   "date": "2026-12-04"
+   "epss": 0.01662,
+   "percentile": 0.77559,
+   "date": "2026-12-06"
   },
   "CVE-2026-136716": {
    "epss": 0.05559,
-   "percentile": 0.93067,
-   "date": "2026-12-04"
+   "percentile": 0.93085,
+   "date": "2026-12-06"
   },
   "CVE-2026-134624": {
    "epss": 0.0186,
-   "percentile": 0.79957,
-   "date": "2026-12-04"
+   "percentile": 0.80002,
+   "date": "2026-12-06"
   },
   "CVE-2026-133968": {
    "epss": 0.62874,
-   "percentile": 0.99216,
-   "date": "2026-12-04"
+   "percentile": 0.99218,
+   "date": "2026-12-06"
   },
   "CVE-2026-133469": {
    "epss": 0.33324,
-   "percentile": 0.98412,
-   "date": "2026-12-04"
+   "percentile": 0.98415,
+   "date": "2026-12-06"
   },
   "CVE-2026-133324": {
    "epss": 0.00973,
-   "percentile": 0.63224,
-   "date": "2026-12-04"
+   "percentile": 0.63286,
+   "date": "2026-12-06"
   },
   "CVE-2026-133323": {
    "epss": 0.12422,
-   "percentile": 0.96325,
-   "date": "2026-12-04"
+   "percentile": 0.96333,
+   "date": "2026-12-06"
   },
   "CVE-2026-133311": {
    "epss": 0.01128,
-   "percentile": 0.67433,
-   "date": "2026-12-04"
+   "percentile": 0.67498,
+   "date": "2026-12-06"
   },
   "CVE-2026-133303": {
    "epss": 0.01551,
-   "percentile": 0.75962,
-   "date": "2026-12-04"
+   "percentile": 0.76015,
+   "date": "2026-12-06"
   },
   "CVE-2026-133275": {
    "epss": 0.00903,
-   "percentile": 0.60984,
-   "date": "2026-12-04"
+   "percentile": 0.61049,
+   "date": "2026-12-06"
   },
   "CVE-2026-132224": {
    "epss": 0.01121,
-   "percentile": 0.67291,
-   "date": "2026-12-04"
+   "percentile": 0.67355,
+   "date": "2026-12-06"
   },
   "CVE-2026-132165": {
    "epss": 0.14952,
-   "percentile": 0.96807,
-   "date": "2026-12-04"
+   "percentile": 0.96814,
+   "date": "2026-12-06"
   },
   "CVE-2026-131914": {
    "epss": 0.04238,
-   "percentile": 0.91304,
-   "date": "2026-12-04"
+   "percentile": 0.91326,
+   "date": "2026-12-06"
   },
   "CVE-2026-129448": {
    "epss": 0.51769,
-   "percentile": 0.98974,
-   "date": "2026-12-04"
+   "percentile": 0.98977,
+   "date": "2026-12-06"
   },
   "CVE-2026-129243": {
-   "epss": 0.71195,
-   "percentile": 0.99419,
-   "date": "2026-12-04"
+   "epss": 0.38507,
+   "percentile": 0.98615,
+   "date": "2026-12-06"
   },
   "CVE-2026-125350": {
    "epss": 0.068,
-   "percentile": 0.9417,
-   "date": "2026-12-04"
+   "percentile": 0.94186,
+   "date": "2026-12-06"
   },
   "CVE-2026-125160": {
-   "epss": 0.00857,
-   "percentile": 0.59679,
-   "date": "2026-12-04"
+   "epss": 0.0092,
+   "percentile": 0.61555,
+   "date": "2026-12-06"
   },
   "CVE-2026-124194": {
    "epss": 0.24894,
-   "percentile": 0.9796,
-   "date": "2026-12-04"
+   "percentile": 0.97964,
+   "date": "2026-12-06"
   },
   "CVE-2026-123890": {
    "epss": 0.0493,
-   "percentile": 0.92367,
-   "date": "2026-12-04"
+   "percentile": 0.92386,
+   "date": "2026-12-06"
   },
   "CVE-2026-123039": {
    "epss": 0.03269,
-   "percentile": 0.88795,
-   "date": "2026-12-04"
+   "percentile": 0.8882,
+   "date": "2026-12-06"
   },
   "CVE-2026-120705": {
-   "epss": 0.22743,
-   "percentile": 0.97785,
-   "date": "2026-12-04"
+   "epss": 0.40193,
+   "percentile": 0.98675,
+   "date": "2026-12-06"
   },
   "CVE-2026-116606": {
    "epss": 0.77091,
-   "percentile": 0.99558,
-   "date": "2026-12-04"
+   "percentile": 0.9956,
+   "date": "2026-12-06"
   },
   "CVE-2026-115731": {
    "epss": 0.12579,
-   "percentile": 0.96354,
-   "date": "2026-12-04"
+   "percentile": 0.96363,
+   "date": "2026-12-06"
   },
   "CVE-2026-114713": {
    "epss": 0.10202,
-   "percentile": 0.95799,
-   "date": "2026-12-04"
+   "percentile": 0.9581,
+   "date": "2026-12-06"
   },
   "CVE-2026-111793": {
    "epss": 0.01316,
-   "percentile": 0.71762,
-   "date": "2026-12-04"
+   "percentile": 0.71822,
+   "date": "2026-12-06"
   },
   "CVE-2026-103406": {
    "epss": 0.01822,
-   "percentile": 0.79512,
-   "date": "2026-12-04"
+   "percentile": 0.79559,
+   "date": "2026-12-06"
   },
   "CVE-2025-42884": {
    "epss": 0.01102,
-   "percentile": 0.66808,
-   "date": "2026-12-04"
+   "percentile": 0.66876,
+   "date": "2026-12-06"
   },
   "CVE-2025-41450": {
    "epss": 0.05092,
-   "percentile": 0.92584,
-   "date": "2026-12-04"
+   "percentile": 0.92603,
+   "date": "2026-12-06"
   },
   "CVE-2024-10441": {
    "epss": 0.0309,
-   "percentile": 0.8813,
-   "date": "2026-12-04"
+   "percentile": 0.8816,
+   "date": "2026-12-06"
   },
   "CVE-2023-25915": {
-   "epss": 0.0294,
-   "percentile": 0.87558,
-   "date": "2026-12-04"
+   "epss": 0.02964,
+   "percentile": 0.87682,
+   "date": "2026-12-06"
   },
   "CVE-2023-25914": {
    "epss": 0.02184,
-   "percentile": 0.82999,
-   "date": "2026-12-04"
+   "percentile": 0.83037,
+   "date": "2026-12-06"
   }
  },
  "mentions": [

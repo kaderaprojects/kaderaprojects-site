@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T01:13:45Z",
- "hash": "021c367a1c46c63afed3285f90c9b4c52c7b2cb11365deeb3341edfb5bfffbb5",
+ "updated": "2026-12-07T13:29:15Z",
+ "hash": "c9f619993b2b10000f286c3caaf6bc9a30ecd19337721e80db4cd614abdf1821",
  "sources": [
   {
    "name": "CISA",
@@ -77,11 +77,227 @@
  ],
  "items": [
   {
-   "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T13:25:47Z",
+   "cves": []
+  },
+  {
+   "title": "Google previews a tool to catch AI assistants running up your bills",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
    "source": "Help Net Security",
    "kind": "news",
-   "published": "2026-12-06T23:15:50Z",
+   "published": "2026-12-07T13:06:01Z",
+   "cves": []
+  },
+  {
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-07T13:00:00Z",
+   "cves": []
+  },
+  {
+   "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T12:53:58Z",
+   "cves": []
+  },
+  {
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T12:49:10Z",
+   "cves": []
+  },
+  {
+   "title": "Hisense TV keeps tracking what you watch even with personalised ads turned off",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T12:36:48Z",
+   "cves": []
+  },
+  {
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T12:21:42Z",
+   "cves": []
+  },
+  {
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T12:00:38Z",
+   "cves": []
+  },
+  {
+   "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T11:55:53Z",
+   "cves": []
+  },
+  {
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T11:39:40Z",
+   "cves": []
+  },
+  {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T11:18:27Z",
+   "cves": []
+  },
+  {
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T11:03:36Z",
+   "cves": [
+    "CVE-2026-139934"
+   ]
+  },
+  {
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T10:49:47Z",
+   "cves": []
+  },
+  {
+   "title": "Android 18 beta adds safeguards against contactless payment fraud",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T10:12:35Z",
+   "cves": []
+  },
+  {
+   "title": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T09:38:55Z",
+   "cves": []
+  },
+  {
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T09:35:00Z",
+   "cves": []
+  },
+  {
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T09:34:17Z",
+   "cves": [
+    "CVE-2026-139934"
+   ]
+  },
+  {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T08:30:41Z",
+   "cves": []
+  },
+  {
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T08:28:10Z",
+   "cves": []
+  },
+  {
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T07:48:45Z",
+   "cves": []
+  },
+  {
+   "title": "How workflow changes increase agent security exposure",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T07:00:40Z",
+   "cves": []
+  },
+  {
+   "title": "What CISO board reporting should cover on strategy, exposure, and budget",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T06:30:37Z",
+   "cves": []
+  },
+  {
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T06:16:21Z",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "title": "Zizmor: Open-source static analysis tool for CI/CD systems",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T06:00:06Z",
+   "cves": []
+  },
+  {
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T05:42:14Z",
+   "cves": [
+    "CVE-2026-129817"
+   ]
+  },
+  {
+   "title": "Want an AI agent to do something it refused? Put the request in its plan",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T05:30:09Z",
+   "cves": []
+  },
+  {
+   "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/rss/33580",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-07T02:15:11Z",
    "cves": []
   },
   {
@@ -146,14 +362,6 @@
    "revision": true
   },
   {
-   "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
-   "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-06T09:00:13Z",
-   "cves": []
-  },
-  {
    "title": "Mixpanel discloses new security breach impacting customers",
    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
    "source": "BleepingComputer",
@@ -202,14 +410,6 @@
    "cves": []
   },
   {
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-05T14:10:19Z",
-   "cves": []
-  },
-  {
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
    "source": "The Hacker News",
@@ -254,14 +454,6 @@
    ]
   },
   {
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-04T21:56:42Z",
-   "cves": []
-  },
-  {
    "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
    "source": "Cisco",
@@ -278,24 +470,6 @@
    "source": "The Record",
    "kind": "news",
    "published": "2026-12-04T21:00:00Z",
-   "cves": []
-  },
-  {
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-04T19:18:19Z",
-   "cves": [
-    "CVE-2026-136858"
-   ]
-  },
-  {
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-04T18:09:49Z",
    "cves": []
   },
   {
@@ -367,43 +541,11 @@
    "cves": []
   },
   {
-   "title": "Polish public health institute restricts IT access after cyber incident",
-   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-04T14:13:00Z",
-   "cves": []
-  },
-  {
-   "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T13:22:43Z",
-   "cves": []
-  },
-  {
    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
    "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-04T13:18:36Z",
-   "cves": []
-  },
-  {
-   "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T12:41:06Z",
-   "cves": []
-  },
-  {
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-04T12:02:04Z",
    "cves": []
   },
   {
@@ -420,132 +562,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T11:50:11Z",
-   "cves": []
-  },
-  {
-   "title": "Chrome’s March 2027 certificate change puts some website operators on a deadline",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T11:43:14Z",
-   "cves": []
-  },
-  {
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-04T11:36:14Z",
-   "cves": []
-  },
-  {
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T11:34:01Z",
-   "cves": []
-  },
-  {
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-04T11:01:47Z",
-   "cves": []
-  },
-  {
-   "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T10:56:23Z",
-   "cves": [
-    "CVE-2026-87887"
-   ]
-  },
-  {
-   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T10:51:24Z",
-   "cves": [
-    "CVE-2026-136858"
-   ]
-  },
-  {
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T10:42:06Z",
-   "cves": []
-  },
-  {
-   "title": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T10:24:12Z",
-   "cves": []
-  },
-  {
-   "title": "DoorDash breached by attackers using AI, user data accessed",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T09:35:54Z",
-   "cves": []
-  },
-  {
-   "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T09:17:04Z",
-   "cves": []
-  },
-  {
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T08:54:17Z",
-   "cves": []
-  },
-  {
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T08:02:45Z",
-   "cves": []
-  },
-  {
-   "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-04T07:37:09Z",
-   "cves": [
-    "CVE-2026-124194"
-   ]
-  },
-  {
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-04T07:26:58Z",
-   "cves": []
   },
   {
    "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
@@ -595,14 +611,6 @@
    "rating": "High",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-03T16:51:28Z",
-   "cves": []
   },
   {
    "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
@@ -792,14 +800,6 @@
    "rating": "Critical",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33564",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-01T13:13:06Z",
-   "cves": []
   },
   {
    "title": "Nextgen Healthcare Mirth Connect",
@@ -1048,15 +1048,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
+    "CVE-2026-0325"
    ],
-   "rating": "Medium",
+   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1087,15 +1087,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0327"
+    "CVE-2026-0330"
    ],
-   "rating": "Low",
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1600,7 +1600,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-06T01:13:45Z",
+  "since": "2026-12-06T13:29:15Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1620,6 +1620,21 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "source": "BleepingComputer",
     "published": "2026-12-04T19:18:19Z"
+   }
+  },
+  {
+   "cve": "CVE-2026-139934",
+   "count": 2,
+   "sources": [
+    "BleepingComputer",
+    "SecurityWeek"
+   ],
+   "kev": true,
+   "latest": {
+    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+    "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+    "source": "SecurityWeek",
+    "published": "2026-12-07T11:03:36Z"
    }
   },
   {
@@ -1846,6 +1861,34 @@
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-139934",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "published": "2026-12-07T11:03:36Z"
+  },
+  {
+   "cve": "CVE-2026-139934",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "published": "2026-12-07T09:34:17Z"
+  },
+  {
+   "cve": "CVE-2026-145693",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "published": "2026-12-07T06:16:21Z"
+  },
+  {
+   "cve": "CVE-2026-129817",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "published": "2026-12-07T05:42:14Z"
+  },
   {
    "cve": "CVE-2026-58072",
    "source": "The Hacker News",

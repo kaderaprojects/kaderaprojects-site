@@ -562,6 +562,10 @@ def fmt_day_short(iso):
     return dt.strftime("%b %-d")
 
 
+def n_stories(n):
+    return "1 story" if n == 1 else "%d stories" % n
+
+
 def render_theme_browse(themed, counts):
     cards = []
     for t in THEMES:
@@ -573,10 +577,11 @@ def render_theme_browse(themed, counts):
             inner = '<p class="empty">No stories in the last %d days.</p>' % THEME_DAYS
         cards.append(
             '<article class="theme-card"><h3><a href="/theme/%s/">%s</a></h3>'
-            '<p class="note">%d stories in the last %d days</p>%s'
-            '<p class="more"><a href="/theme/%s/">All %d stories</a></p></article>' % (
-                e(t["slug"]), e(t["name"]), counts.get(t["slug"], 0), THEME_DAYS, inner,
-                e(t["slug"]), counts.get(t["slug"], 0)))
+            '<p class="note">%s in the last %d days</p>%s'
+            '<p class="more"><a href="/theme/%s/">%s</a></p></article>' % (
+                e(t["slug"]), e(t["name"]), n_stories(counts.get(t["slug"], 0)), THEME_DAYS, inner,
+                e(t["slug"]), "See it" if counts.get(t["slug"], 0) == 1
+                else "All %s" % n_stories(counts.get(t["slug"], 0))))
     return """
   <section class="theme-browse" aria-labelledby="by-theme">
     <h2 id="by-theme" class="section-title">Browse by theme</h2>
@@ -596,17 +601,18 @@ def render_theme_page(t, themed, counts, year):
     body = """
 <main class="wrap prose theme-page">
   <h1>%s</h1>
-  <p class="lede">%s %d stories in the last %d days, newest first. Each links to the original publisher.</p>
+  <p class="lede">%s %s in the last %d days, newest first. Each links to the original publisher.</p>
   %s
   <p class="note">Themes are assigned from the words in each headline, so a few will be off. Other themes: %s</p>
 </main>
-""" % (e(t["name"]), e(t["description"]), counts.get(t["slug"], 0), THEME_DAYS, body_list, others)
+""" % (e(t["name"]), e(t["description"]), n_stories(counts.get(t["slug"], 0)), THEME_DAYS, body_list, others)
     return page(title="%s | TheKader" % t["name"], description=t["description"], active="news", body=body, year=year)
 
 
 def render_theme_index(themed, counts, year):
-    rows = "".join('<li><a href="/theme/%s/">%s</a><p>%s %d stories in the last %d days.</p></li>' % (
-        e(t["slug"]), e(t["name"]), e(t["description"]), counts.get(t["slug"], 0), THEME_DAYS) for t in THEMES)
+    rows = "".join('<li><a href="/theme/%s/">%s</a><p>%s %s in the last %d days.</p></li>' % (
+        e(t["slug"]), e(t["name"]), e(t["description"]), n_stories(counts.get(t["slug"], 0)), THEME_DAYS)
+        for t in THEMES)
     body = """
 <main class="wrap prose theme-page">
   <h1>News by theme</h1>

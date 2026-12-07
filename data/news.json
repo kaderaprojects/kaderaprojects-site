@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T13:29:15Z",
- "hash": "c9f619993b2b10000f286c3caaf6bc9a30ecd19337721e80db4cd614abdf1821",
+ "updated": "2026-12-07T15:59:22Z",
+ "hash": "575521169beda42b8ac34cb05b7de92c13c2a11bd46f5d3ba351812c7f8b37f8",
  "sources": [
   {
    "name": "CISA",
@@ -77,6 +77,96 @@
  ],
  "items": [
   {
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T15:00:10Z",
+   "cves": []
+  },
+  {
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T14:51:42Z",
+   "cves": []
+  },
+  {
+   "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:40:49Z",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:37:44Z",
+   "cves": []
+  },
+  {
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-07T14:32:00Z",
+   "cves": []
+  },
+  {
+   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "url": "https://therecord.media/reddit-online-safety-uk-fine",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-07T14:30:00Z",
+   "cves": []
+  },
+  {
+   "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:27:32Z",
+   "cves": []
+  },
+  {
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T14:26:42Z",
+   "cves": []
+  },
+  {
+   "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:15:17Z",
+   "cves": []
+  },
+  {
+   "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T13:57:26Z",
+   "cves": []
+  },
+  {
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T13:44:30Z",
+   "cves": []
+  },
+  {
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
    "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
    "source": "SecurityWeek",
@@ -99,6 +189,16 @@
    "kind": "news",
    "published": "2026-12-07T13:00:00Z",
    "cves": []
+  },
+  {
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T12:56:26Z",
+   "cves": [
+    "CVE-2026-125690"
+   ]
   },
   {
    "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
@@ -191,14 +291,6 @@
    "cves": []
   },
   {
-   "title": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T09:38:55Z",
-   "cves": []
-  },
-  {
    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
    "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
    "source": "SecurityWeek",
@@ -241,22 +333,6 @@
    "cves": []
   },
   {
-   "title": "How workflow changes increase agent security exposure",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T07:00:40Z",
-   "cves": []
-  },
-  {
-   "title": "What CISO board reporting should cover on strategy, exposure, and budget",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T06:30:37Z",
-   "cves": []
-  },
-  {
    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
    "source": "The Hacker News",
@@ -267,14 +343,6 @@
    ]
   },
   {
-   "title": "Zizmor: Open-source static analysis tool for CI/CD systems",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T06:00:06Z",
-   "cves": []
-  },
-  {
    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
    "source": "The Hacker News",
@@ -283,14 +351,6 @@
    "cves": [
     "CVE-2026-129817"
    ]
-  },
-  {
-   "title": "Want an AI agent to do something it refused? Put the request in its plan",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T05:30:09Z",
-   "cves": []
   },
   {
    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
@@ -370,14 +430,6 @@
    "cves": []
   },
   {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-05T19:29:11Z",
-   "cves": []
-  },
-  {
    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
    "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
    "source": "SecurityWeek",
@@ -399,14 +451,6 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-05T17:28:53Z",
-   "cves": []
-  },
-  {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-05T15:05:15Z",
    "cves": []
   },
   {
@@ -442,16 +486,6 @@
    "kind": "news",
    "published": "2026-12-05T05:55:22Z",
    "cves": []
-  },
-  {
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-05T05:51:09Z",
-   "cves": [
-    "CVE-2026-80325"
-   ]
   },
   {
    "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
@@ -509,43 +543,11 @@
    ]
   },
   {
-   "title": "DoorDash says AI tools used to steal user data",
-   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-04T16:47:00Z",
-   "cves": []
-  },
-  {
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-04T16:16:11Z",
-   "cves": []
-  },
-  {
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
    "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-04T15:13:53Z",
-   "cves": []
-  },
-  {
-   "title": "Texas investigating cyberattack on state environmental agency",
-   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-04T15:00:00Z",
-   "cves": []
-  },
-  {
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T13:18:36Z",
    "cves": []
   },
   {
@@ -914,17 +916,6 @@
    "revision": false
   },
   {
-   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-24T23:10:00Z",
-   "cves": [],
-   "rating": "Informational",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
    "source": "Palo Alto Networks",
@@ -935,6 +926,17 @@
     "CVE-2026-123007"
    ],
    "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-24T23:10:00Z",
+   "cves": [],
+   "rating": "Informational",
    "cvss": "",
    "revision": false
   },
@@ -1048,15 +1050,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0325"
+    "CVE-2026-0330"
    ],
-   "rating": "Low",
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1087,15 +1089,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
+    "CVE-2026-0327"
    ],
-   "rating": "Medium",
+   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1600,7 +1602,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-06T13:29:15Z",
+  "since": "2026-12-06T15:59:22Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1620,6 +1622,21 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "source": "BleepingComputer",
     "published": "2026-12-04T19:18:19Z"
+   }
+  },
+  {
+   "cve": "CVE-2026-145693",
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "The Hacker News"
+   ],
+   "kev": false,
+   "latest": {
+    "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+    "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+    "source": "Help Net Security",
+    "published": "2026-12-07T14:40:49Z"
    }
   },
   {
@@ -1656,211 +1673,225 @@
  "epss": {
   "CVE-2026-90817": {
    "epss": 0.37584,
-   "percentile": 0.98576,
-   "date": "2026-12-06"
+   "percentile": 0.98579,
+   "date": "2026-12-07"
   },
   "CVE-2026-90436": {
-   "epss": 0.66633,
-   "percentile": 0.99305,
-   "date": "2026-12-06"
+   "epss": 0.70714,
+   "percentile": 0.99409,
+   "date": "2026-12-07"
   },
   "CVE-2026-87887": {
    "epss": 0.01841,
-   "percentile": 0.79779,
-   "date": "2026-12-06"
+   "percentile": 0.79794,
+   "date": "2026-12-07"
   },
   "CVE-2026-80326": {
    "epss": 0.02527,
-   "percentile": 0.85449,
-   "date": "2026-12-06"
+   "percentile": 0.85461,
+   "date": "2026-12-07"
   },
   "CVE-2026-80325": {
    "epss": 0.03063,
-   "percentile": 0.88063,
-   "date": "2026-12-06"
+   "percentile": 0.88074,
+   "date": "2026-12-07"
   },
   "CVE-2026-76466": {
    "epss": 0.02697,
-   "percentile": 0.8643,
-   "date": "2026-12-06"
+   "percentile": 0.86461,
+   "date": "2026-12-07"
   },
   "CVE-2026-61500": {
    "epss": 0.5532,
-   "percentile": 0.99054,
-   "date": "2026-12-06"
+   "percentile": 0.99055,
+   "date": "2026-12-07"
   },
   "CVE-2026-40217": {
    "epss": 0.84032,
-   "percentile": 0.99695,
-   "date": "2026-12-06"
+   "percentile": 0.99696,
+   "date": "2026-12-07"
   },
   "CVE-2026-20320": {
    "epss": 0.02678,
-   "percentile": 0.86327,
-   "date": "2026-12-06"
+   "percentile": 0.86357,
+   "date": "2026-12-07"
   },
   "CVE-2026-139934": {
    "epss": 0.02827,
-   "percentile": 0.8708,
-   "date": "2026-12-06"
+   "percentile": 0.87091,
+   "date": "2026-12-07"
   },
   "CVE-2026-136858": {
    "epss": 0.01662,
-   "percentile": 0.77559,
-   "date": "2026-12-06"
+   "percentile": 0.77576,
+   "date": "2026-12-07"
   },
   "CVE-2026-136716": {
    "epss": 0.05559,
-   "percentile": 0.93085,
-   "date": "2026-12-06"
+   "percentile": 0.9309,
+   "date": "2026-12-07"
   },
   "CVE-2026-134624": {
    "epss": 0.0186,
-   "percentile": 0.80002,
-   "date": "2026-12-06"
+   "percentile": 0.80017,
+   "date": "2026-12-07"
   },
   "CVE-2026-133968": {
    "epss": 0.62874,
-   "percentile": 0.99218,
-   "date": "2026-12-06"
+   "percentile": 0.99219,
+   "date": "2026-12-07"
   },
   "CVE-2026-133469": {
    "epss": 0.33324,
-   "percentile": 0.98415,
-   "date": "2026-12-06"
+   "percentile": 0.98417,
+   "date": "2026-12-07"
   },
   "CVE-2026-133324": {
    "epss": 0.00973,
-   "percentile": 0.63286,
-   "date": "2026-12-06"
+   "percentile": 0.63326,
+   "date": "2026-12-07"
   },
   "CVE-2026-133323": {
    "epss": 0.12422,
-   "percentile": 0.96333,
-   "date": "2026-12-06"
+   "percentile": 0.96337,
+   "date": "2026-12-07"
   },
   "CVE-2026-133311": {
    "epss": 0.01128,
-   "percentile": 0.67498,
-   "date": "2026-12-06"
+   "percentile": 0.67534,
+   "date": "2026-12-07"
   },
   "CVE-2026-133303": {
    "epss": 0.01551,
-   "percentile": 0.76015,
-   "date": "2026-12-06"
+   "percentile": 0.76032,
+   "date": "2026-12-07"
   },
   "CVE-2026-133275": {
    "epss": 0.00903,
-   "percentile": 0.61049,
-   "date": "2026-12-06"
+   "percentile": 0.61091,
+   "date": "2026-12-07"
   },
   "CVE-2026-132224": {
    "epss": 0.01121,
-   "percentile": 0.67355,
-   "date": "2026-12-06"
+   "percentile": 0.67392,
+   "date": "2026-12-07"
   },
   "CVE-2026-132165": {
    "epss": 0.14952,
-   "percentile": 0.96814,
-   "date": "2026-12-06"
+   "percentile": 0.96818,
+   "date": "2026-12-07"
   },
   "CVE-2026-131914": {
    "epss": 0.04238,
-   "percentile": 0.91326,
-   "date": "2026-12-06"
+   "percentile": 0.91332,
+   "date": "2026-12-07"
   },
   "CVE-2026-129448": {
    "epss": 0.51769,
-   "percentile": 0.98977,
-   "date": "2026-12-06"
+   "percentile": 0.98978,
+   "date": "2026-12-07"
   },
   "CVE-2026-129243": {
    "epss": 0.38507,
-   "percentile": 0.98615,
-   "date": "2026-12-06"
+   "percentile": 0.98617,
+   "date": "2026-12-07"
   },
   "CVE-2026-125350": {
    "epss": 0.068,
-   "percentile": 0.94186,
-   "date": "2026-12-06"
+   "percentile": 0.94191,
+   "date": "2026-12-07"
   },
   "CVE-2026-125160": {
    "epss": 0.0092,
-   "percentile": 0.61555,
-   "date": "2026-12-06"
+   "percentile": 0.61593,
+   "date": "2026-12-07"
   },
   "CVE-2026-124194": {
    "epss": 0.24894,
-   "percentile": 0.97964,
-   "date": "2026-12-06"
+   "percentile": 0.97967,
+   "date": "2026-12-07"
   },
   "CVE-2026-123890": {
    "epss": 0.0493,
-   "percentile": 0.92386,
-   "date": "2026-12-06"
+   "percentile": 0.92393,
+   "date": "2026-12-07"
   },
   "CVE-2026-123039": {
    "epss": 0.03269,
-   "percentile": 0.8882,
-   "date": "2026-12-06"
+   "percentile": 0.88831,
+   "date": "2026-12-07"
   },
   "CVE-2026-120705": {
    "epss": 0.40193,
-   "percentile": 0.98675,
-   "date": "2026-12-06"
+   "percentile": 0.98677,
+   "date": "2026-12-07"
   },
   "CVE-2026-116606": {
    "epss": 0.77091,
    "percentile": 0.9956,
-   "date": "2026-12-06"
+   "date": "2026-12-07"
   },
   "CVE-2026-115731": {
    "epss": 0.12579,
-   "percentile": 0.96363,
-   "date": "2026-12-06"
+   "percentile": 0.96368,
+   "date": "2026-12-07"
   },
   "CVE-2026-114713": {
    "epss": 0.10202,
-   "percentile": 0.9581,
-   "date": "2026-12-06"
+   "percentile": 0.95813,
+   "date": "2026-12-07"
   },
   "CVE-2026-111793": {
    "epss": 0.01316,
-   "percentile": 0.71822,
-   "date": "2026-12-06"
+   "percentile": 0.71846,
+   "date": "2026-12-07"
   },
   "CVE-2026-103406": {
    "epss": 0.01822,
-   "percentile": 0.79559,
-   "date": "2026-12-06"
+   "percentile": 0.79574,
+   "date": "2026-12-07"
   },
   "CVE-2025-42884": {
    "epss": 0.01102,
-   "percentile": 0.66876,
-   "date": "2026-12-06"
+   "percentile": 0.66913,
+   "date": "2026-12-07"
   },
   "CVE-2025-41450": {
    "epss": 0.05092,
-   "percentile": 0.92603,
-   "date": "2026-12-06"
+   "percentile": 0.92608,
+   "date": "2026-12-07"
   },
   "CVE-2024-10441": {
    "epss": 0.0309,
-   "percentile": 0.8816,
-   "date": "2026-12-06"
+   "percentile": 0.8817,
+   "date": "2026-12-07"
   },
   "CVE-2023-25915": {
    "epss": 0.02964,
-   "percentile": 0.87682,
-   "date": "2026-12-06"
+   "percentile": 0.87693,
+   "date": "2026-12-07"
   },
   "CVE-2023-25914": {
-   "epss": 0.02184,
-   "percentile": 0.83037,
-   "date": "2026-12-06"
+   "epss": 0.02202,
+   "percentile": 0.8319,
+   "date": "2026-12-07"
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-145693",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+   "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+   "published": "2026-12-07T14:40:49Z"
+  },
+  {
+   "cve": "CVE-2026-125690",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "published": "2026-12-07T12:56:26Z"
+  },
   {
    "cve": "CVE-2026-139934",
    "source": "SecurityWeek",

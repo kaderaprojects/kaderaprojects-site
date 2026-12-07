@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:11:43Z",
- "hash": "21121cfb3c21dce893b4f92158a02fd800e4750fd876e5e8612e8c03783cf457",
+ "updated": "2026-12-07T16:14:38Z",
+ "hash": "2b31cd34a678e787548072c1defdd22fcef78c6781e0b9fb1a276e6b620661ba",
  "sources": [
   {
    "name": "CISA",
@@ -1053,6 +1053,17 @@
    "revision": false
   },
   {
+   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-24T23:10:00Z",
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
    "source": "Palo Alto Networks",
@@ -1063,17 +1074,6 @@
     "CVE-2026-123007"
    ],
    "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-24T23:10:00Z",
-   "cves": [],
-   "rating": "Informational",
    "cvss": "",
    "revision": false
   },
@@ -1200,6 +1200,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0328"
+   ],
+   "rating": "Low",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
    "source": "Palo Alto Networks",
@@ -1207,32 +1220,6 @@
    "published": "2026-11-11T17:00:00Z",
    "cves": [
     "CVE-2026-0329"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-11T17:00:00Z",
-   "cves": [
-    "CVE-2026-0325"
-   ],
-   "rating": "Low",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-11T17:00:00Z",
-   "cves": [
-    "CVE-2026-0324"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1248,6 +1235,19 @@
     "CVE-2026-0327"
    ],
    "rating": "Low",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0324"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1739,7 +1739,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-06T16:11:43Z",
+  "since": "2026-12-06T16:14:38Z",
   "kev": [],
   "advisories": [],
   "more": 0

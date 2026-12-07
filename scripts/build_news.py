@@ -471,19 +471,20 @@ def load_themes():
     return hashlib.sha256(raw.encode()).hexdigest()
 
 
-def theme_hits(text):
+def theme_hits(text, min_hits=1):
     text = (text or "").lower()
     out = []
     for n, t in enumerate(THEMES):
         hits = sum(1 for p in t["patterns"] if p.search(text))
-        if hits:
+        if hits >= min_hits:
             out.append((-hits, n, t["slug"]))
     return [slug for _, _, slug in sorted(out)][:THEME_TAGS]
 
 
 def tag_item(title, summary=""):
-    """Title first. The feed summary is a fallback for headlines whose title names no theme."""
-    return theme_hits(title) or theme_hits((summary or "")[:THEME_SUMMARY_CHARS])
+    """Title first. The feed summary is a fallback for headlines whose title names no theme,
+    and there a theme needs two of its words, so one passing mention does not tag a story."""
+    return theme_hits(title) or theme_hits((summary or "")[:THEME_SUMMARY_CHARS], min_hits=2)
 
 
 def merge_themed(previous, fresh, now, retag):

@@ -1,5 +1,5 @@
 {
-  "_help": "Each headline gets up to two themes. A keyword matches a whole word or phrase, case ignored. End a keyword with * to match any word that starts with it (ransom* matches ransomware). Headlines are matched on their title first; the feed summary is used only when the title matches nothing. Order matters only to break ties.",
+  "_help": "Each headline gets up to two themes. A keyword matches a whole word or phrase, case ignored. End a keyword with * to match any word that starts with it (ransom* matches ransomware). Headlines are matched on their title first. When the title matches nothing, the feed summary is used, and there a theme needs two of its keywords. Order matters only to break ties.",
   "themes": [
     {
       "slug": "ransomware",
@@ -34,7 +34,7 @@
       "name": "Supply chain and open source",
       "short": "Supply chain",
       "description": "Attacks through software suppliers, open source packages and build systems.",
-      "keywords": ["supply chain", "supply-chain", "open source", "open-source", "npm", "pypi", "github", "gitlab", "ci/cd", "package*", "dependency", "dependencies", "maven", "rubygems", "crates.io", "docker hub", "malicious extension*", "browser extension*", "vs code", "vscode", "build agent*", "teamcity", "jenkins", "github actions", "third-party", "vendor breach"]
+      "keywords": ["supply chain", "supply-chain", "open source", "open-source", "npm", "pypi", "github", "gitlab", "ci/cd", "package*", "dependency", "dependencies", "maven", "rubygems", "crates.io", "docker hub", "malicious extension*", "browser extension*", "vs code", "vscode", "build agent*", "teamcity", "jenkins", "github actions", "vendor breach"]
     },
     {
       "slug": "data-breaches",

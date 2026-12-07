@@ -37,6 +37,8 @@ WEEKLY_ARCHIVE_SRC = os.path.join(ROOT, "content", "weekly")
 WEEKLY_DIR = os.path.join(ROOT, "weekly")
 PT_DATA = os.path.join(ROOT, "data", "patch-tuesday.json")
 PT_DIR = os.path.join(ROOT, "patch-tuesday")
+THEMES_FILE = os.path.join(ROOT, "scripts", "themes.json")
+THEME_DIR = os.path.join(ROOT, "theme")
 
 USER_AGENT = "TheKaderNewsBot/1.0 (+https://thekader.com/about.html)"
 TIMEOUT = 25
@@ -52,6 +54,9 @@ ADVISORY_DAYS = 30
 KEV_DAYS = 7
 PER_SOURCE = {"news": 12, "advisory": 10}
 SHOW = {"news": 40, "advisory": 30}
+NEWS_MIN = 12        # fewest headlines the front page shows
+ADV_MIN = 5          # fewest advisories the front page shows
+THEME_DAYS = 30
 
 # "Last 24 hours" box: which advisory sources count, and how many to show.
 LAST24_SOURCES = ("Microsoft MSRC", "Cisco", "Palo Alto Networks", "Fortinet PSIRT")
@@ -270,6 +275,8 @@ def build_items(source, data, now):
             "published": published.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "cves": find_cves(raw["title"], summary_text),
         }
+        if kind == "news":
+            item["_summary"] = summary_text[:THEME_SUMMARY_CHARS]  # used for tagging, never saved
         if kind == "advisory":
             rating, cvss = severity_facts(clean_text(raw["title"], 2000), summary_text)
             item["rating"] = rating
@@ -425,6 +432,250 @@ def build_trending(mentions, kev_ids):
                                 "source": latest["source"], "published": latest["published"]}})
     rows.sort(key=lambda r: (r["count"], r["latest"]["published"]), reverse=True)
     return rows[:TRENDING_MAX]
+
+
+# ---------------------------------------------------------------- themes
+
+THEME_SLUG_RE = re.compile(r"[a-z0-9][a-z0-9-]{0,39}")
+THEME_TAGS = 2
+THEME_SUMMARY_CHARS = 400
+THEMES = []          # filled by load_themes(); list of dicts with compiled patterns
+THEME_BY_SLUG = {}
+
+
+def load_themes():
+    """Read scripts/themes.json. A broken file stops the build, so the live site keeps its last good copy."""
+    with open(THEMES_FILE, encoding="utf-8") as fh:
+        raw = fh.read()
+    cfg = json.loads(raw)
+    themes, seen = [], set()
+    for t in cfg["themes"]:
+        slug = t["slug"]
+        if not THEME_SLUG_RE.fullmatch(slug) or slug in seen:
+            raise ValueError("bad or repeated theme slug: %r" % slug)
+        seen.add(slug)
+        pats = []
+        for kw in t["keywords"]:
+            kw = kw.strip().lower()
+            if not kw or len(kw) > 60:
+                raise ValueError("bad keyword in theme %s" % slug)
+            body = re.escape(kw[:-1]) + r"[a-z0-9-]*" if kw.endswith("*") else re.escape(kw)
+            pats.append(re.compile(r"(?<![a-z0-9])" + body + r"(?![a-z0-9])"))
+        themes.append({"slug": slug, "name": clean_text(t["name"], 60), "short": clean_text(t["short"], 24),
+                       "description": clean_text(t["description"], 200), "patterns": pats})
+    if not themes:
+        raise ValueError("themes.json has no themes")
+    THEMES[:] = themes
+    THEME_BY_SLUG.clear()
+    THEME_BY_SLUG.update({t["slug"]: t for t in themes})
+    return hashlib.sha256(raw.encode()).hexdigest()
+
+
+def theme_hits(text, min_hits=1):
+    text = (text or "").lower()
+    out = []
+    for n, t in enumerate(THEMES):
+        hits = sum(1 for p in t["patterns"] if p.search(text))
+        if hits >= min_hits:
+            out.append((-hits, n, t["slug"]))
+    return [slug for _, _, slug in sorted(out)][:THEME_TAGS]
+
+
+def tag_item(title, summary=""):
+    """Title first. The feed summary is a fallback for headlines whose title names no theme,
+    and there a theme needs two of its words, so one passing mention does not tag a story."""
+    return theme_hits(title) or theme_hits((summary or "")[:THEME_SUMMARY_CHARS], min_hits=2)
+
+
+def merge_themed(previous, fresh, now, retag):
+    """Keep a rolling record of tagged news stories for the theme pages."""
+    cutoff = (now - timedelta(days=THEME_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ceiling = (now + timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    merged = {}
+    for from_prev, s in [(True, s) for s in previous] + [(False, s) for s in fresh]:
+        try:
+            url = safe_url(s["url"])
+            if not url or not (cutoff <= s["published"] <= ceiling):
+                continue
+            title = clean_text(s["title"], 220)
+            themes = tag_item(title) if (from_prev and retag) else [x for x in s["themes"] if x in THEME_BY_SLUG]
+            if not themes:
+                merged.pop(url, None)
+                continue
+            merged[url] = {"url": url, "title": title, "source": clean_text(s["source"], 60),
+                           "published": s["published"], "themes": themes[:THEME_TAGS]}
+        except (KeyError, TypeError):
+            continue
+    # The same headline from two feeds counts once.
+    out, seen_titles = [], set()
+    for s in sorted(merged.values(), key=lambda s: (s["published"], s["url"]), reverse=True):
+        key = re.sub(r"[^a-z0-9]", "", s["title"].lower())
+        if key in seen_titles:
+            continue
+        seen_titles.add(key)
+        out.append(s)
+    return out
+
+
+def theme_counts(themed):
+    counts = {t["slug"]: 0 for t in THEMES}
+    for s in themed:
+        for slug in s["themes"]:
+            if slug in counts:
+                counts[slug] += 1
+    return counts
+
+
+def theme_tags(slugs):
+    links = ['<a class="theme-tag" href="/theme/%s/">%s</a>' % (e(s), e(THEME_BY_SLUG[s]["short"]))
+             for s in slugs or [] if s in THEME_BY_SLUG]
+    return '<p class="themes">%s</p>' % "".join(links) if links else ""
+
+
+def render_theme_chips(counts):
+    chips = "".join('<a class="chip" href="/theme/%s/">%s <span>%d</span></a>' % (
+        e(t["slug"]), e(t["short"]), counts.get(t["slug"], 0)) for t in THEMES)
+    return ('<nav class="theme-chips" aria-label="News by theme">%s'
+            '<a class="chip chip-all" href="/theme/">All themes</a></nav>') % chips
+
+
+def story_row(s, show_tags=True):
+    tags = s["themes"] if show_tags else []
+    return ('<li class="story"><a href="%s">%s</a>'
+            '<span class="story-meta"><span class="src">%s</span> <time datetime="%s">%s</time></span>%s</li>') % (
+        e(s["url"]), e(s["title"]), e(s["source"]), e(s["published"]), e(fmt_day_short(s["published"])),
+        theme_tags(tags))
+
+
+def fmt_day_short(iso):
+    dt = datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ET_ZONE)
+    return dt.strftime("%b %-d")
+
+
+def render_theme_browse(themed, counts):
+    cards = []
+    for t in THEMES:
+        stories = [s for s in themed if t["slug"] in s["themes"]][:3]
+        if stories:
+            rows = "".join(story_row(s, show_tags=False) for s in stories)
+            inner = '<ul class="story-list">%s</ul>' % rows
+        else:
+            inner = '<p class="empty">No stories in the last %d days.</p>' % THEME_DAYS
+        cards.append(
+            '<article class="theme-card"><h3><a href="/theme/%s/">%s</a></h3>'
+            '<p class="note">%d stories in the last %d days</p>%s'
+            '<p class="more"><a href="/theme/%s/">All %d stories</a></p></article>' % (
+                e(t["slug"]), e(t["name"]), counts.get(t["slug"], 0), THEME_DAYS, inner,
+                e(t["slug"]), counts.get(t["slug"], 0)))
+    return """
+  <section class="theme-browse" aria-labelledby="by-theme">
+    <h2 id="by-theme" class="section-title">Browse by theme</h2>
+    <p class="note">Headlines from the last %d days, sorted into themes by the words in each headline. A story can carry up to two themes.</p>
+    <div class="theme-grid">%s</div>
+  </section>""" % (THEME_DAYS, "".join(cards))
+
+
+def render_theme_page(t, themed, counts, year):
+    stories = [s for s in themed if t["slug"] in s["themes"]]
+    if stories:
+        body_list = '<ul class="story-list story-list-full">%s</ul>' % "".join(story_row(s) for s in stories)
+    else:
+        body_list = '<p class="empty">No stories with this theme in the last %d days.</p>' % THEME_DAYS
+    others = " &middot; ".join('<a href="/theme/%s/">%s</a>' % (e(o["slug"]), e(o["short"]))
+                               for o in THEMES if o["slug"] != t["slug"])
+    body = """
+<main class="wrap prose theme-page">
+  <h1>%s</h1>
+  <p class="lede">%s %d stories in the last %d days, newest first. Each links to the original publisher.</p>
+  %s
+  <p class="note">Themes are assigned from the words in each headline, so a few will be off. Other themes: %s</p>
+</main>
+""" % (e(t["name"]), e(t["description"]), counts.get(t["slug"], 0), THEME_DAYS, body_list, others)
+    return page(title="%s | TheKader" % t["name"], description=t["description"], active="news", body=body, year=year)
+
+
+def render_theme_index(themed, counts, year):
+    rows = "".join('<li><a href="/theme/%s/">%s</a><p>%s %d stories in the last %d days.</p></li>' % (
+        e(t["slug"]), e(t["name"]), e(t["description"]), counts.get(t["slug"], 0), THEME_DAYS) for t in THEMES)
+    body = """
+<main class="wrap prose theme-page">
+  <h1>News by theme</h1>
+  <p class="lede">Security headlines from the last %d days, sorted into themes by the words in each headline. A story can carry up to two themes.</p>
+  <ul class="archive-list">%s</ul>
+</main>
+""" % (THEME_DAYS, rows)
+    return page(title="News by theme | TheKader", description="Security headlines sorted by theme.",
+                active="news", body=body, year=year)
+
+
+# ---------------------------------------------------------------- column balance
+# The page has no scripts, so the build estimates how tall each column will be on a desktop
+# screen and picks how many headlines and advisories to show so the two end close together.
+
+def _lines(text, per_line):
+    return max(1, -(-len(text or "") // per_line))
+
+
+def est_news(item):
+    h = 22 + 28 * _lines(item["title"], 74) + 29
+    if item.get("themes"):
+        h += 30
+    if item.get("cves"):
+        h += 32 * _lines(" " * 17 * len(item["cves"]), 74)
+    return h
+
+
+def est_side_adv(item):
+    h = 22 + 25 * _lines(item["title"], 36) + 29
+    if item.get("cves"):
+        h += 32 * _lines(" " * 17 * len(item["cves"]), 34)
+    return h
+
+
+def est_weekly(text):
+    if not text:
+        return 0
+    h = 60
+    for block in re.split(r"</(?:p|h3|h2|li)>", text):
+        plain = WS_RE.sub(" ", TAG_RE.sub("", block)).strip()
+        if plain:
+            h += 14 + 26 * _lines(plain, 92)
+    return h
+
+
+def est_side_fixed(doc, kev_list):
+    h = 0
+    l24 = doc.get("last24") or {}
+    n24 = len(l24.get("kev") or []) + len(l24.get("advisories") or [])
+    h += 200 + 130 * n24
+    trending = doc.get("trending") or []
+    h += (150 + 95 * len(trending)) if trending else 170
+    h += 140 + 150 * len(kev_list)
+    if doc.get("_pt"):
+        h += 150
+    return h
+
+
+def balance_columns(weekly_h, side_fixed, news, advisories):
+    """Return (news_count, advisory_count) for the front page."""
+    best = None
+    for n in range(NEWS_MIN, min(SHOW["news"], len(news)) + 1):
+        main_h = weekly_h + 200 + sum(est_news(i) for i in news[:n])
+        side_h = side_fixed + 90
+        a = 0
+        while a < min(SHOW["advisory"], len(advisories)) and side_h + est_side_adv(advisories[a]) <= main_h + 60:
+            side_h += est_side_adv(advisories[a])
+            a += 1
+        if a < ADV_MIN:
+            a = min(ADV_MIN, len(advisories))
+            side_h = side_fixed + 90 + sum(est_side_adv(i) for i in advisories[:a])
+        gap = abs(main_h - side_h)
+        score = (gap, -n)
+        if best is None or score < best[0]:
+            best = (score, n, a)
+    if best is None:
+        return min(len(news), SHOW["news"]), min(len(advisories), SHOW["advisory"])
+    return best[1], best[2]
 
 
 # ---------------------------------------------------------------- Patch Tuesday
@@ -676,11 +927,12 @@ def render_item(item):
         '<div class="meta"><span class="tag tag-%s">%s</span>'
         '<span class="src">%s</span>'
         '<time datetime="%s">%s ET</time></div>'
-        '<h3><a href="%s">%s</a></h3>%s</article>'
+        '<h3><a href="%s">%s</a></h3>%s%s</article>'
     ) % (
         e(item["kind"]), e(LABEL.get(item["kind"], "News")), e(item["source"]),
         e(item["published"]), e(fmt_dt(item["published"])),
-        e(item["url"]), e(item["title"]), cve_links(item["cves"]),
+        e(item["url"]), e(item["title"]),
+        theme_tags(item.get("themes")) if item["kind"] == "news" else "", cve_links(item["cves"]),
     )
 
 
@@ -849,8 +1101,8 @@ def render_pt_teaser(pt):
 
 def render_index(doc, now):
     local_now = now.astimezone(ET_ZONE)
-    news = [i for i in doc["items"] if i["kind"] == "news"][: SHOW["news"]]
-    advisories = [i for i in doc["items"] if i["kind"] == "advisory"][: SHOW["advisory"]]
+    all_news = [i for i in doc["items"] if i["kind"] == "news"]
+    all_adv = [i for i in doc["items"] if i["kind"] == "advisory"]
 
     week_cut = (now - timedelta(days=KEV_DAYS)).date().isoformat()
     kev_week = [k for k in doc["kev"] if k["date_added"] >= week_cut]
@@ -866,13 +1118,18 @@ def render_index(doc, now):
         kev_note = "No additions to the CISA catalog in the last 7 days. Most recent entries:"
         kev_list = doc["kev"][:8]
 
+    weekly = load_weekly()
+    n_news, n_adv = balance_columns(est_weekly(weekly), est_side_fixed(doc, kev_list), all_news, all_adv)
+    news, advisories = all_news[:n_news], all_adv[:n_adv]
+    themed = doc.get("themed") or []
+    counts = theme_counts(themed)
+
     news_html = "".join(render_item(i) for i in news) or '<p class="empty">No headlines right now.</p>'
     adv_html = "".join(render_item(i) for i in advisories) or '<p class="empty">No advisories in the last 30 days.</p>'
     epss = doc.get("epss") or {}
     kev_html = "".join(render_kev(k, epss) for k in kev_list) or '<li class="empty">Catalog unavailable right now.</li>'
 
     updated = datetime.strptime(doc["updated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ET_ZONE)
-    weekly = load_weekly()
     weekly_html = ('\n      <article class="weekly" aria-labelledby="weekly-title">%s\n<p class="weekly-archive"><a href="/weekly/">All weekly write-ups</a></p></article>' % weekly.replace(
         '<h2 class="weekly-title">', '<h2 id="weekly-title" class="weekly-title">', 1)) if weekly else ""
 
@@ -891,7 +1148,9 @@ def render_index(doc, now):
     <div class="col-main">%(weekly)s
       <section class="news-block" aria-labelledby="latest">
         <h2 id="latest" class="section-title">Latest security news</h2>
+        %(chips)s
         %(news)s
+        <p class="more"><a href="/theme/">More headlines by theme</a></p>
       </section>
     </div>
     <div class="col-side">%(last24)s%(trending)s
@@ -900,12 +1159,12 @@ def render_index(doc, now):
         <p class="note">%(kev_note)s Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>. EPSS scores from <a href="https://www.first.org/epss/">FIRST</a>.</p>
         <ul class="kev-list">%(kev)s</ul>
       </section>%(pt)s
+      <section class="advisories" aria-labelledby="adv">
+        <h2 id="adv" class="section-title">Vendor and government advisories</h2>
+        %(adv)s
+      </section>
     </div>
-  </div>
-  <section class="advisories" aria-labelledby="adv">
-    <h2 id="adv" class="section-title">Vendor and government advisories</h2>
-    <div class="adv-grid">%(adv)s</div>
-  </section>
+  </div>%(browse)s
 </main>
 """ % {
         "today": e(local_now.strftime("%A, %B %-d, %Y")),
@@ -919,6 +1178,8 @@ def render_index(doc, now):
         "weekly": weekly_html,
         "trending": render_trending(doc),
         "pt": render_pt_teaser(doc.get("_pt") or {}),
+        "chips": render_theme_chips(counts),
+        "browse": render_theme_browse(themed, counts),
     }
     return page(
         title="TheKader | Cybersecurity news, advisories and exploited vulnerabilities",
@@ -1125,6 +1386,8 @@ def main(argv):
     with open(SOURCES, encoding="utf-8") as fh:
         config = json.load(fh)
     previous = load_previous()
+    themes_hash = load_themes()
+    retag = previous.get("themes_hash") != themes_hash
 
     items, status, ok, all_news = [], [], 0, []
     for source in config["feeds"]:
@@ -1166,6 +1429,23 @@ def main(argv):
         seen_titles.add(key)
         unique.append(item)
 
+    # Tag news by theme. Kept items from a failed feed have no summary, so they keep their old tags
+    # unless the word lists changed.
+    for item in unique + all_news:
+        if item["kind"] != "news":
+            continue
+        if "_summary" in item or retag or "themes" not in item:
+            item["themes"] = tag_item(item["title"], item.get("_summary", ""))
+    for item in unique + all_news:
+        item.pop("_summary", None)
+    themed = merge_themed(previous.get("themed") or [],
+                          [{"url": i["url"], "title": i["title"], "source": i["source"],
+                            "published": i["published"], "themes": i["themes"]} for i in all_news + unique
+                           if i["kind"] == "news"], now, retag)
+    tagged_now = sum(1 for i in unique if i["kind"] == "news" and i["themes"])
+    print("Themes: %d of %d headlines tagged, %d stories in the %d-day store." % (
+        tagged_now, sum(1 for i in unique if i["kind"] == "news"), len(themed), THEME_DAYS))
+
     # Include this script in the hash so a layout change also rebuilds the page.
     with open(os.path.abspath(__file__), "rb") as fh:
         script_hash = hashlib.sha256(fh.read()).hexdigest()
@@ -1187,9 +1467,11 @@ def main(argv):
     pt = update_patch_tuesday(load_patch_tuesday(), fixtures, now)
 
     content_hash = hashlib.sha256(
-        json.dumps([unique, kev, picked, stamp, script_hash, weekly_entries, trending, epss, pt],
+        json.dumps([unique, kev, picked, stamp, script_hash, weekly_entries, trending, epss, pt,
+                    themed, themes_hash],
                    sort_keys=True).encode()).hexdigest()
-    outputs = [INDEX, os.path.join(WEEKLY_DIR, "index.html"), os.path.join(PT_DIR, "index.html")]
+    outputs = [INDEX, os.path.join(WEEKLY_DIR, "index.html"), os.path.join(PT_DIR, "index.html"),
+               os.path.join(THEME_DIR, "index.html")]
     if content_hash == previous.get("hash") and not force and all(os.path.exists(o) for o in outputs):
         print("No new headlines. Nothing written.")
         return 0
@@ -1204,6 +1486,8 @@ def main(argv):
         "trending": trending,
         "epss": epss,
         "mentions": mentions,
+        "themed": themed,
+        "themes_hash": themes_hash,
     }
     year = now.astimezone(ET_ZONE).year
     os.makedirs(os.path.dirname(DATA), exist_ok=True)
@@ -1225,6 +1509,19 @@ def main(argv):
             if re.fullmatch(r"\d{4}-\d{2}\.html", name) and name[:-5] not in pt:
                 os.remove(os.path.join(PT_DIR, name))
     write_page(os.path.join(PT_DIR, "index.html"), render_pt_index(pt, year))
+    counts = theme_counts(themed)
+    for t in THEMES:
+        write_page(os.path.join(THEME_DIR, t["slug"], "index.html"), render_theme_page(t, themed, counts, year))
+    write_page(os.path.join(THEME_DIR, "index.html"), render_theme_index(themed, counts, year))
+    if os.path.isdir(THEME_DIR):  # drop pages for themes taken out of themes.json
+        for name in os.listdir(THEME_DIR):
+            old = os.path.join(THEME_DIR, name)
+            if THEME_SLUG_RE.fullmatch(name) and name not in THEME_BY_SLUG and os.path.isdir(old):
+                stale = os.path.join(old, "index.html")
+                if os.path.isfile(stale):
+                    os.remove(stale)
+                if not os.listdir(old):
+                    os.rmdir(old)
     print("Wrote %d headlines, %d KEV entries, %d trending CVEs, %d EPSS scores, %d Patch Tuesday months, %d weekly pages." % (
         len(unique), len(kev), len(trending), len(epss), len(pt), len(weekly_entries)))
     return 0

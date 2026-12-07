@@ -35,13 +35,13 @@ jobs:
         env:
           BRANCH: ${{ github.ref_name }}
         run: |
-          if [ -z "$(git status --porcelain -- index.html data/ weekly/ patch-tuesday/ content/weekly/)" ]; then
+          if [ -z "$(git status --porcelain -- index.html data/ weekly/ patch-tuesday/ theme/ content/weekly/)" ]; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for path in index.html data weekly patch-tuesday content/weekly; do
+          for path in index.html data weekly patch-tuesday theme content/weekly; do
             if [ -e "$path" ]; then git add -- "$path"; fi
           done
           git commit -m "Update headlines"

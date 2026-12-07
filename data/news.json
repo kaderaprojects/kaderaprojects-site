@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T13:29:15Z",
- "hash": "c9f619993b2b10000f286c3caaf6bc9a30ecd19337721e80db4cd614abdf1821",
+ "updated": "2026-12-07T16:05:53Z",
+ "hash": "e729edb889be8c7fc76fe48bc9c330c63472eee19385ff61fcc811e39b5f9d81",
  "sources": [
   {
    "name": "CISA",
@@ -77,12 +77,132 @@
  ],
  "items": [
   {
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T15:00:10Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-07T14:51:42Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:40:49Z",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:37:44Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-07T14:32:00Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "url": "https://therecord.media/reddit-online-safety-uk-fine",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-07T14:30:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:27:32Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-07T14:26:42Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T14:15:17Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
+  {
+   "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-07T13:57:26Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T13:44:30Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
    "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-07T13:25:47Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
   },
   {
    "title": "Google previews a tool to catch AI assistants running up your bills",
@@ -90,7 +210,10 @@
    "source": "Help Net Security",
    "kind": "news",
    "published": "2026-12-07T13:06:01Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
@@ -98,7 +221,19 @@
    "source": "The Record",
    "kind": "news",
    "published": "2026-12-07T13:00:00Z",
-   "cves": []
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-07T12:56:26Z",
+   "cves": [
+    "CVE-2026-125690"
+   ],
+   "themes": []
   },
   {
    "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
@@ -106,7 +241,10 @@
    "source": "Help Net Security",
    "kind": "news",
    "published": "2026-12-07T12:53:58Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "US Power Giant NRG Reveals Customer Data Theft",
@@ -114,7 +252,10 @@
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-07T12:49:10Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
   },
   {
    "title": "Hisense TV keeps tracking what you watch even with personalised ads turned off",
@@ -122,7 +263,8 @@
    "source": "Help Net Security",
    "kind": "news",
    "published": "2026-12-07T12:36:48Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "TeamViewer urges customers to patch max severity RCE chain",
@@ -130,7 +272,8 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-07T12:21:42Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
@@ -138,7 +281,10 @@
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-07T12:00:38Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
   },
   {
    "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
@@ -146,7 +292,10 @@
    "source": "Help Net Security",
    "kind": "news",
    "published": "2026-12-07T11:55:53Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
@@ -154,7 +303,8 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-07T11:39:40Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "NRG Energy discloses data breach exposing customer information",
@@ -162,7 +312,10 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-07T11:18:27Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
   },
   {
    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
@@ -172,6 +325,10 @@
    "published": "2026-12-07T11:03:36Z",
    "cves": [
     "CVE-2026-139934"
+   ],
+   "themes": [
+    "cloud-saas",
+    "policy"
    ]
   },
   {
@@ -180,7 +337,10 @@
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-07T10:49:47Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
   },
   {
    "title": "Android 18 beta adds safeguards against contactless payment fraud",
@@ -188,15 +348,8 @@
    "source": "Help Net Security",
    "kind": "news",
    "published": "2026-12-07T10:12:35Z",
-   "cves": []
-  },
-  {
-   "title": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T09:38:55Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
@@ -204,7 +357,10 @@
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-07T09:35:00Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
@@ -214,6 +370,10 @@
    "published": "2026-12-07T09:34:17Z",
    "cves": [
     "CVE-2026-139934"
+   ],
+   "themes": [
+    "cloud-saas",
+    "policy"
    ]
   },
   {
@@ -222,7 +382,8 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-07T08:30:41Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
@@ -230,7 +391,8 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-07T08:28:10Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -238,23 +400,8 @@
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-07T07:48:45Z",
-   "cves": []
-  },
-  {
-   "title": "How workflow changes increase agent security exposure",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T07:00:40Z",
-   "cves": []
-  },
-  {
-   "title": "What CISO board reporting should cover on strategy, exposure, and budget",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T06:30:37Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
@@ -264,15 +411,8 @@
    "published": "2026-12-07T06:16:21Z",
    "cves": [
     "CVE-2026-145693"
-   ]
-  },
-  {
-   "title": "Zizmor: Open-source static analysis tool for CI/CD systems",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T06:00:06Z",
-   "cves": []
+   ],
+   "themes": []
   },
   {
    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
@@ -282,15 +422,8 @@
    "published": "2026-12-07T05:42:14Z",
    "cves": [
     "CVE-2026-129817"
-   ]
-  },
-  {
-   "title": "Want an AI agent to do something it refused? Put the request in its plan",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-07T05:30:09Z",
-   "cves": []
+   ],
+   "themes": []
   },
   {
    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
@@ -298,7 +431,8 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-07T02:15:11Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -306,7 +440,10 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-06T21:27:55Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
@@ -314,7 +451,8 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-06T21:21:01Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "Liberty Mutual investigates data breach after hackers email customers",
@@ -322,7 +460,10 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-06T21:01:30Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
   },
   {
    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -330,7 +471,8 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-06T18:36:49Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -338,7 +480,11 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-06T17:23:14Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "policy"
+   ]
   },
   {
    "title": "Monash IVF data breach exposes fertility, patient data",
@@ -346,7 +492,10 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-06T15:13:25Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
   },
   {
    "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
@@ -367,15 +516,10 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-05T20:33:30Z",
-   "cves": []
-  },
-  {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-05T19:29:11Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
   },
   {
    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -383,7 +527,11 @@
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-05T18:48:22Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
   },
   {
    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -391,7 +539,10 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-05T18:12:30Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -399,15 +550,11 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-05T17:28:53Z",
-   "cves": []
-  },
-  {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-05T15:05:15Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
   },
   {
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -415,7 +562,8 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-05T11:17:01Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "The State of Cybersecurity in the Age of AI",
@@ -423,7 +571,10 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-05T11:16:48Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
@@ -433,7 +584,8 @@
    "published": "2026-12-05T11:04:59Z",
    "cves": [
     "CVE-2026-58072"
-   ]
+   ],
+   "themes": []
   },
   {
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -441,17 +593,8 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-05T05:55:22Z",
-   "cves": []
-  },
-  {
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-05T05:51:09Z",
-   "cves": [
-    "CVE-2026-80325"
-   ]
+   "cves": [],
+   "themes": []
   },
   {
    "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
@@ -470,7 +613,10 @@
    "source": "The Record",
    "kind": "news",
    "published": "2026-12-04T21:00:00Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
@@ -478,7 +624,11 @@
    "source": "The Record",
    "kind": "news",
    "published": "2026-12-04T17:30:00Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
   },
   {
    "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
@@ -506,23 +656,10 @@
    "published": "2026-12-04T17:26:31Z",
    "cves": [
     "CVE-2026-114938"
+   ],
+   "themes": [
+    "identity"
    ]
-  },
-  {
-   "title": "DoorDash says AI tools used to steal user data",
-   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-04T16:47:00Z",
-   "cves": []
-  },
-  {
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-04T16:16:11Z",
-   "cves": []
   },
   {
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
@@ -530,23 +667,10 @@
    "source": "SecurityWeek",
    "kind": "news",
    "published": "2026-12-04T15:13:53Z",
-   "cves": []
-  },
-  {
-   "title": "Texas investigating cyberattack on state environmental agency",
-   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-04T15:00:00Z",
-   "cves": []
-  },
-  {
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-04T13:18:36Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -569,7 +693,8 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-04T02:30:12Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
@@ -577,7 +702,8 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-03T22:54:45Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
@@ -696,7 +822,8 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-03T03:17:01Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
@@ -704,7 +831,8 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-03T02:00:03Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
@@ -712,7 +840,11 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-02T20:15:39Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
   },
   {
    "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
@@ -733,7 +865,10 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-02T19:03:55Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
@@ -754,7 +889,10 @@
    "source": "Krebs on Security",
    "kind": "news",
    "published": "2026-12-02T15:17:48Z",
-   "cves": []
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
   },
   {
    "title": "Defense Critical Infrastructure Community Coordination Guide",
@@ -773,7 +911,8 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-02T02:00:02Z",
-   "cves": []
+   "cves": [],
+   "themes": []
   },
   {
    "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
@@ -1048,13 +1187,26 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0325"
+    "CVE-2026-0330"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0328"
    ],
    "rating": "Low",
    "cvss": "",
@@ -1074,41 +1226,28 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0326",
+   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0326"
+    "CVE-2026-0327"
    ],
    "rating": "Low",
    "cvss": "",
    "revision": false
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
+    "CVE-2026-0324"
    ],
    "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0323",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-11T17:00:00Z",
-   "cves": [
-    "CVE-2026-0323"
-   ],
-   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1600,7 +1739,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-06T13:29:15Z",
+  "since": "2026-12-06T16:05:53Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1620,6 +1759,21 @@
     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "source": "BleepingComputer",
     "published": "2026-12-04T19:18:19Z"
+   }
+  },
+  {
+   "cve": "CVE-2026-145693",
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "The Hacker News"
+   ],
+   "kev": false,
+   "latest": {
+    "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+    "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+    "source": "Help Net Security",
+    "published": "2026-12-07T14:40:49Z"
    }
   },
   {
@@ -1656,211 +1810,225 @@
  "epss": {
   "CVE-2026-90817": {
    "epss": 0.37584,
-   "percentile": 0.98576,
-   "date": "2026-12-06"
+   "percentile": 0.98579,
+   "date": "2026-12-07"
   },
   "CVE-2026-90436": {
-   "epss": 0.66633,
-   "percentile": 0.99305,
-   "date": "2026-12-06"
+   "epss": 0.70714,
+   "percentile": 0.99409,
+   "date": "2026-12-07"
   },
   "CVE-2026-87887": {
    "epss": 0.01841,
-   "percentile": 0.79779,
-   "date": "2026-12-06"
+   "percentile": 0.79794,
+   "date": "2026-12-07"
   },
   "CVE-2026-80326": {
    "epss": 0.02527,
-   "percentile": 0.85449,
-   "date": "2026-12-06"
+   "percentile": 0.85461,
+   "date": "2026-12-07"
   },
   "CVE-2026-80325": {
    "epss": 0.03063,
-   "percentile": 0.88063,
-   "date": "2026-12-06"
+   "percentile": 0.88074,
+   "date": "2026-12-07"
   },
   "CVE-2026-76466": {
    "epss": 0.02697,
-   "percentile": 0.8643,
-   "date": "2026-12-06"
+   "percentile": 0.86461,
+   "date": "2026-12-07"
   },
   "CVE-2026-61500": {
    "epss": 0.5532,
-   "percentile": 0.99054,
-   "date": "2026-12-06"
+   "percentile": 0.99055,
+   "date": "2026-12-07"
   },
   "CVE-2026-40217": {
    "epss": 0.84032,
-   "percentile": 0.99695,
-   "date": "2026-12-06"
+   "percentile": 0.99696,
+   "date": "2026-12-07"
   },
   "CVE-2026-20320": {
    "epss": 0.02678,
-   "percentile": 0.86327,
-   "date": "2026-12-06"
+   "percentile": 0.86357,
+   "date": "2026-12-07"
   },
   "CVE-2026-139934": {
    "epss": 0.02827,
-   "percentile": 0.8708,
-   "date": "2026-12-06"
+   "percentile": 0.87091,
+   "date": "2026-12-07"
   },
   "CVE-2026-136858": {
    "epss": 0.01662,
-   "percentile": 0.77559,
-   "date": "2026-12-06"
+   "percentile": 0.77576,
+   "date": "2026-12-07"
   },
   "CVE-2026-136716": {
    "epss": 0.05559,
-   "percentile": 0.93085,
-   "date": "2026-12-06"
+   "percentile": 0.9309,
+   "date": "2026-12-07"
   },
   "CVE-2026-134624": {
    "epss": 0.0186,
-   "percentile": 0.80002,
-   "date": "2026-12-06"
+   "percentile": 0.80017,
+   "date": "2026-12-07"
   },
   "CVE-2026-133968": {
    "epss": 0.62874,
-   "percentile": 0.99218,
-   "date": "2026-12-06"
+   "percentile": 0.99219,
+   "date": "2026-12-07"
   },
   "CVE-2026-133469": {
    "epss": 0.33324,
-   "percentile": 0.98415,
-   "date": "2026-12-06"
+   "percentile": 0.98417,
+   "date": "2026-12-07"
   },
   "CVE-2026-133324": {
    "epss": 0.00973,
-   "percentile": 0.63286,
-   "date": "2026-12-06"
+   "percentile": 0.63326,
+   "date": "2026-12-07"
   },
   "CVE-2026-133323": {
    "epss": 0.12422,
-   "percentile": 0.96333,
-   "date": "2026-12-06"
+   "percentile": 0.96337,
+   "date": "2026-12-07"
   },
   "CVE-2026-133311": {
    "epss": 0.01128,
-   "percentile": 0.67498,
-   "date": "2026-12-06"
+   "percentile": 0.67534,
+   "date": "2026-12-07"
   },
   "CVE-2026-133303": {
    "epss": 0.01551,
-   "percentile": 0.76015,
-   "date": "2026-12-06"
+   "percentile": 0.76032,
+   "date": "2026-12-07"
   },
   "CVE-2026-133275": {
    "epss": 0.00903,
-   "percentile": 0.61049,
-   "date": "2026-12-06"
+   "percentile": 0.61091,
+   "date": "2026-12-07"
   },
   "CVE-2026-132224": {
    "epss": 0.01121,
-   "percentile": 0.67355,
-   "date": "2026-12-06"
+   "percentile": 0.67392,
+   "date": "2026-12-07"
   },
   "CVE-2026-132165": {
    "epss": 0.14952,
-   "percentile": 0.96814,
-   "date": "2026-12-06"
+   "percentile": 0.96818,
+   "date": "2026-12-07"
   },
   "CVE-2026-131914": {
    "epss": 0.04238,
-   "percentile": 0.91326,
-   "date": "2026-12-06"
+   "percentile": 0.91332,
+   "date": "2026-12-07"
   },
   "CVE-2026-129448": {
    "epss": 0.51769,
-   "percentile": 0.98977,
-   "date": "2026-12-06"
+   "percentile": 0.98978,
+   "date": "2026-12-07"
   },
   "CVE-2026-129243": {
    "epss": 0.38507,
-   "percentile": 0.98615,
-   "date": "2026-12-06"
+   "percentile": 0.98617,
+   "date": "2026-12-07"
   },
   "CVE-2026-125350": {
    "epss": 0.068,
-   "percentile": 0.94186,
-   "date": "2026-12-06"
+   "percentile": 0.94191,
+   "date": "2026-12-07"
   },
   "CVE-2026-125160": {
    "epss": 0.0092,
-   "percentile": 0.61555,
-   "date": "2026-12-06"
+   "percentile": 0.61593,
+   "date": "2026-12-07"
   },
   "CVE-2026-124194": {
    "epss": 0.24894,
-   "percentile": 0.97964,
-   "date": "2026-12-06"
+   "percentile": 0.97967,
+   "date": "2026-12-07"
   },
   "CVE-2026-123890": {
    "epss": 0.0493,
-   "percentile": 0.92386,
-   "date": "2026-12-06"
+   "percentile": 0.92393,
+   "date": "2026-12-07"
   },
   "CVE-2026-123039": {
    "epss": 0.03269,
-   "percentile": 0.8882,
-   "date": "2026-12-06"
+   "percentile": 0.88831,
+   "date": "2026-12-07"
   },
   "CVE-2026-120705": {
    "epss": 0.40193,
-   "percentile": 0.98675,
-   "date": "2026-12-06"
+   "percentile": 0.98677,
+   "date": "2026-12-07"
   },
   "CVE-2026-116606": {
    "epss": 0.77091,
    "percentile": 0.9956,
-   "date": "2026-12-06"
+   "date": "2026-12-07"
   },
   "CVE-2026-115731": {
    "epss": 0.12579,
-   "percentile": 0.96363,
-   "date": "2026-12-06"
+   "percentile": 0.96368,
+   "date": "2026-12-07"
   },
   "CVE-2026-114713": {
    "epss": 0.10202,
-   "percentile": 0.9581,
-   "date": "2026-12-06"
+   "percentile": 0.95813,
+   "date": "2026-12-07"
   },
   "CVE-2026-111793": {
    "epss": 0.01316,
-   "percentile": 0.71822,
-   "date": "2026-12-06"
+   "percentile": 0.71846,
+   "date": "2026-12-07"
   },
   "CVE-2026-103406": {
    "epss": 0.01822,
-   "percentile": 0.79559,
-   "date": "2026-12-06"
+   "percentile": 0.79574,
+   "date": "2026-12-07"
   },
   "CVE-2025-42884": {
    "epss": 0.01102,
-   "percentile": 0.66876,
-   "date": "2026-12-06"
+   "percentile": 0.66913,
+   "date": "2026-12-07"
   },
   "CVE-2025-41450": {
    "epss": 0.05092,
-   "percentile": 0.92603,
-   "date": "2026-12-06"
+   "percentile": 0.92608,
+   "date": "2026-12-07"
   },
   "CVE-2024-10441": {
    "epss": 0.0309,
-   "percentile": 0.8816,
-   "date": "2026-12-06"
+   "percentile": 0.8817,
+   "date": "2026-12-07"
   },
   "CVE-2023-25915": {
    "epss": 0.02964,
-   "percentile": 0.87682,
-   "date": "2026-12-06"
+   "percentile": 0.87693,
+   "date": "2026-12-07"
   },
   "CVE-2023-25914": {
-   "epss": 0.02184,
-   "percentile": 0.83037,
-   "date": "2026-12-06"
+   "epss": 0.02202,
+   "percentile": 0.8319,
+   "date": "2026-12-07"
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-145693",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+   "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+   "published": "2026-12-07T14:40:49Z"
+  },
+  {
+   "cve": "CVE-2026-125690",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "published": "2026-12-07T12:56:26Z"
+  },
   {
    "cve": "CVE-2026-139934",
    "source": "SecurityWeek",
@@ -2001,5 +2169,575 @@
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "published": "2026-12-01T05:10:24Z"
   }
- ]
+ ],
+ "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T15:00:10Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+   "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
+   "source": "Help Net Security",
+   "published": "2026-12-07T14:37:44Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "source": "The Record",
+   "published": "2026-12-07T14:32:00Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+   "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+   "source": "Help Net Security",
+   "published": "2026-12-07T14:27:32Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+   "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+   "source": "Help Net Security",
+   "published": "2026-12-07T14:15:17Z",
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+   "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
+   "source": "Help Net Security",
+   "published": "2026-12-07T13:57:26Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "source": "The Hacker News",
+   "published": "2026-12-07T13:44:30Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "source": "SecurityWeek",
+   "published": "2026-12-07T13:25:47Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
+   "title": "Google previews a tool to catch AI assistants running up your bills",
+   "source": "Help Net Security",
+   "published": "2026-12-07T13:06:01Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+   "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+   "source": "Help Net Security",
+   "published": "2026-12-07T12:53:58Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "source": "SecurityWeek",
+   "published": "2026-12-07T12:49:10Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "source": "SecurityWeek",
+   "published": "2026-12-07T12:00:38Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+   "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+   "source": "Help Net Security",
+   "published": "2026-12-07T11:55:53Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T11:18:27Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "source": "SecurityWeek",
+   "published": "2026-12-07T11:03:36Z",
+   "themes": [
+    "cloud-saas",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "source": "SecurityWeek",
+   "published": "2026-12-07T10:49:47Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "source": "SecurityWeek",
+   "published": "2026-12-07T09:35:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T09:34:17Z",
+   "themes": [
+    "cloud-saas",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T21:27:55Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T21:01:30Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T17:23:14Z",
+   "themes": [
+    "ai-security",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T15:13:25Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "source": "BleepingComputer",
+   "published": "2026-12-05T20:33:30Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "source": "BleepingComputer",
+   "published": "2026-12-05T19:29:11Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "source": "SecurityWeek",
+   "published": "2026-12-05T18:48:22Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "source": "The Hacker News",
+   "published": "2026-12-05T18:12:30Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "source": "The Hacker News",
+   "published": "2026-12-05T17:28:53Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "source": "BleepingComputer",
+   "published": "2026-12-05T15:05:15Z",
+   "themes": [
+    "edge-devices",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "source": "The Hacker News",
+   "published": "2026-12-05T11:16:48Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "source": "The Hacker News",
+   "published": "2026-12-05T05:51:09Z",
+   "themes": [
+    "cloud-saas",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "source": "The Record",
+   "published": "2026-12-04T21:00:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "source": "The Record",
+   "published": "2026-12-04T17:30:00Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://isc.sans.edu/diary/rss/33576",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "source": "SANS ISC",
+   "published": "2026-12-04T17:26:31Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "source": "SecurityWeek",
+   "published": "2026-12-04T15:13:53Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "source": "The Hacker News",
+   "published": "2026-12-04T12:02:04Z",
+   "themes": [
+    "supply-chain",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "source": "The Hacker News",
+   "published": "2026-12-04T11:36:14Z",
+   "themes": [
+    "ai-security",
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "source": "The Hacker News",
+   "published": "2026-12-04T07:26:58Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "source": "The Hacker News",
+   "published": "2026-12-04T07:08:57Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "source": "The Hacker News",
+   "published": "2026-12-03T18:23:43Z",
+   "themes": [
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "source": "The Hacker News",
+   "published": "2026-12-03T17:45:35Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "source": "The Hacker News",
+   "published": "2026-12-03T17:43:10Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "source": "The Hacker News",
+   "published": "2026-12-03T17:24:41Z",
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "source": "The Hacker News",
+   "published": "2026-12-03T17:04:49Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "source": "The Hacker News",
+   "published": "2026-12-03T14:13:09Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "source": "The Hacker News",
+   "published": "2026-12-03T12:34:55Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "source": "The Hacker News",
+   "published": "2026-12-03T08:56:46Z",
+   "themes": [
+    "data-breaches",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "source": "The Hacker News",
+   "published": "2026-12-03T07:03:36Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "source": "The Hacker News",
+   "published": "2026-12-03T06:44:42Z",
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://isc.sans.edu/diary/rss/33570",
+   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+   "source": "SANS ISC",
+   "published": "2026-12-02T20:15:39Z",
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://isc.sans.edu/diary/rss/33562",
+   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+   "source": "SANS ISC",
+   "published": "2026-12-02T19:03:55Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "source": "Krebs on Security",
+   "published": "2026-12-02T15:17:48Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "source": "The Hacker News",
+   "published": "2026-12-02T14:57:04Z",
+   "themes": [
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+   "source": "The Hacker News",
+   "published": "2026-12-02T11:30:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "source": "The Hacker News",
+   "published": "2026-12-02T06:22:12Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "source": "The Hacker News",
+   "published": "2026-12-01T16:31:45Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "source": "The Hacker News",
+   "published": "2026-12-01T15:40:23Z",
+   "themes": [
+    "ai-security",
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "source": "The Hacker News",
+   "published": "2026-12-01T12:36:27Z",
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "source": "The Hacker News",
+   "published": "2026-12-01T10:23:27Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "source": "The Hacker News",
+   "published": "2026-12-01T07:38:25Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "source": "The Hacker News",
+   "published": "2026-12-01T06:26:48Z",
+   "themes": [
+    "ai-security",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "source": "The Hacker News",
+   "published": "2026-12-01T05:27:31Z",
+   "themes": [
+    "ai-security"
+   ]
+  }
+ ],
+ "themes_hash": "358646b54651002484de8ab42d62840b46bbaddb62551dfbe16262e5513e8d46"
 }

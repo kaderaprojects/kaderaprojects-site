@@ -472,7 +472,8 @@ def load_themes():
             body = re.escape(kw[:-1]) + r"[a-z0-9-]*" if kw.endswith("*") else re.escape(kw)
             pats.append(re.compile(r"(?<![a-z0-9])" + body + r"(?![a-z0-9])"))
         themes.append({"slug": slug, "name": clean_text(t["name"], 60), "short": clean_text(t["short"], 24),
-                       "description": clean_text(t["description"], 200), "patterns": pats})
+                       "description": clean_text(t["description"], 200), "patterns": pats,
+                       "fills_gap": t.get("fills_gap") is True})
     if not themes:
         raise ValueError("themes.json has no themes")
     THEMES[:] = themes
@@ -487,8 +488,9 @@ def theme_hits(text, min_hits=1):
     for n, t in enumerate(THEMES):
         hits = sum(1 for p in t["patterns"] if p.search(text))
         if hits >= min_hits:
-            out.append((-hits, n, t["slug"]))
-    return [slug for _, _, slug in sorted(out)][:THEME_TAGS]
+            # A fills_gap theme only takes a slot the topical themes leave open.
+            out.append((t["fills_gap"], -hits, n, t["slug"]))
+    return [row[-1] for row in sorted(out)][:THEME_TAGS]
 
 
 def tag_item(title, summary=""):

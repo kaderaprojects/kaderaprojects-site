@@ -10,6 +10,7 @@ on:
     paths:
       - "scripts/**"
       - "content/**"
+      - "style.css"
       - ".github/workflows/update-news.yml"
 
 permissions: {}

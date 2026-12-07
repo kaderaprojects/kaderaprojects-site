@@ -29,6 +29,16 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def css_version():
+    """Short hash of style.css. The stylesheet link carries it so browsers and
+    the CDN fetch the new file whenever the styles change."""
+    with open(os.path.join(ROOT, "style.css"), "rb") as fh:
+        return hashlib.sha256(fh.read()).hexdigest()[:10]
+
+
+CSS_VERSION = css_version()
 SOURCES = os.path.join(ROOT, "scripts", "sources.json")
 DATA = os.path.join(ROOT, "data", "news.json")
 INDEX = os.path.join(ROOT, "index.html")
@@ -1344,7 +1354,7 @@ def page(title, description, active, body, year):
 <title>%(title)s</title>
 <meta name="description" content="%(description)s">
 <link rel="icon" type="image/png" href="/img/favicon-64.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=%(css)s">
 </head>
 <body>
 <header class="masthead">
@@ -1363,7 +1373,8 @@ def page(title, description, active, body, year):
 </footer>
 </body>
 </html>
-""" % {"title": e(title), "description": e(description), "nav": nav, "body": body, "year": year}
+""" % {"title": e(title), "description": e(description), "nav": nav, "body": body, "year": year,
+       "css": CSS_VERSION}
 
 
 # ---------------------------------------------------------------- main
@@ -1468,7 +1479,7 @@ def main(argv):
 
     content_hash = hashlib.sha256(
         json.dumps([unique, kev, picked, stamp, script_hash, weekly_entries, trending, epss, pt,
-                    themed, themes_hash],
+                    themed, themes_hash, CSS_VERSION],
                    sort_keys=True).encode()).hexdigest()
     outputs = [INDEX, os.path.join(WEEKLY_DIR, "index.html"), os.path.join(PT_DIR, "index.html"),
                os.path.join(THEME_DIR, "index.html")]

@@ -712,11 +712,19 @@ def month_name(key):
 PT_PARSER = 3
 PT_KEEP_PARSERS = (2, PT_PARSER)  # older months parsed by v2 stay until Microsoft revises them
 MS_VENDOR_FIX = 2  # CVRF Remediation Type for a vendor fix (security update)
+# Microsoft releases at 10 AM Pacific (17:00 or 18:00 UTC). Its month document can go up
+# hours earlier with a few cloud CVEs, so don't publish the month before this hour.
+PT_RELEASE_HOUR_UTC = 18
 
 
 def second_tuesday(key):
     first = datetime.strptime(key + "-01", "%Y-%m-%d").date()
     return first + timedelta(days=(1 - first.weekday()) % 7 + 7)
+
+
+def pt_released(key, now):
+    day = second_tuesday(key)
+    return day < now.date() or (day == now.date() and now.hour >= PT_RELEASE_HOUR_UTC)
 
 
 def previous_key(key):
@@ -746,7 +754,8 @@ def parse_cvrf(doc, msrc_id, key):
                        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(r.get("Date") or "")[:10]))
         first = dates[0] if dates else ""
         firsts[first[:7]] = firsts.get(first[:7], 0) + 1
-        if first != pt_day:
+        early = first != pt_day
+        if early:
             fixed_now = pt_day in dates and any(
                 r.get("Type") == MS_VENDOR_FIX for r in (v.get("Remediations") or []))
             if not (prev_pt < first < pt_day and fixed_now):
@@ -783,9 +792,11 @@ def parse_cvrf(doc, msrc_id, key):
             m = THIRD_PARTY_TITLE_RE.match(clean_text(raw_title, 300))
             if m and m.group(1).strip().lower() != "microsoft":
                 vendor = m.group(1).strip()
+        if early and vendor:
+            continue  # the early rule is for Microsoft's own fixes, not third-party CVEs it re-lists
         row = {"cve": cve, "title": title, "severity": severity, "impact": impacts[:2],
                "exploited": exploited, "disclosed": disclosed, "vendor": vendor}
-        if first != pt_day:
+        if early:
             row["first_published"] = first
         rows.append(row)
     rows.sort(key=lambda r: r["cve"])
@@ -823,10 +834,10 @@ def update_patch_tuesday(stored, fixtures, now):
         key = month_key(str(u.get("ID") or ""))
         released = parse_date(str(u.get("InitialReleaseDate") or ""))
         current = str(u.get("CurrentReleaseDate") or "")[:40]
-        if key and released and second_tuesday(key) <= now.date():
+        if key and released and pt_released(key, now):
             releases.append((released, key, u["ID"], current))
     releases.sort(reverse=True)
-    out = {k: v for k, v in stored.items() if v.get("parser") in PT_KEEP_PARSERS}
+    out = {k: v for k, v in stored.items() if v.get("parser") in PT_KEEP_PARSERS and pt_released(k, now)}
     for released, key, msrc_id, current in releases[:PT_BACKFILL]:
         # Only download a month again when Microsoft has revised it since our copy.
         if key in out and out[key].get("listing_current") == current and out[key].get("parser") == PT_PARSER:

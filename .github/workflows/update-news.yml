@@ -4,6 +4,9 @@ on:
   schedule:
     # 03:17, 11:17, 15:17, 19:17 and 23:17 UTC (about 10 PM, 6 AM, 10 AM, 2 PM and 6 PM Eastern)
     - cron: "17 3,11,15,19,23 * * *"
+    # Extra runs on Tuesday afternoons (UTC) so Patch Tuesday pages show up soon after Microsoft's
+    # 10 AM Pacific release. GitHub delays or skips scheduled runs when busy; more slots help.
+    - cron: "41 18,19,20,21,22 * * 2"
   workflow_dispatch:
   push:
     branches: [main, "claude/**"]

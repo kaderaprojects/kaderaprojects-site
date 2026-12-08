@@ -709,7 +709,9 @@ def month_name(key):
     return datetime.strptime(key, "%Y-%m").strftime("%B %Y")
 
 
-PT_PARSER = 2
+PT_PARSER = 3
+PT_KEEP_PARSERS = (2, PT_PARSER)  # older months parsed by v2 stay until Microsoft revises them
+MS_VENDOR_FIX = 2  # CVRF Remediation Type for a vendor fix (security update)
 
 
 def second_tuesday(key):
@@ -717,14 +719,24 @@ def second_tuesday(key):
     return first + timedelta(days=(1 - first.weekday()) % 7 + 7)
 
 
+def previous_key(key):
+    first = datetime.strptime(key + "-01", "%Y-%m-%d")
+    last_month = first - timedelta(days=1)
+    return last_month.strftime("%Y-%m")
+
+
 def parse_cvrf(doc, msrc_id, key):
     """Pull per-CVE facts from Microsoft's CVRF JSON, as Microsoft states them.
 
-    A month's CVRF document also carries every older CVE Microsoft revised that month,
-    so keep only CVEs first published on that month's Patch Tuesday (second Tuesday).
+    A month's CVRF document also carries every older CVE Microsoft revised that month.
+    Keep CVEs first published on that month's Patch Tuesday (second Tuesday), plus CVEs
+    Microsoft published earlier in the cycle (after the previous Patch Tuesday) whose
+    security update ships on this Patch Tuesday, such as a zero-day disclosed with only
+    a mitigation. Those carry a revision dated Patch Tuesday and a vendor fix.
     The assigning CNA comes from the note with Type 8.
     """
     pt_day = second_tuesday(key).isoformat()
+    prev_pt = second_tuesday(previous_key(key)).isoformat()
     rows, cnas, firsts = [], {}, {}
     for v in doc.get("Vulnerability") or []:
         cve = str(v.get("CVE") or "").upper().strip()
@@ -735,7 +747,10 @@ def parse_cvrf(doc, msrc_id, key):
         first = dates[0] if dates else ""
         firsts[first[:7]] = firsts.get(first[:7], 0) + 1
         if first != pt_day:
-            continue
+            fixed_now = pt_day in dates and any(
+                r.get("Type") == MS_VENDOR_FIX for r in (v.get("Remediations") or []))
+            if not (prev_pt < first < pt_day and fixed_now):
+                continue
         cna = ""
         for n in v.get("Notes") or []:
             if n.get("Type") == 8:
@@ -768,8 +783,11 @@ def parse_cvrf(doc, msrc_id, key):
             m = THIRD_PARTY_TITLE_RE.match(clean_text(raw_title, 300))
             if m and m.group(1).strip().lower() != "microsoft":
                 vendor = m.group(1).strip()
-        rows.append({"cve": cve, "title": title, "severity": severity, "impact": impacts[:2],
-                     "exploited": exploited, "disclosed": disclosed, "vendor": vendor})
+        row = {"cve": cve, "title": title, "severity": severity, "impact": impacts[:2],
+               "exploited": exploited, "disclosed": disclosed, "vendor": vendor}
+        if first != pt_day:
+            row["first_published"] = first
+        rows.append(row)
     rows.sort(key=lambda r: r["cve"])
     revised = str((doc.get("DocumentTracking") or {}).get("CurrentReleaseDate") or "")[:10]
     print("%-20s %s: %d CVEs first published %s, by CNA %s; first-published months %s" % (
@@ -808,7 +826,7 @@ def update_patch_tuesday(stored, fixtures, now):
         if key and released and second_tuesday(key) <= now.date():
             releases.append((released, key, u["ID"], current))
     releases.sort(reverse=True)
-    out = {k: v for k, v in stored.items() if v.get("parser") == PT_PARSER}
+    out = {k: v for k, v in stored.items() if v.get("parser") in PT_KEEP_PARSERS}
     for released, key, msrc_id, current in releases[:PT_BACKFILL]:
         # Only download a month again when Microsoft has revised it since our copy.
         if key in out and out[key].get("listing_current") == current and out[key].get("parser") == PT_PARSER:

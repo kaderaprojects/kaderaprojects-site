@@ -709,7 +709,7 @@ def month_name(key):
     return datetime.strptime(key, "%Y-%m").strftime("%B %Y")
 
 
-PT_PARSER = 3
+PT_PARSER = 4
 PT_KEEP_PARSERS = (2, PT_PARSER)  # older months parsed by v2 stay until Microsoft revises them
 MS_VENDOR_FIX = 2  # CVRF Remediation Type for a vendor fix (security update)
 # Microsoft releases at 10 AM Pacific (17:00 or 18:00 UTC). Its month document can go up
@@ -828,7 +828,7 @@ def update_patch_tuesday(stored, fixtures, now):
         listing = json.loads(fetch(MSRC_UPDATES, fixtures, accept="application/json"))
     except Exception as exc:
         print("%-20s failed, kept previous (%s)" % ("MSRC CVRF", type(exc).__name__))
-        return stored
+        return {k: v for k, v in stored.items() if pt_released(k, now)}
     releases = []
     for u in listing.get("value") or []:
         key = month_key(str(u.get("ID") or ""))

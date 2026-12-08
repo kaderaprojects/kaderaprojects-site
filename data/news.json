@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:25:12Z",
- "hash": "72f67f8632976a1c5d3e63714bc807694241890619caae32e0af7a7a9ad490d5",
+ "updated": "2026-12-08T22:36:50Z",
+ "hash": "a12dbd47fa309859e67053b1e1b74e4a7309f33dfcff87e8e97d1de6a48b11ce",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,17 @@
   }
  ],
  "items": [
+  {
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-08T22:26:09Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
    "url": "https://isc.sans.edu/diary/rss/33588",
@@ -798,17 +809,6 @@
    "themes": []
   },
   {
-   "title": "Woolworths shuts down website, online shopping after new breach",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-08T08:38:40Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
    "source": "The Hacker News",
@@ -1220,13 +1220,26 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
+   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0325"
+    "CVE-2026-0330"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-11T17:00:00Z",
+   "cves": [
+    "CVE-2026-0328"
    ],
    "rating": "Low",
    "cvss": "",
@@ -1259,28 +1272,15 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+   "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0330"
+    "CVE-2026-0324"
    ],
    "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0323",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-11T17:00:00Z",
-   "cves": [
-    "CVE-2026-0323"
-   ],
-   "rating": "Low",
    "cvss": "",
    "revision": false
   },
@@ -1772,7 +1772,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-07T22:25:12Z",
+  "since": "2026-12-07T22:36:50Z",
   "kev": [
    {
     "cve": "CVE-2026-145693",
@@ -2341,6 +2341,15 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T22:26:09Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://isc.sans.edu/diary/rss/33588",
    "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",

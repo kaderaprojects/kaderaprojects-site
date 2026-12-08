@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T10:17:14Z",
- "hash": "b8958b5fe4c41dd03b846988f7dd680194fafca65b1b20b735ab9cc960ca9aa9",
+ "updated": "2026-12-08T10:19:06Z",
+ "hash": "12b2922b197764e6a6adbdb77acadb11061455d7216699f8b659109865dad7ae",
  "sources": [
   {
    "name": "CISA",
@@ -1740,7 +1740,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-07T10:17:14Z",
+  "since": "2026-12-07T10:19:06Z",
   "kev": [
    {
     "cve": "CVE-2026-145693",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:36:50Z",
- "hash": "a12dbd47fa309859e67053b1e1b74e4a7309f33dfcff87e8e97d1de6a48b11ce",
+ "updated": "2026-12-09T07:10:48Z",
+ "hash": "ec4b1e39ff3af22a4e4fd8a82e0bdb95a3e95c830657bbe63d1e29eef5b8b665",
  "sources": [
   {
    "name": "CISA",
@@ -54,7 +54,7 @@
    "name": "Krebs on Security",
    "kind": "news",
    "status": "ok",
-   "items": 1
+   "items": 2
   },
   {
    "name": "The Hacker News",
@@ -76,6 +76,104 @@
   }
  ],
  "items": [
+  {
+   "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T07:00:50Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T06:30:47Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Three questions your board will ask about AI agents in 2027 Standfirst",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T06:00:56Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Cargo thieves are bringing highway hijackings to the inbox",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T05:30:19Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "AI agent governance has an off switch problem",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T05:00:35Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-09T04:52:38Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33590",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-09T02:00:02Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "kind": "news",
+   "published": "2026-12-09T00:42:14Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-08T22:56:57Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
@@ -718,24 +816,6 @@
    ]
   },
   {
-   "title": "Arctic Wolf’s new review helps security teams assess quantum risk",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T11:18:47Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "WhatsApp rolls out Scam Alerts to flag scam-like messages from non-contacts",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T11:07:30Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
    "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
    "source": "SecurityWeek",
@@ -776,30 +856,6 @@
    ]
   },
   {
-   "title": "Australia Post discloses data breach affecting 5 million customers",
-   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-08T09:57:06Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T09:39:44Z",
-   "cves": [
-    "CVE-2026-125690"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
    "source": "The Hacker News",
@@ -814,29 +870,6 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-08T07:44:42Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "AI vulnerability discovery runs inside the Windows build pipeline",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T07:30:59Z",
-   "cves": [
-    "CVE-2026-33827"
-   ],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "What health data resilience looks like when a vendor goes down",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T07:00:57Z",
    "cves": [],
    "themes": []
   },
@@ -901,18 +934,6 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-07T16:12:42Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-07T13:44:30Z",
    "cves": [],
    "themes": [
     "ai-security",
@@ -1038,15 +1059,6 @@
    "rating": "High",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-   "url": "https://isc.sans.edu/diary/rss/33546",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-03T03:17:01Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
@@ -1259,13 +1271,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing (Severity: LOW)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0326",
+   "title": "CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0327",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-11-11T17:00:00Z",
    "cves": [
-    "CVE-2026-0326"
+    "CVE-2026-0327"
    ],
    "rating": "Low",
    "cvss": "",
@@ -1772,18 +1784,8 @@
   }
  ],
  "last24": {
-  "since": "2026-12-07T22:36:50Z",
-  "kev": [
-   {
-    "cve": "CVE-2026-145693",
-    "vendor": "Microsoft",
-    "product": "Exchange Server",
-    "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-    "date_added": "2026-12-07",
-    "due_date": "2026-12-10",
-    "ransomware": false
-   }
-  ],
+  "since": "2026-12-08T07:10:48Z",
+  "kev": [],
   "advisories": [
    {
     "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
@@ -2341,6 +2343,79 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
+   "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
+   "source": "Help Net Security",
+   "published": "2026-12-09T07:00:50Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
+   "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development",
+   "source": "Help Net Security",
+   "published": "2026-12-09T06:30:47Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/",
+   "title": "Three questions your board will ask about AI agents in 2027 Standfirst",
+   "source": "Help Net Security",
+   "published": "2026-12-09T06:00:56Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/",
+   "title": "Cargo thieves are bringing highway hijackings to the inbox",
+   "source": "Help Net Security",
+   "published": "2026-12-09T05:30:19Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/",
+   "title": "AI agent governance has an off switch problem",
+   "source": "Help Net Security",
+   "published": "2026-12-09T05:00:35Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "source": "The Hacker News",
+   "published": "2026-12-09T04:52:38Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "source": "Krebs on Security",
+   "published": "2026-12-09T00:42:14Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T22:56:57Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",

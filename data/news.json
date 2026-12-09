@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T07:41:47Z",
- "hash": "b0226ddb4f7feb45d3bed656a95568afb95455b97a181d3cf9a321b7c2a92dfa",
+ "updated": "2026-12-09T11:35:54Z",
+ "hash": "fea37a2ea4c6aa502d617c7e101dee57a94399e7187d977612675c20e89ab402",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,141 @@
   }
  ],
  "items": [
+  {
+   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-09T11:30:21Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Anthropic tests giving Claude agents their own credentials",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T11:05:17Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
+  {
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-09T11:00:00Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "Cyberattacks Hit Several Munich Re Group Companies",
+   "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-09T10:54:02Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-09T10:50:25Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T10:08:39Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-09T09:44:22Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "NIST updates privacy guidance on how AI can infer sensitive details you never shared",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T09:36:58Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-09T09:11:10Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "GitHub repository security gaps close in one pass with gh secure",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-09T09:09:03Z",
+   "cves": [],
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-09T09:00:37Z",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-09T08:25:38Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "Microsoft’s AI safety framework treats AI agents as insider risks",
    "url": "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
@@ -222,6 +357,15 @@
    ]
   },
   {
+   "title": "UK launches long-delayed National Cyber Action Plan",
+   "url": "https://therecord.media/uk-national-cyber-action-plan",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-09T00:00:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
    "source": "BleepingComputer",
@@ -354,26 +498,6 @@
    ]
   },
   {
-   "title": "New macOS malware hides remote access behind virtual display",
-   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-08T18:55:03Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Windows 11 KB5135566 & KB5131087cumulative updates released",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-08T18:41:02Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
    "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
    "source": "The Record",
@@ -383,15 +507,6 @@
    "themes": [
     "data-breaches"
    ]
-  },
-  {
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-08T16:41:24Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -566,18 +681,6 @@
    "themes": []
   },
   {
-   "title": "California lawmakers push aggressive new AI safety legislation",
-   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-08T15:08:00Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ai-security"
-   ]
-  },
-  {
    "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
    "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
    "source": "SecurityWeek",
@@ -589,44 +692,11 @@
    ]
   },
   {
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-08T15:01:11Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Legion Security extends AI automation from alert triage to exposure management",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T13:38:28Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-08T13:31:48Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "DataVisor gives banks real-time control over how they respond to AI agents",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T13:29:57Z",
    "cves": [],
    "themes": [
     "ai-security"
@@ -651,17 +721,6 @@
    "themes": [
     "identity",
     "cloud-saas"
-   ]
-  },
-  {
-   "title": "Cobalt Strike licenses revoked by Fortra after security incident",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T12:29:35Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
    ]
   },
   {
@@ -816,17 +875,6 @@
    "themes": []
   },
   {
-   "title": "P0 Security lets teams test AI agent access policies before enforcement",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-08T11:46:16Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
    "source": "The Hacker News",
@@ -835,18 +883,6 @@
    "cves": [],
    "themes": [
     "ai-security"
-   ]
-  },
-  {
-   "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-08T11:35:20Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "vulnerabilities"
    ]
   },
   {
@@ -863,15 +899,6 @@
    ]
   },
   {
-   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-08T10:50:20Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
    "source": "The Hacker News",
@@ -879,28 +906,6 @@
    "published": "2026-12-08T10:49:13Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-08T10:40:24Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-08T10:30:19Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
@@ -1124,17 +1129,6 @@
    "revision": false
   },
   {
-   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-11-24T23:10:00Z",
-   "cves": [],
-   "rating": "Informational",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
    "source": "Palo Alto Networks",
@@ -1145,6 +1139,17 @@
     "CVE-2026-123007"
    ],
    "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-11-24T23:10:00Z",
+   "cves": [],
+   "rating": "Informational",
    "cvss": "",
    "revision": false
   },
@@ -1784,7 +1789,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-08T07:41:47Z",
+  "since": "2026-12-08T11:35:54Z",
   "kev": [],
   "advisories": [
    {
@@ -1868,6 +1873,21 @@
    }
   },
   {
+   "cve": "CVE-2026-142748",
+   "count": 2,
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "kev": false,
+   "latest": {
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-09T09:00:37Z"
+   }
+  },
+  {
    "cve": "CVE-2026-125690",
    "count": 2,
    "sources": [
@@ -1929,11 +1949,6 @@
   }
  ],
  "epss": {
-  "CVE-2026-90817": {
-   "epss": 0.37584,
-   "percentile": 0.9858,
-   "date": "2026-12-08"
-  },
   "CVE-2026-90436": {
    "epss": 0.69493,
    "percentile": 0.99377,
@@ -2163,9 +2178,21 @@
    "epss": 0.02202,
    "percentile": 0.83204,
    "date": "2026-12-08"
+  },
+  "CVE-2026-90817": {
+   "epss": 0.37584,
+   "percentile": 0.9858,
+   "date": "2026-12-08"
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-142748",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "published": "2026-12-09T09:00:37Z"
+  },
   {
    "cve": "CVE-2026-142748",
    "source": "The Hacker News",
@@ -2350,6 +2377,101 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "source": "SecurityWeek",
+   "published": "2026-12-09T11:30:21Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+   "title": "Anthropic tests giving Claude agents their own credentials",
+   "source": "Help Net Security",
+   "published": "2026-12-09T11:05:17Z",
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "source": "BleepingComputer",
+   "published": "2026-12-09T11:00:00Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "source": "BleepingComputer",
+   "published": "2026-12-09T10:50:25Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
+   "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+   "source": "Help Net Security",
+   "published": "2026-12-09T10:08:39Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
+   "title": "NIST updates privacy guidance on how AI can infer sensitive details you never shared",
+   "source": "Help Net Security",
+   "published": "2026-12-09T09:36:58Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "source": "SecurityWeek",
+   "published": "2026-12-09T09:11:10Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/",
+   "title": "GitHub repository security gaps close in one pass with gh secure",
+   "source": "Help Net Security",
+   "published": "2026-12-09T09:09:03Z",
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-09T09:00:37Z",
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "source": "BleepingComputer",
+   "published": "2026-12-09T08:25:38Z",
+   "themes": [
+    "cloud-saas",
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
    "title": "Microsoft’s AI safety framework treats AI agents as insider risks",

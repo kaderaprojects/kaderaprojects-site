@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T02:56:42Z",
- "hash": "310c25a2404060d47a2210a84bc3ebbed6eef66bdede137a7c19b45dd1886fc6",
+ "updated": "2026-12-13T17:45:32Z",
+ "hash": "8035f8876ff2fbfaf08dfe6142198d4fb3e8e1904e014788544f8988311cdc6b",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,47 @@
   }
  ],
  "items": [
+  {
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-13T15:26:13Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "url": "https://isc.sans.edu/diary/rss/33618",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-13T15:02:32Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-13T09:00:12Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-13T06:14:43Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
   {
    "title": "EVE Online data breach exposes players' real-world identities",
    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -618,18 +659,6 @@
    ]
   },
   {
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-11T09:34:17Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "ai-security"
-   ]
-  },
-  {
    "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
    "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
    "source": "SecurityWeek",
@@ -706,18 +735,6 @@
    "themes": []
   },
   {
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T07:06:30Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "identity"
-   ]
-  },
-  {
    "title": "AI cyberattacks are getting cheaper, and security spending has to change",
    "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
    "source": "Help Net Security",
@@ -737,18 +754,6 @@
    "cves": [],
    "themes": [
     "ai-security"
-   ]
-  },
-  {
-   "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T05:30:59Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "identity"
    ]
   },
   {
@@ -1032,13 +1037,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0335"
+    "CVE-2026-0336"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1058,6 +1063,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0335"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
@@ -1065,32 +1083,6 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0334"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0336"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0337"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1110,13 +1102,26 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0341",
+   "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0341"
+    "CVE-2026-0337"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1316,15 +1321,6 @@
    "products": [
     "FortiSIEM"
    ]
-  },
-  {
-   "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
-   "url": "https://isc.sans.edu/diary/rss/33590",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-09T02:00:02Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -1786,18 +1782,8 @@
   }
  ],
  "last24": {
-  "since": "2026-12-12T02:56:42Z",
-  "kev": [
-   {
-    "cve": "CVE-2026-140097",
-    "vendor": "Vite",
-    "product": "Vite",
-    "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-    "date_added": "2026-12-11",
-    "due_date": "2026-12-14",
-    "ransomware": false
-   }
-  ],
+  "since": "2026-12-12T17:45:32Z",
+  "kev": [],
   "advisories": [],
   "more": 0
  },
@@ -1947,213 +1933,213 @@
  "epss": {
   "CVE-2026-87887": {
    "epss": 0.04833,
-   "percentile": 0.92431,
-   "date": "2026-12-12"
+   "percentile": 0.92435,
+   "date": "2026-12-13"
   },
   "CVE-2026-80326": {
    "epss": 0.02527,
-   "percentile": 0.85691,
-   "date": "2026-12-12"
+   "percentile": 0.85696,
+   "date": "2026-12-13"
   },
   "CVE-2026-80325": {
    "epss": 0.32436,
    "percentile": 0.9843,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-76466": {
    "epss": 0.02697,
-   "percentile": 0.86687,
-   "date": "2026-12-12"
+   "percentile": 0.86692,
+   "date": "2026-12-13"
   },
   "CVE-2026-61500": {
    "epss": 0.5532,
    "percentile": 0.99098,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-52910": {
    "epss": 0.00665,
-   "percentile": 0.53499,
-   "date": "2026-12-12"
+   "percentile": 0.53469,
+   "date": "2026-12-13"
   },
   "CVE-2026-23871": {
    "epss": 0.01586,
-   "percentile": 0.76846,
-   "date": "2026-12-12"
+   "percentile": 0.76853,
+   "date": "2026-12-13"
   },
   "CVE-2026-147577": {
    "epss": 0.04002,
-   "percentile": 0.91062,
-   "date": "2026-12-12"
+   "percentile": 0.91066,
+   "date": "2026-12-13"
   },
   "CVE-2026-145717": {
    "epss": 0.1246,
-   "percentile": 0.9645,
-   "date": "2026-12-12"
+   "percentile": 0.96451,
+   "date": "2026-12-13"
   },
   "CVE-2026-145705": {
-   "epss": 0.12928,
-   "percentile": 0.96541,
-   "date": "2026-12-12"
+   "epss": 0.73983,
+   "percentile": 0.99516,
+   "date": "2026-12-13"
   },
   "CVE-2026-145693": {
    "epss": 0.23785,
    "percentile": 0.97946,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-144435": {
    "epss": 0.0249,
-   "percentile": 0.85449,
-   "date": "2026-12-12"
+   "percentile": 0.85453,
+   "date": "2026-12-13"
   },
   "CVE-2026-142748": {
    "epss": 0.9999,
    "percentile": 0.99987,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-140097": {
-   "epss": 0.04621,
-   "percentile": 0.92145,
-   "date": "2026-12-12"
+   "epss": 0.04264,
+   "percentile": 0.91567,
+   "date": "2026-12-13"
   },
   "CVE-2026-139934": {
    "epss": 0.09728,
-   "percentile": 0.95771,
-   "date": "2026-12-12"
+   "percentile": 0.95772,
+   "date": "2026-12-13"
   },
   "CVE-2026-136858": {
    "epss": 0.10789,
-   "percentile": 0.96083,
-   "date": "2026-12-12"
+   "percentile": 0.96085,
+   "date": "2026-12-13"
   },
   "CVE-2026-136716": {
    "epss": 0.55343,
    "percentile": 0.99099,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-134624": {
    "epss": 0.0186,
-   "percentile": 0.80323,
-   "date": "2026-12-12"
+   "percentile": 0.8033,
+   "date": "2026-12-13"
   },
   "CVE-2026-133968": {
    "epss": 0.78206,
    "percentile": 0.99608,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-133469": {
    "epss": 0.33324,
    "percentile": 0.98468,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-133324": {
    "epss": 0.00973,
-   "percentile": 0.63685,
-   "date": "2026-12-12"
+   "percentile": 0.6369,
+   "date": "2026-12-13"
   },
   "CVE-2026-133323": {
    "epss": 0.12422,
-   "percentile": 0.96443,
-   "date": "2026-12-12"
+   "percentile": 0.96444,
+   "date": "2026-12-13"
   },
   "CVE-2026-133311": {
    "epss": 0.01128,
-   "percentile": 0.67894,
-   "date": "2026-12-12"
+   "percentile": 0.67902,
+   "date": "2026-12-13"
   },
   "CVE-2026-133303": {
    "epss": 0.01551,
-   "percentile": 0.76366,
-   "date": "2026-12-12"
+   "percentile": 0.76372,
+   "date": "2026-12-13"
   },
   "CVE-2026-133275": {
    "epss": 0.00903,
-   "percentile": 0.61434,
-   "date": "2026-12-12"
+   "percentile": 0.61437,
+   "date": "2026-12-13"
   },
   "CVE-2026-132224": {
    "epss": 0.01121,
-   "percentile": 0.67745,
-   "date": "2026-12-12"
+   "percentile": 0.67752,
+   "date": "2026-12-13"
   },
   "CVE-2026-132165": {
    "epss": 0.16849,
    "percentile": 0.97234,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-131914": {
    "epss": 0.04238,
-   "percentile": 0.9152,
-   "date": "2026-12-12"
+   "percentile": 0.91523,
+   "date": "2026-12-13"
   },
   "CVE-2026-131530": {
    "epss": 0.09974,
-   "percentile": 0.9585,
-   "date": "2026-12-12"
+   "percentile": 0.95852,
+   "date": "2026-12-13"
   },
   "CVE-2026-129448": {
    "epss": 0.51769,
    "percentile": 0.99023,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-129243": {
    "epss": 0.3674,
    "percentile": 0.98601,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-125690": {
    "epss": 0.0742,
-   "percentile": 0.9474,
-   "date": "2026-12-12"
+   "percentile": 0.94741,
+   "date": "2026-12-13"
   },
   "CVE-2026-125160": {
    "epss": 0.0092,
-   "percentile": 0.61935,
-   "date": "2026-12-12"
+   "percentile": 0.61939,
+   "date": "2026-12-13"
   },
   "CVE-2026-123890": {
    "epss": 0.13788,
    "percentile": 0.9673,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-120705": {
    "epss": 0.40193,
-   "percentile": 0.98731,
-   "date": "2026-12-12"
+   "percentile": 0.9873,
+   "date": "2026-12-13"
   },
   "CVE-2026-105519": {
    "epss": 0.55467,
    "percentile": 0.99101,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2026-103406": {
    "epss": 0.01822,
-   "percentile": 0.79881,
-   "date": "2026-12-12"
+   "percentile": 0.79887,
+   "date": "2026-12-13"
   },
   "CVE-2026-0342": {
    "epss": 0.01611,
-   "percentile": 0.77186,
-   "date": "2026-12-12"
+   "percentile": 0.77195,
+   "date": "2026-12-13"
   },
   "CVE-2025-42884": {
    "epss": 0.01102,
-   "percentile": 0.67266,
-   "date": "2026-12-12"
+   "percentile": 0.67273,
+   "date": "2026-12-13"
   },
   "CVE-2025-41450": {
    "epss": 0.05092,
-   "percentile": 0.92774,
-   "date": "2026-12-12"
+   "percentile": 0.92777,
+   "date": "2026-12-13"
   },
   "CVE-2023-25915": {
    "epss": 0.28316,
    "percentile": 0.98228,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   },
   "CVE-2023-25914": {
    "epss": 0.22055,
    "percentile": 0.97805,
-   "date": "2026-12-12"
+   "date": "2026-12-13"
   }
  },
  "mentions": [
@@ -2425,6 +2411,25 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "source": "Help Net Security",
+   "published": "2026-12-13T09:00:12Z",
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "source": "The Hacker News",
+   "published": "2026-12-13T06:14:43Z",
+   "themes": [
+    "identity"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
    "title": "EVE Online data breach exposes players' real-world identities",

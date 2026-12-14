@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T17:45:32Z",
- "hash": "8035f8876ff2fbfaf08dfe6142198d4fb3e8e1904e014788544f8988311cdc6b",
+ "updated": "2026-12-14T08:36:45Z",
+ "hash": "4b1d7100b6b78c6ddf32c289e0689837e58694e22417692b43625efb63189850",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,116 @@
   }
  ],
  "items": [
+  {
+   "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T08:10:25Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "AiSOC: Open-source AI security operations center",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T07:00:23Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+   "url": "https://isc.sans.edu/diary/rss/33622",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-14T06:30:32Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T06:30:18Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "policy"
+   ]
+  },
+  {
+   "title": "Job seekers hesitate to ask the questions that could protect them from scams",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T06:00:07Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Product showcase: Trustd Mobile monitors network risks and device security",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T05:30:41Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Healthcare’s median ransom payment hits $1.5 million",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T05:00:12Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+   "url": "https://isc.sans.edu/diary/rss/33620",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-14T02:00:02Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -215,32 +325,6 @@
    "published": "2026-12-12T09:44:28Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-11T23:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-11T23:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
   },
   {
    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
@@ -564,17 +648,6 @@
    ]
   },
   {
-   "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T12:13:38Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
    "url": "https://isc.sans.edu/diary/rss/33608",
    "source": "SANS ISC",
@@ -646,19 +719,6 @@
    ]
   },
   {
-   "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T10:30:49Z",
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
    "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
    "source": "SecurityWeek",
@@ -666,17 +726,6 @@
    "published": "2026-12-11T09:33:14Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T09:32:40Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
   },
   {
    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
@@ -714,18 +763,6 @@
    ]
   },
   {
-   "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T07:30:11Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "ai-security"
-   ]
-  },
-  {
    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
    "source": "The Hacker News",
@@ -733,28 +770,6 @@
    "published": "2026-12-11T07:19:57Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "AI cyberattacks are getting cheaper, and security spending has to change",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T06:30:39Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T06:00:11Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
   },
   {
    "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
@@ -1037,13 +1052,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0336"
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1076,26 +1091,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0334"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0336"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1115,13 +1117,26 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0340"
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0341",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0341"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1153,26 +1168,6 @@
    "rating": "High",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-   "url": "https://isc.sans.edu/diary/rss/33592",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-09T18:20:17Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-   "url": "https://isc.sans.edu/diary/rss/33594",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-09T18:12:08Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
@@ -1782,9 +1777,40 @@
   }
  ],
  "last24": {
-  "since": "2026-12-12T17:45:32Z",
+  "since": "2026-12-13T08:36:45Z",
   "kev": [],
-  "advisories": [],
+  "advisories": [
+   {
+    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+    "source": "Palo Alto Networks",
+    "kind": "advisory",
+    "published": "2026-12-14T04:45:00Z",
+    "cves": [
+     "CVE-2026-0342"
+    ],
+    "rating": "High",
+    "cvss": "",
+    "revision": false,
+    "kev_cves": [
+     "CVE-2026-0342"
+    ]
+   },
+   {
+    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+    "source": "Palo Alto Networks",
+    "kind": "advisory",
+    "published": "2026-12-14T04:45:00Z",
+    "cves": [
+     "CVE-2026-0343"
+    ],
+    "rating": "Medium",
+    "cvss": "",
+    "revision": false,
+    "kev_cves": []
+   }
+  ],
   "more": 0
  },
  "trending": [
@@ -2116,6 +2142,11 @@
    "percentile": 0.79887,
    "date": "2026-12-13"
   },
+  "CVE-2026-0343": {
+   "epss": 0.00597,
+   "percentile": 0.50194,
+   "date": "2026-12-13"
+  },
   "CVE-2026-0342": {
    "epss": 0.01611,
    "percentile": 0.77195,
@@ -2394,23 +2425,56 @@
    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
    "published": "2026-12-07T09:34:17Z"
-  },
-  {
-   "cve": "CVE-2026-145693",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "published": "2026-12-07T06:16:21Z"
-  },
-  {
-   "cve": "CVE-2026-129817",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "published": "2026-12-07T05:42:14Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+   "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+   "source": "Help Net Security",
+   "published": "2026-12-14T08:10:25Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+   "title": "AiSOC: Open-source AI security operations center",
+   "source": "Help Net Security",
+   "published": "2026-12-14T07:00:23Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://isc.sans.edu/diary/rss/33622",
+   "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+   "source": "SANS ISC",
+   "published": "2026-12-14T06:30:32Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
+   "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
+   "source": "Help Net Security",
+   "published": "2026-12-14T06:30:18Z",
+   "themes": [
+    "identity",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+   "title": "Healthcare’s median ransom payment hits $1.5 million",
+   "source": "Help Net Security",
+   "published": "2026-12-14T05:00:12Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
   {
    "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
    "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",

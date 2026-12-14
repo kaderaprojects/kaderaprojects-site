@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week of Dec 13 to Dec 20, 2026 | TheKader</title>
+<meta name="description" content="The week in security: Week of Dec 13 to Dec 20, 2026.">
+<link rel="icon" type="image/png" href="/img/favicon-64.png">
+<link rel="stylesheet" href="/style.css?v=7246ccd7e8">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap bar">
+    <div class="brand-wrap"><a class="brand" href="/"><img src="/img/mark-96.png" alt="" width="36" height="48"><span>TheKader</span></a><a class="partner" href="https://cvesentinel.com/">CVE intelligence by CVE Sentinel</a></div>
+    <nav aria-label="Main"><ul><li><a href="/">News</a></li><li><a href="/weekly/" aria-current="page">Weekly</a></li><li><a href="/patch-tuesday/">Patch Tuesday</a></li><li><a href="/posts/welcome.html">Posts</a></li><li><a href="/about.html">About</a></li></ul></nav>
+  </div>
+</header>
+
+<main class="wrap prose">
+  <article class="weekly weekly-page"><p class="weekly-kicker">The week in security</p>
+<h1 class="weekly-title">Week of Dec 13 to Dec 20, 2026</h1>
+<p class="weekly-lede">Attackers are hitting IIS servers running ASP.NET at scale, and Microsoft shipped an emergency IIS fix on top of Patch Tuesday. Fortinet, Palo Alto and Vite flaws are under attack, the Exchange OWA zero-day still has no patch, and HashiCorp took HCP Terraform offline after a breach.</p>
+
+<h3>IIS and ASP.NET: patched Dec 8, exploited by thousands since</h3>
+<p><a href="https://huntress.com/blog/nemesiis-exploitation-iis-aspnet">Huntress</a> says attackers started exploiting <a href="https://cvesentinel.com/report/CVE-2026-142748">CVE-2026-142748</a>, the Critical ASP.NET on .NET Framework flaw Microsoft fixed on Dec 8, almost right away. As of Dec 12 it counted at least 3,395 compromised servers in about 3,066 organizations. Attackers drop small webshells named <code>_vti_</code> plus six hex characters and <code>.aspx</code> in the aspnet_client, system_web, Config and App_Start folders, then take machineKey values, connection strings, API secrets and cloud tokens from metadata endpoints. Huntress first saw ransomware on Dec 12, mostly on Server 2012 R2. On Dec 10 Microsoft shipped an out-of-band Windows update for <a href="https://cvesentinel.com/report/CVE-2026-105519">CVE-2026-105519</a>, a Critical IIS flaw it says is publicly disclosed and actively exploited. It bypasses access restrictions in apps that use ASP.NET Forms authentication or URL-based authorization, and it can cause denial of service whatever the authentication method. CISA added both to the KEV catalog, on Dec 9 and Dec 10, and both federal due dates have passed. Source: <a href="https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519">Microsoft MSRC</a>.</p>
+<p><strong>What to do:</strong> Install the Dec 10 Windows update and the Dec 8 .NET Framework update. They are separate and you need both, even if you already installed the Dec 8 Windows update. Then restart the server. Microsoft says restarting IIS or recycling app pools is not enough, so don't count a server with a pending reboot as patched. Start with internet-facing servers. On any server that was exposed before it was patched, hunt for those webshells, new accounts and scheduled tasks, and rotate the machineKey and every secret it held, including on servers restored from backup. Patching and rotating keys do not remove an attacker who is already in. Server 2012 and 2012 R2 get no fix, so take those sites offline or off the internet. If <a href="https://cvesentinel.com/report/CVE-2026-145705">CVE-2026-145705</a> in HTTP.sys is not patched yet, turn off HTTP/2 and HTTP/3 in HTTP.sys until it is.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-142748">CVE-2026-142748</a>, <a href="https://cvesentinel.com/report/CVE-2026-105519">CVE-2026-105519</a>, <a href="https://cvesentinel.com/report/CVE-2026-145705">CVE-2026-145705</a></p>
+
+<h3>Exchange Server SE: OWA zero-day, still mitigation only</h3>
+<p>Microsoft updated its post on <a href="https://cvesentinel.com/report/CVE-2026-145693">CVE-2026-145693</a> on Dec 10 and there is still no security update. It says one will come for Subscription Edition later, with no date. The flaw lets a crafted email run JavaScript in the reader's browser in Outlook Web Access, and Microsoft says it is exploited. Exchange Online is not affected. Exchange 2016 and 2019 are out of support and Microsoft says to treat them as permanently vulnerable. The KEV due date was Dec 10. Source: <a href="https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588">Microsoft Exchange Team</a>.</p>
+<p><strong>What to do:</strong> Keep the Emergency Mitigation Service mitigation in place and confirm it applied with the Exchange Health Checker. On disconnected servers, run <code>.\EOMT.ps1 -CVE "CVE-2026-145693"</code> from an elevated Exchange Management Shell. The mitigation does not protect users in Internet Explorer or Edge IE mode.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-145693">CVE-2026-145693</a></p>
+
+<h3>FortiManager and FortiAnalyzer: admin login bypass exploited</h3>
+<p>Fortinet published <a href="https://fortiguard.fortinet.com/psirt/FG-IR-26-290">FG-IR-26-290</a> on Dec 9 for <a href="https://cvesentinel.com/report/CVE-2026-147577">CVE-2026-147577</a>, an authentication bypass in the administrative interface rated 9.6. Fortinet says it was exploited in the wild on FortiManager. Affected versions are 8.0.1 through 8.0.2 and 7.6.8, including the Cloud versions. 7.4 and 7.2 are not affected. CISA added it to the KEV catalog on Dec 10.</p>
+<p><strong>What to do:</strong> Upgrade to 8.0.3 or 7.6.9 or later. Until you can, limit the admin interface to your administrators' IP addresses with local-in policies, or set trusted hosts on every admin account, since Fortinet says one unrestricted account leaves the unit exposed. Or turn the HTTP and HTTPS admin interface off. Run <code>diagnose system filesystem list tmp</code> and look for <code>/tmp/a_auth_keys.bak</code>, and check logs for the four IP addresses in the advisory.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-147577">CVE-2026-147577</a></p>
+
+<h3>PAN-OS: SAML flaw targeted in attacks</h3>
+<p>Palo Alto Networks published <a href="https://security.paloaltonetworks.com/CVE-2026-0342">CVE-2026-0342</a> on Dec 9 and updated it Dec 11. It is a signature validation flaw in SAML authentication, rated 8.3 with Palo Alto's highest urgency. An unauthenticated attacker can crash the firewall, and repeated attempts send it into maintenance mode. It can also be used to make requests from the firewall to internal services. You are exposed if a SAML authentication profile is in use on a GlobalProtect portal or gateway, the management interface, Panorama, Captive Portal or an authentication policy. Palo Alto reports exploit attempts against unpatched devices. Cloud NGFW is not affected. CISA added it to the KEV catalog on Dec 10 with a due date of Dec 24.</p>
+<p><strong>What to do:</strong> Upgrade to the fixed hotfix for your branch, such as 12.2.4-h5, 11.2.16-h4, 11.1.16-h8 or 10.2.18-h16. The advisory lists one for each maintenance release. Until then, enable Threat IDs 510056, 510059 and 510060. They do not cover Captive Portal, so move Captive Portal off SAML or upgrade. Keep the management interface and the authentication portal reachable only from trusted internal addresses.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-0342">CVE-2026-0342</a></p>
+
+<h3>Vite dev servers: exploited to load Havoc malware</h3>
+<p>CISA added <a href="https://cvesentinel.com/report/CVE-2026-140097">CVE-2026-140097</a> to the KEV catalog on Dec 11, with a federal due date of Dec 14. It is the flaw Vite disclosed on Nov 10 in advisory <a href="https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7">GHSA-p4f5-76q4-ffq7</a>, rated 9.1. A crafted request to the dev server can read files outside the allow list and run code on the server. Only dev servers exposed to the network with <code>--host</code> or <code>server.host</code> are affected. <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt">Unit 42</a> reported on Dec 10 that attackers are hitting public-facing Vite dev servers, running commands through Node.js and loading a custom Havoc implant in memory that disguises its traffic as Kubernetes API calls.</p>
+<p><strong>What to do:</strong> Upgrade vite to 8.3.7, 8.2.5, 8.1.7, 7.3.8 or 6.4.6, or vite-plus to 1.5.1. Find any Vite dev server reachable from the internet and take it off, since a dev server has no business on a public address. If one was exposed, treat the host as compromised: check it for the indicators in Unit 42's report, and rotate the secrets in its environment and config files, because the flaw reads any file the process can.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-140097">CVE-2026-140097</a></p>
+
+<h3>HashiCorp: HCP Terraform breached and taken offline</h3>
+<p>On Dec 9 HashiCorp said it found unauthorized access inside HCP Terraform and suspended the service to contain it. On Dec 11 it said a small subset of customers were impacted and have been notified directly, and that the service stays suspended while it hardens the environment. HashiCorp says self-managed Vault, Terraform, Packer, Boundary, Consul and Nomad are not affected, and it has found no evidence that published releases or its Signore1 signing key were compromised. This follows the breach of its CI systems that it detected on Dec 5. Source: <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">HCSEC-2026-64</a>.</p>
+<p><strong>What to do:</strong> If HashiCorp notified you, follow that notice first. If you use HCP Terraform, list the cloud credentials, tokens and variables stored in your workspaces now, so you can rotate them fast if the scope grows. HashiCorp still says to hold off on automatic upgrades of Terraform, providers and its other software, pin providers with dependency lock files, pull only from official channels, and search logs for the indicators in the bulletin.</p></article>
+  <p class="note"><a href="/weekly/">All weekly write-ups</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Headlines link to the original publishers. TheKader shows titles, sources and dates only.</p>
+    <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>, which Kal also runs.</p>
+    <p><a href="/about.html">About</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; 2026 TheKader</p>
+  </div>
+</footer>
+</body>
+</html>

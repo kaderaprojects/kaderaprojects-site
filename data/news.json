@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T08:36:45Z",
- "hash": "4b1d7100b6b78c6ddf32c289e0689837e58694e22417692b43625efb63189850",
+ "updated": "2026-12-14T13:53:06Z",
+ "hash": "a9e9bdafaeb53f7dd34307072bdbaea8bc9496277436f8d0e796f631c5bc82e3",
  "sources": [
   {
    "name": "CISA",
@@ -77,6 +77,235 @@
  ],
  "items": [
   {
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T13:30:05Z",
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T13:16:33Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T13:16:08Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+   "url": "https://therecord.media/poland-airline-cyberattack-europe",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-14T13:15:00Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T12:53:26Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T12:53:15Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "EVE Online players warned their secret identities are no longer safe after data breach",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T12:24:22Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T12:19:01Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T12:18:45Z",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "themes": [
+    "ai-security",
+    "ransomware"
+   ]
+  },
+  {
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T12:06:52Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T11:46:23Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T11:40:03Z",
+   "cves": [],
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T11:03:06Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "policy"
+   ]
+  },
+  {
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T10:59:08Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T10:40:07Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T10:05:56Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T10:03:00Z",
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T09:28:23Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T09:26:25Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T09:02:47Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T08:44:29Z",
+   "cves": [],
+   "themes": []
+  },
+  {
    "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
    "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
    "source": "Help Net Security",
@@ -85,6 +314,31 @@
    "cves": [],
    "themes": [
     "ai-security"
+   ]
+  },
+  {
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T07:57:25Z",
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T07:48:35Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
    ]
   },
   {
@@ -185,6 +439,17 @@
    "published": "2026-12-14T02:00:02Z",
    "cves": [],
    "themes": []
+  },
+  {
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-14T00:00:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
   },
   {
    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -318,15 +583,6 @@
    ]
   },
   {
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-12T09:44:28Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
    "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
    "source": "The Record",
@@ -389,15 +645,6 @@
    ]
   },
   {
-   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-11T18:55:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Czech government shuts down IT systems to contain cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
    "source": "BleepingComputer",
@@ -414,53 +661,6 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-11T17:48:35Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-11T17:30:58Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-11T17:09:20Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ransomware"
-   ]
-  },
-  {
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T16:41:37Z",
-   "cves": [
-    "CVE-2026-140097"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-11T16:28:00Z",
    "cves": [],
    "themes": [
     "vulnerabilities"
@@ -515,15 +715,6 @@
    "themes": []
   },
   {
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-11T15:01:11Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
    "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
    "source": "SecurityWeek",
@@ -531,51 +722,6 @@
    "published": "2026-12-11T14:15:00Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-   "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-11T14:00:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T13:37:18Z",
-   "cves": [
-    "CVE-2026-145705"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-11T13:32:50Z",
-   "cves": [],
-   "themes": [
-    "supply-chain",
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T13:10:05Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
   },
   {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -586,28 +732,6 @@
    "cves": [],
    "themes": [
     "policy"
-   ]
-  },
-  {
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T12:40:00Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T12:38:00Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
    ]
   },
   {
@@ -625,29 +749,6 @@
    ]
   },
   {
-   "title": "Sembi ASPM scans code and config files for exposed credentials",
-   "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-11T12:22:50Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-   "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-11T12:15:28Z",
-   "cves": [],
-   "themes": [
-    "ransomware",
-    "policy"
-   ]
-  },
-  {
    "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
    "url": "https://isc.sans.edu/diary/rss/33608",
    "source": "SANS ISC",
@@ -655,18 +756,6 @@
    "published": "2026-12-11T12:00:14Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T12:00:03Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "supply-chain"
-   ]
   },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -680,96 +769,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-11T11:54:55Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-11T10:58:58Z",
-   "cves": [],
-   "themes": [
-    "supply-chain",
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-11T10:42:05Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-11T09:33:14Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T09:19:37Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-11T08:56:38Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T08:13:21Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "supply-chain"
-   ]
-  },
-  {
-   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-11T07:19:57Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
@@ -1052,32 +1051,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0334"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0333"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
    "source": "Palo Alto Networks",
@@ -1085,6 +1058,19 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0335"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1104,19 +1090,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0337"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
@@ -1130,13 +1103,39 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0341",
+   "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0341"
+    "CVE-2026-0337"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0333"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1181,6 +1180,18 @@
    "rating": "Critical",
    "cvss": "",
    "revision": false
+  },
+  {
+   "title": "Path confusion vulnerability in GUI",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+   "source": "Fortinet PSIRT",
+   "kind": "advisory",
+   "published": "2026-12-09T07:00:00Z",
+   "cves": [],
+   "rating": "",
+   "cvss": "9.8",
+   "revision": false,
+   "products": []
   },
   {
    "title": "Concurrent execution using shared resource with improper synchronization in httpd",
@@ -1301,20 +1312,6 @@
     "FortiAnalyzer",
     "FortiManager Cloud",
     "FortiAnalyzer Cloud"
-   ]
-  },
-  {
-   "title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
-   "source": "Fortinet PSIRT",
-   "kind": "advisory",
-   "published": "2026-12-09T07:00:00Z",
-   "cves": [],
-   "rating": "",
-   "cvss": "7.5",
-   "revision": false,
-   "products": [
-    "FortiSIEM"
    ]
   },
   {
@@ -1777,7 +1774,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-13T08:36:45Z",
+  "since": "2026-12-13T13:53:06Z",
   "kev": [],
   "advisories": [
    {
@@ -1826,10 +1823,10 @@
    ],
    "kev": true,
    "latest": {
-    "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-    "url": "https://isc.sans.edu/diary/rss/33600",
-    "source": "SANS ISC",
-    "published": "2026-12-10T20:25:34Z"
+    "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+    "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+    "source": "Help Net Security",
+    "published": "2026-12-14T12:18:45Z"
    }
   },
   {
@@ -1866,6 +1863,21 @@
    }
   },
   {
+   "cve": "CVE-2026-140097",
+   "count": 2,
+   "sources": [
+    "SecurityWeek",
+    "The Hacker News"
+   ],
+   "kev": true,
+   "latest": {
+    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+    "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+    "source": "SecurityWeek",
+    "published": "2026-12-14T13:30:05Z"
+   }
+  },
+  {
    "cve": "CVE-2026-145705",
    "count": 2,
    "sources": [
@@ -1874,10 +1886,10 @@
    ],
    "kev": false,
    "latest": {
-    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
     "source": "The Hacker News",
-    "published": "2026-12-11T13:37:18Z"
+    "published": "2026-12-14T10:03:00Z"
    }
   },
   {
@@ -1911,21 +1923,6 @@
    }
   },
   {
-   "cve": "CVE-2026-125690",
-   "count": 2,
-   "sources": [
-    "Help Net Security",
-    "The Hacker News"
-   ],
-   "kev": false,
-   "latest": {
-    "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-    "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
-    "source": "Help Net Security",
-    "published": "2026-12-08T09:39:44Z"
-   }
-  },
-  {
    "cve": "CVE-2026-145693",
    "count": 2,
    "sources": [
@@ -1938,21 +1935,6 @@
     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
     "source": "The Hacker News",
     "published": "2026-12-08T06:10:57Z"
-   }
-  },
-  {
-   "cve": "CVE-2026-139934",
-   "count": 2,
-   "sources": [
-    "BleepingComputer",
-    "SecurityWeek"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-    "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-    "source": "SecurityWeek",
-    "published": "2026-12-07T11:03:36Z"
    }
   }
  ],
@@ -2112,11 +2094,6 @@
    "percentile": 0.98601,
    "date": "2026-12-13"
   },
-  "CVE-2026-125690": {
-   "epss": 0.0742,
-   "percentile": 0.94741,
-   "date": "2026-12-13"
-  },
   "CVE-2026-125160": {
    "epss": 0.0092,
    "percentile": 0.61939,
@@ -2174,6 +2151,41 @@
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-140097",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "published": "2026-12-14T13:30:05Z"
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+   "published": "2026-12-14T12:18:45Z"
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "published": "2026-12-14T10:03:00Z"
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "published": "2026-12-14T10:03:00Z"
+  },
+  {
+   "cve": "CVE-2026-140097",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "published": "2026-12-14T07:57:25Z"
+  },
   {
    "cve": "CVE-2026-140097",
    "source": "The Hacker News",
@@ -2397,37 +2409,147 @@
    "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
    "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
    "published": "2026-12-07T14:40:49Z"
-  },
-  {
-   "cve": "CVE-2026-125690",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "published": "2026-12-07T12:56:26Z"
-  },
-  {
-   "cve": "CVE-2026-139934",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "published": "2026-12-07T11:03:36Z"
-  },
-  {
-   "cve": "CVE-2026-139934",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "published": "2026-12-07T09:34:17Z"
-  },
-  {
-   "cve": "CVE-2026-139934",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "published": "2026-12-07T09:34:17Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "source": "SecurityWeek",
+   "published": "2026-12-14T13:30:05Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "source": "The Hacker News",
+   "published": "2026-12-14T13:16:33Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "source": "The Hacker News",
+   "published": "2026-12-14T13:16:08Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://therecord.media/poland-airline-cyberattack-europe",
+   "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+   "source": "The Record",
+   "published": "2026-12-14T13:15:00Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
+   "title": "EVE Online players warned their secret identities are no longer safe after data breach",
+   "source": "Help Net Security",
+   "published": "2026-12-14T12:24:22Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "source": "SecurityWeek",
+   "published": "2026-12-14T12:19:01Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+   "source": "Help Net Security",
+   "published": "2026-12-14T12:18:45Z",
+   "themes": [
+    "ai-security",
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "source": "SecurityWeek",
+   "published": "2026-12-14T12:06:52Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "source": "BleepingComputer",
+   "published": "2026-12-14T11:46:23Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "source": "The Hacker News",
+   "published": "2026-12-14T11:40:03Z",
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "source": "SecurityWeek",
+   "published": "2026-12-14T11:03:06Z",
+   "themes": [
+    "ai-security",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "source": "BleepingComputer",
+   "published": "2026-12-14T10:40:07Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "source": "The Hacker News",
+   "published": "2026-12-14T10:03:00Z",
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "source": "SecurityWeek",
+   "published": "2026-12-14T09:26:25Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "source": "SecurityWeek",
+   "published": "2026-12-14T09:02:47Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
   {
    "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
    "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
@@ -2435,6 +2557,25 @@
    "published": "2026-12-14T08:10:25Z",
    "themes": [
     "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "source": "The Hacker News",
+   "published": "2026-12-14T07:57:25Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "source": "The Hacker News",
+   "published": "2026-12-14T07:48:35Z",
+   "themes": [
+    "vulnerabilities"
    ]
   },
   {
@@ -2473,6 +2614,15 @@
    "published": "2026-12-14T05:00:12Z",
    "themes": [
     "ransomware"
+   ]
+  },
+  {
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "source": "The Record",
+   "published": "2026-12-14T00:00:00Z",
+   "themes": [
+    "policy"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T05:03:04Z",
- "hash": "87916aee8248998225cdcacb76b507e196d34f99a4f909309320c56ccba9a99c",
+ "updated": "2026-12-16T08:50:24Z",
+ "hash": "0a5f89e008e692c0c9acfcfb4216607aa4c5453c9b798b31bfb30f9fbb3c03fe",
  "sources": [
   {
    "name": "CISA",
@@ -77,6 +77,107 @@
  ],
  "items": [
   {
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T08:29:14Z",
+   "cves": [],
+   "themes": [
+    "ransomware",
+    "identity"
+   ]
+  },
+  {
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-16T08:18:44Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T08:11:43Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Three things a CISO should do when an AI agent goes live in 30 days",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T07:30:24Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T07:19:18Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-16T07:14:09Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "0security: Open-source AI security agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T07:00:57Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T06:30:10Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-16T06:26:32Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
    "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
    "source": "Microsoft MSRC",
@@ -90,6 +191,31 @@
    "revision": true
   },
   {
+   "title": "How to secure employee-built AI apps without banning them",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T06:00:47Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-16T05:46:48Z",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
    "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
    "source": "Microsoft MSRC",
@@ -101,6 +227,26 @@
    "rating": "",
    "cvss": "",
    "revision": true
+  },
+  {
+   "title": "Cyberattack attribution has a consistency problem",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T05:30:47Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T05:00:17Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
   },
   {
    "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
@@ -220,7 +366,7 @@
   },
   {
    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-15T16:18:25Z",
@@ -435,17 +581,6 @@
    ]
   },
   {
-   "title": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-15T14:00:18Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Apple Patches December 2026, (Tue, Dec 15th)",
    "url": "https://isc.sans.edu/diary/rss/33626",
    "source": "SANS ISC",
@@ -474,20 +609,6 @@
    "cves": [],
    "themes": [
     "policy"
-   ]
-  },
-  {
-   "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-15T13:14:58Z",
-   "cves": [
-    "CVE-2026-140097"
-   ],
-   "themes": [
-    "identity",
-    "cloud-saas"
    ]
   },
   {
@@ -524,28 +645,6 @@
    "themes": [
     "edge-devices",
     "ai-security"
-   ]
-  },
-  {
-   "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-15T12:33:13Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-15T12:31:29Z",
-   "cves": [],
-   "themes": [
-    "identity"
    ]
   },
   {
@@ -717,17 +816,6 @@
    ]
   },
   {
-   "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-15T11:41:15Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
    "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
    "source": "SecurityWeek",
@@ -768,27 +856,6 @@
    "cves": [],
    "themes": [
     "identity"
-   ]
-  },
-  {
-   "title": "Malware slipped into official Mailbird installers and updates for Windows",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-15T10:38:47Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-15T10:06:47Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "ai-security"
    ]
   },
   {
@@ -847,15 +914,6 @@
    ]
   },
   {
-   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-   "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-15T07:56:38Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Barnes & Noble discloses data breach exposing customer info",
    "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
    "source": "BleepingComputer",
@@ -874,26 +932,6 @@
    "published": "2026-12-15T02:00:03Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-14T21:56:54Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-14T20:59:49Z",
-   "cves": [],
-   "themes": [
-    "supply-chain"
-   ]
   },
   {
    "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
@@ -933,41 +971,6 @@
    "cves": [],
    "themes": [
     "cloud-saas",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-14T16:52:05Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ransomware"
-   ]
-  },
-  {
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-14T15:37:39Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-14T13:16:33Z",
-   "cves": [],
-   "themes": [
     "vulnerabilities"
    ]
   },
@@ -1127,13 +1130,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0335"
+    "CVE-2026-0336"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1166,13 +1169,26 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0336"
+    "CVE-2026-0335"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1186,19 +1202,6 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1792,7 +1795,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-15T05:03:04Z",
+  "since": "2026-12-15T08:50:24Z",
   "kev": [
    {
     "cve": "CVE-2026-142119",
@@ -2159,6 +2162,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-123903",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "published": "2026-12-16T05:46:48Z"
+  },
+  {
    "cve": "CVE-2026-140097",
    "source": "Help Net Security",
    "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
@@ -2395,16 +2405,113 @@
    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
    "published": "2026-12-09T09:00:37Z"
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "published": "2026-12-09T06:42:54Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "source": "BleepingComputer",
+   "published": "2026-12-16T08:29:14Z",
+   "themes": [
+    "ransomware",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "published": "2026-12-16T08:18:44Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/",
+   "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
+   "source": "Help Net Security",
+   "published": "2026-12-16T08:11:43Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/",
+   "title": "Three things a CISO should do when an AI agent goes live in 30 days",
+   "source": "Help Net Security",
+   "published": "2026-12-16T07:30:24Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "source": "BleepingComputer",
+   "published": "2026-12-16T07:19:18Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/",
+   "title": "0security: Open-source AI security agents",
+   "source": "Help Net Security",
+   "published": "2026-12-16T07:00:57Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/",
+   "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
+   "source": "Help Net Security",
+   "published": "2026-12-16T06:30:10Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "source": "The Hacker News",
+   "published": "2026-12-16T06:26:32Z",
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
+   "title": "How to secure employee-built AI apps without banning them",
+   "source": "Help Net Security",
+   "published": "2026-12-16T06:00:47Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "source": "The Hacker News",
+   "published": "2026-12-16T05:46:48Z",
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+   "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+   "source": "Help Net Security",
+   "published": "2026-12-16T05:00:17Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -2461,7 +2568,7 @@
    ]
   },
   {
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
    "source": "BleepingComputer",
    "published": "2026-12-15T16:18:25Z",

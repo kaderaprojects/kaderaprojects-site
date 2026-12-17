@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T03:16:21Z",
- "hash": "6e1693e9fc41302163be3fc9f61b22f1efe63eb1629c54819e31b5aa20da022b",
+ "updated": "2026-12-17T10:03:23Z",
+ "hash": "28de572a24b67fd25342fa5649690457b52b7a15851ea2855d47f3941e4eee82",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,211 @@
   }
  ],
  "items": [
+  {
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T10:00:00Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T10:00:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T09:12:42Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T08:47:35Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T08:46:46Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Harness automates container image hardening to accelerate zero-day remediation",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T08:43:03Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T08:40:38Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T08:36:28Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T08:30:11Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T08:01:26Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T08:00:12Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T07:30:53Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T07:14:15Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Some tools tell AI agents to report on your work without asking you",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T07:07:58Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "What you type can leak when AI agents train on your device",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T06:30:47Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T06:00:44Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T05:31:30Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Security advisories aren’t always the starting gun for exploitation",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T05:30:41Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T05:16:22Z",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
    "url": "https://isc.sans.edu/diary/rss/33634",
@@ -236,17 +441,6 @@
    ]
   },
   {
-   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-16T17:24:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
    "source": "The Hacker News",
@@ -288,20 +482,6 @@
    "rating": "High",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T16:36:21Z",
-   "cves": [
-    "CVE-2026-142383"
-   ],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
   },
   {
    "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
@@ -393,41 +573,6 @@
    "themes": []
   },
   {
-   "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T15:05:35Z",
-   "cves": [
-    "CVE-2026-120017"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-16T15:00:10Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T14:33:20Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
    "source": "SecurityWeek",
@@ -515,48 +660,6 @@
    "revision": false
   },
   {
-   "title": "Aurascape extends security policies to shadow AI and autonomous agents",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T11:46:15Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Rebuild the planet",
-   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-16T11:46:04Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T11:40:32Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T11:36:03Z",
-   "cves": [],
-   "themes": [
-    "cloud-saas"
-   ]
-  },
-  {
    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
    "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
    "source": "SecurityWeek",
@@ -564,31 +667,6 @@
    "published": "2026-12-16T11:31:30Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Airia automates routine AI assessments and flags overdue reviews",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T11:26:25Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-16T11:24:34Z",
-   "cves": [
-    "CVE-2026-151084"
-   ],
-   "themes": [
-    "supply-chain",
-    "vulnerabilities"
-   ]
   },
   {
    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
@@ -613,53 +691,6 @@
    "themes": []
   },
   {
-   "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T11:04:57Z",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-16T10:54:04Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-16T10:24:02Z",
-   "cves": [
-    "CVE-2026-120017"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T09:45:54Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
    "source": "SecurityWeek",
@@ -669,17 +700,6 @@
    "themes": [
     "policy",
     "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Askeal Starter brings AI and curated OSINT to security teams",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-16T09:08:17Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
    ]
   },
   {
@@ -695,27 +715,6 @@
    ]
   },
   {
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-16T07:14:09Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-16T06:26:32Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
    "source": "Microsoft MSRC",
@@ -727,20 +726,6 @@
    "rating": "",
    "cvss": "",
    "revision": true
-  },
-  {
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-16T05:46:48Z",
-   "cves": [
-    "CVE-2026-123903"
-   ],
-   "themes": [
-    "policy",
-    "vulnerabilities"
-   ]
   },
   {
    "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
@@ -796,15 +781,6 @@
    "rating": "Medium",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-15T17:26:33Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
@@ -1188,19 +1164,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0335"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
    "source": "Palo Alto Networks",
@@ -1208,19 +1171,6 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0336"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0333"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1240,6 +1190,32 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0333"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0335"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
@@ -1253,13 +1229,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0341",
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0341"
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1814,7 +1790,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-16T03:16:21Z",
+  "since": "2026-12-16T10:03:23Z",
   "kev": [
    {
     "cve": "CVE-2026-86934",
@@ -2013,24 +1989,6 @@
     "date_added": "2026-12-16",
     "due_date": "2026-12-19",
     "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-142119",
-    "vendor": "ONLYOFFICE",
-    "product": "Workspace",
-    "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-    "date_added": "2026-12-15",
-    "due_date": "2026-12-18",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-123903",
-    "vendor": "Broadcom",
-    "product": "VMware vCenter Server",
-    "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-    "date_added": "2026-12-15",
-    "due_date": "2026-12-18",
-    "ransomware": false
    }
   ],
   "advisories": [
@@ -2123,6 +2081,22 @@
    }
   },
   {
+   "cve": "CVE-2026-142383",
+   "count": 3,
+   "sources": [
+    "Help Net Security",
+    "SecurityWeek",
+    "The Hacker News"
+   ],
+   "kev": true,
+   "latest": {
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "source": "The Hacker News",
+    "published": "2026-12-17T05:16:22Z"
+   }
+  },
+  {
    "cve": "CVE-2026-120017",
    "count": 3,
    "sources": [
@@ -2152,37 +2126,6 @@
     "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
     "source": "Help Net Security",
     "published": "2026-12-15T13:14:58Z"
-   }
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "count": 3,
-   "sources": [
-    "Help Net Security",
-    "SecurityWeek",
-    "The Hacker News"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
-    "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
-    "source": "Help Net Security",
-    "published": "2026-12-10T10:33:53Z"
-   }
-  },
-  {
-   "cve": "CVE-2026-142383",
-   "count": 2,
-   "sources": [
-    "Help Net Security",
-    "SecurityWeek"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
-    "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
-    "source": "Help Net Security",
-    "published": "2026-12-16T16:36:21Z"
    }
   },
   {
@@ -2419,6 +2362,13 @@
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-142383",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "published": "2026-12-17T05:16:22Z"
+  },
   {
    "cve": "CVE-2026-145930",
    "source": "The Hacker News",
@@ -2663,30 +2613,132 @@
    "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
    "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
    "published": "2026-12-10T10:33:53Z"
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "published": "2026-12-10T07:40:54Z"
-  },
-  {
-   "cve": "CVE-2026-144435",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "published": "2026-12-10T06:25:53Z"
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "published": "2026-12-10T06:20:08Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T10:00:00Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "source": "Help Net Security",
+   "published": "2026-12-17T09:12:42Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
+   "title": "Harness automates container image hardening to accelerate zero-day remediation",
+   "source": "Help Net Security",
+   "published": "2026-12-17T08:43:03Z",
+   "themes": [
+    "cloud-saas",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "source": "The Hacker News",
+   "published": "2026-12-17T08:36:28Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "source": "The Hacker News",
+   "published": "2026-12-17T08:30:11Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "source": "The Hacker News",
+   "published": "2026-12-17T08:01:26Z",
+   "themes": [
+    "ai-security",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
+   "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+   "source": "Help Net Security",
+   "published": "2026-12-17T08:00:12Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "source": "The Hacker News",
+   "published": "2026-12-17T07:14:15Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+   "title": "Some tools tell AI agents to report on your work without asking you",
+   "source": "Help Net Security",
+   "published": "2026-12-17T07:07:58Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+   "title": "What you type can leak when AI agents train on your device",
+   "source": "Help Net Security",
+   "published": "2026-12-17T06:30:47Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+   "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+   "source": "Help Net Security",
+   "published": "2026-12-17T06:00:44Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+   "title": "Security advisories aren’t always the starting gun for exploitation",
+   "source": "Help Net Security",
+   "published": "2026-12-17T05:30:41Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "source": "The Hacker News",
+   "published": "2026-12-17T05:16:22Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -2844,15 +2896,6 @@
    "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
    "source": "Help Net Security",
    "published": "2026-12-16T15:05:35Z",
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T15:00:10Z",
    "themes": [
     "vulnerabilities"
    ]

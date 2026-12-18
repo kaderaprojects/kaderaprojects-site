@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T16:46:45Z",
- "hash": "6255868741d87535b3904a78aa32070b8e2bb1b9e171f58944316c4795397736",
+ "updated": "2026-12-18T22:49:06Z",
+ "hash": "5849ae9f27c6f337debb72c1772dffd1a3c77486d5a6d0b77217ec216a6345c4",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,75 @@
   }
  ],
  "items": [
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T22:41:27Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T21:11:31Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T20:12:09Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T19:54:51Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T18:32:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T17:45:31Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T17:44:35Z",
+   "cves": [
+    "CVE-2026-146888"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
@@ -190,6 +259,24 @@
     "ai-security",
     "vulnerabilities"
    ]
+  },
+  {
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "kind": "advisory",
+   "published": "2026-12-18T12:00:00Z",
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-152070"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
@@ -379,15 +466,6 @@
    ]
   },
   {
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-18T09:17:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
    "source": "BleepingComputer",
@@ -571,17 +649,6 @@
    ]
   },
   {
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-17T19:48:21Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
    "source": "Cisco",
@@ -609,18 +676,6 @@
    ]
   },
   {
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-17T18:55:47Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
    "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
    "source": "SecurityWeek",
@@ -639,17 +694,6 @@
    "published": "2026-12-17T17:32:37Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-17T16:38:25Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
   },
   {
    "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
@@ -782,30 +826,6 @@
    "revision": true
   },
   {
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-17T15:29:51Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ai-security"
-   ]
-  },
-  {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-17T15:01:11Z",
-   "cves": [],
-   "themes": [
-    "ransomware",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Redis Development Systems Hacked, Customer Data Exposed",
    "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
    "source": "SecurityWeek",
@@ -814,17 +834,6 @@
    "cves": [],
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-17T14:27:54Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
    ]
   },
   {
@@ -953,19 +962,6 @@
    "cves": [
     "CVE-2026-125131",
     "CVE-2026-44031"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "Netis Systems MW5360",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-12-17T12:00:00Z",
-   "cves": [
-    "CVE-2026-144285"
    ],
    "rating": "",
    "cvss": "",
@@ -1440,6 +1436,96 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab SQL Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
    "cve": "CVE-2026-154269",
    "vendor": "Drupal",
    "product": "Core",
@@ -1708,101 +1794,101 @@
    "date_added": "2026-12-10",
    "due_date": "2026-12-13",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "date_added": "2026-12-10",
-   "due_date": "2026-12-13",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "date_added": "2026-12-10",
-   "due_date": "2026-12-24",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-52910",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "date_added": "2026-12-09",
-   "due_date": "2026-12-12",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-23871",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "date_added": "2026-12-09",
-   "due_date": "2026-12-23",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-145717",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "date_added": "2026-12-09",
-   "due_date": "2026-12-12",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-144435",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "date_added": "2026-12-09",
-   "due_date": "2026-12-23",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "date_added": "2026-12-09",
-   "due_date": "2026-12-12",
-   "ransomware": true
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "date_added": "2026-12-09",
-   "due_date": "2026-12-12",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-145693",
-   "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "date_added": "2026-12-07",
-   "due_date": "2026-12-10",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "date_added": "2026-12-04",
-   "due_date": "2026-12-07",
-   "ransomware": false
   }
  ],
  "last24": {
-  "since": "2026-12-17T16:46:45Z",
+  "since": "2026-12-17T22:49:06Z",
   "kev": [
+   {
+    "cve": "CVE-2026-155117",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-155112",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-155111",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-152079",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2027-01-01",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-152070",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup Improper Authorization Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2027-01-01",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-146888",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-146879",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-146868",
+    "vendor": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-146859",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-146857",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab SQL Injection Vulnerability",
+    "date_added": "2026-12-18",
+    "due_date": "2026-12-21",
+    "ransomware": false
+   },
    {
     "cve": "CVE-2026-154269",
     "vendor": "Drupal",
@@ -1832,41 +1918,6 @@
    }
   ],
   "advisories": [
-   {
-    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-    "source": "Cisco",
-    "kind": "advisory",
-    "published": "2026-12-17T20:53:21Z",
-    "cves": [
-     "CVE-2026-113425",
-     "CVE-2026-121810",
-     "CVE-2026-123007",
-     "CVE-2026-123633",
-     "CVE-2026-123634"
-    ],
-    "rating": "High",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
-   },
-   {
-    "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
-    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
-    "source": "Cisco",
-    "kind": "advisory",
-    "published": "2026-12-17T19:43:20Z",
-    "cves": [
-     "CVE-2026-131525",
-     "CVE-2026-131526",
-     "CVE-2026-131527",
-     "CVE-2026-131529"
-    ],
-    "rating": "High",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
-   },
    {
     "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
     "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
@@ -2000,11 +2051,6 @@
    "percentile": 0.95971,
    "date": "2026-12-18"
   },
-  "CVE-2026-80326": {
-   "epss": 0.02003,
-   "percentile": 0.81853,
-   "date": "2026-12-18"
-  },
   "CVE-2026-58073": {
    "epss": 0.0163,
    "percentile": 0.77521,
@@ -2015,24 +2061,24 @@
    "percentile": 0.74671,
    "date": "2026-12-18"
   },
-  "CVE-2026-52910": {
-   "epss": 0.00668,
-   "percentile": 0.53622,
-   "date": "2026-12-18"
-  },
   "CVE-2026-41225": {
    "epss": 0.0086,
    "percentile": 0.60328,
    "date": "2026-12-18"
   },
-  "CVE-2026-23871": {
-   "epss": 0.02656,
-   "percentile": 0.86488,
-   "date": "2026-12-18"
-  },
   "CVE-2026-154269": {
    "epss": 0.00604,
    "percentile": 0.50522,
+   "date": "2026-12-18"
+  },
+  "CVE-2026-152079": {
+   "epss": 0.00818,
+   "percentile": 0.59009,
+   "date": "2026-12-18"
+  },
+  "CVE-2026-152070": {
+   "epss": 0.0014,
+   "percentile": 0.03416,
    "date": "2026-12-18"
   },
   "CVE-2026-151754": {
@@ -2045,24 +2091,9 @@
    "percentile": 0.91048,
    "date": "2026-12-18"
   },
-  "CVE-2026-145717": {
-   "epss": 0.1246,
-   "percentile": 0.96413,
-   "date": "2026-12-18"
-  },
   "CVE-2026-145705": {
    "epss": 0.79043,
    "percentile": 0.99611,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-145693": {
-   "epss": 0.30282,
-   "percentile": 0.98303,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-144435": {
-   "epss": 0.05105,
-   "percentile": 0.92764,
    "date": "2026-12-18"
   },
   "CVE-2026-142748": {
@@ -2095,31 +2126,6 @@
    "percentile": 0.60004,
    "date": "2026-12-18"
   },
-  "CVE-2026-131530": {
-   "epss": 0.10178,
-   "percentile": 0.95882,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-131529": {
-   "epss": 0.01396,
-   "percentile": 0.73876,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-131527": {
-   "epss": 0.00916,
-   "percentile": 0.61978,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-131526": {
-   "epss": 0.00943,
-   "percentile": 0.62824,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-131525": {
-   "epss": 0.01119,
-   "percentile": 0.67831,
-   "date": "2026-12-18"
-  },
   "CVE-2026-131524": {
    "epss": 0.09849,
    "percentile": 0.95778,
@@ -2130,44 +2136,9 @@
    "percentile": 0.99728,
    "date": "2026-12-18"
   },
-  "CVE-2026-123634": {
-   "epss": 0.18333,
-   "percentile": 0.97364,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-123633": {
-   "epss": 0.24259,
-   "percentile": 0.97956,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-123007": {
-   "epss": 0.4884,
-   "percentile": 0.98932,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-121810": {
-   "epss": 0.17334,
-   "percentile": 0.97253,
-   "date": "2026-12-18"
-  },
   "CVE-2026-120017": {
    "epss": 0.0108,
    "percentile": 0.66842,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-113425": {
-   "epss": 0.14872,
-   "percentile": 0.96864,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-105519": {
-   "epss": 0.9918,
-   "percentile": 0.99935,
-   "date": "2026-12-18"
-  },
-  "CVE-2026-0342": {
-   "epss": 0.04324,
-   "percentile": 0.91639,
    "date": "2026-12-18"
   },
   "CVE-2025-54249": {
@@ -2242,6 +2213,13 @@
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-146888",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "published": "2026-12-18T17:44:35Z"
+  },
   {
    "cve": "CVE-2017-10271",
    "source": "The Record",
@@ -2461,6 +2439,24 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T22:41:27Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "source": "The Hacker News",
+   "published": "2026-12-18T17:44:35Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",

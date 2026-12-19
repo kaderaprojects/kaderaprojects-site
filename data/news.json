@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T09:15:16Z",
- "hash": "77eab8ef86eab390b551a50b88d042de4ec576bda12b435bdf7be58a2a61ade2",
+ "updated": "2026-12-19T15:54:43Z",
+ "hash": "61ba3e0b10d625333ca69aaccc54b809ac568723236690bf116ab63aee1568c7",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,49 @@
   }
  ],
  "items": [
+  {
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-19T15:26:32Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-19T15:17:34Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-19T12:58:06Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-19T12:24:27Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -696,37 +739,6 @@
    "revision": false
   },
   {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-17T19:24:00Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-17T18:35:51Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-17T17:32:37Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
    "source": "Microsoft MSRC",
@@ -855,17 +867,6 @@
    "rating": "",
    "cvss": "",
    "revision": true
-  },
-  {
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-17T14:41:17Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "Inductive Automation Ignition",
@@ -1789,7 +1790,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-18T09:15:16Z",
+  "since": "2026-12-18T15:54:43Z",
   "kev": [
    {
     "cve": "CVE-2026-155117",
@@ -2043,183 +2044,223 @@
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10476,
-   "percentile": 0.95971,
-   "date": "2026-12-18"
+   "percentile": 0.95976,
+   "date": "2026-12-19"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77521,
-   "date": "2026-12-18"
+   "percentile": 0.7754,
+   "date": "2026-12-19"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74671,
-   "date": "2026-12-18"
+   "percentile": 0.7469,
+   "date": "2026-12-19"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60328,
-   "date": "2026-12-18"
+   "percentile": 0.60293,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-155117": {
+   "epss": 0.00601,
+   "percentile": 0.50332,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-155112": {
+   "epss": 0.03215,
+   "percentile": 0.88856,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-155111": {
+   "epss": 0.01642,
+   "percentile": 0.7773,
+   "date": "2026-12-19"
   },
   "CVE-2026-154269": {
-   "epss": 0.00604,
-   "percentile": 0.50522,
-   "date": "2026-12-18"
+   "epss": 0.01575,
+   "percentile": 0.76799,
+   "date": "2026-12-19"
   },
   "CVE-2026-152079": {
-   "epss": 0.00818,
-   "percentile": 0.59009,
-   "date": "2026-12-18"
+   "epss": 0.03502,
+   "percentile": 0.89773,
+   "date": "2026-12-19"
   },
   "CVE-2026-152070": {
-   "epss": 0.0014,
-   "percentile": 0.03416,
-   "date": "2026-12-18"
+   "epss": 0.00801,
+   "percentile": 0.58433,
+   "date": "2026-12-19"
   },
   "CVE-2026-151754": {
-   "epss": 0.02296,
-   "percentile": 0.84181,
-   "date": "2026-12-18"
+   "epss": 0.02784,
+   "percentile": 0.87144,
+   "date": "2026-12-19"
   },
   "CVE-2026-147577": {
-   "epss": 0.04002,
-   "percentile": 0.91048,
-   "date": "2026-12-18"
+   "epss": 0.10608,
+   "percentile": 0.96012,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-146888": {
+   "epss": 0.03068,
+   "percentile": 0.88329,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-146879": {
+   "epss": 0.01572,
+   "percentile": 0.76743,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-146868": {
+   "epss": 0.02095,
+   "percentile": 0.8267,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-146859": {
+   "epss": 0.03403,
+   "percentile": 0.89478,
+   "date": "2026-12-19"
+  },
+  "CVE-2026-146857": {
+   "epss": 0.01649,
+   "percentile": 0.77819,
+   "date": "2026-12-19"
   },
   "CVE-2026-145705": {
-   "epss": 0.79043,
-   "percentile": 0.99611,
-   "date": "2026-12-18"
+   "epss": 0.80786,
+   "percentile": 0.9964,
+   "date": "2026-12-19"
   },
   "CVE-2026-142748": {
-   "epss": 0.99808,
-   "percentile": 0.99958,
-   "date": "2026-12-18"
+   "epss": 0.9984,
+   "percentile": 0.99961,
+   "date": "2026-12-19"
   },
   "CVE-2026-142383": {
-   "epss": 0.58129,
-   "percentile": 0.9913,
-   "date": "2026-12-18"
+   "epss": 0.75921,
+   "percentile": 0.99542,
+   "date": "2026-12-19"
   },
   "CVE-2026-142119": {
-   "epss": 0.28413,
-   "percentile": 0.98211,
-   "date": "2026-12-18"
+   "epss": 0.32436,
+   "percentile": 0.98409,
+   "date": "2026-12-19"
   },
   "CVE-2026-140097": {
    "epss": 0.59478,
    "percentile": 0.99162,
-   "date": "2026-12-18"
+   "date": "2026-12-19"
   },
   "CVE-2026-136858": {
    "epss": 0.685,
    "percentile": 0.9936,
-   "date": "2026-12-18"
+   "date": "2026-12-19"
   },
   "CVE-2026-133146": {
-   "epss": 0.0085,
-   "percentile": 0.60004,
-   "date": "2026-12-18"
+   "epss": 0.02388,
+   "percentile": 0.84836,
+   "date": "2026-12-19"
   },
   "CVE-2026-131524": {
    "epss": 0.09849,
-   "percentile": 0.95778,
-   "date": "2026-12-18"
+   "percentile": 0.95783,
+   "date": "2026-12-19"
   },
   "CVE-2026-123903": {
    "epss": 0.85561,
    "percentile": 0.99728,
-   "date": "2026-12-18"
+   "date": "2026-12-19"
   },
   "CVE-2026-120017": {
-   "epss": 0.0108,
-   "percentile": 0.66842,
-   "date": "2026-12-18"
+   "epss": 0.01303,
+   "percentile": 0.72049,
+   "date": "2026-12-19"
   },
   "CVE-2026-0340": {
    "epss": 0.00701,
-   "percentile": 0.54997,
-   "date": "2026-12-18"
+   "percentile": 0.54935,
+   "date": "2026-12-19"
   },
   "CVE-2026-0339": {
    "epss": 0.00254,
-   "percentile": 0.17643,
-   "date": "2026-12-18"
+   "percentile": 0.17567,
+   "date": "2026-12-19"
   },
   "CVE-2026-0332": {
    "epss": 0.00771,
-   "percentile": 0.57506,
-   "date": "2026-12-18"
+   "percentile": 0.5746,
+   "date": "2026-12-19"
   },
   "CVE-2025-54249": {
    "epss": 0.25785,
-   "percentile": 0.98061,
-   "date": "2026-12-18"
+   "percentile": 0.98064,
+   "date": "2026-12-19"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77127,
-   "date": "2026-12-18"
+   "percentile": 0.77145,
+   "date": "2026-12-19"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89779,
-   "date": "2026-12-18"
+   "percentile": 0.89788,
+   "date": "2026-12-19"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97232,
-   "date": "2026-12-18"
+   "percentile": 0.97235,
+   "date": "2026-12-19"
   },
   "CVE-2025-4123": {
    "epss": 0.98702,
    "percentile": 0.99925,
-   "date": "2026-12-18"
+   "date": "2026-12-19"
   },
   "CVE-2025-29927": {
    "epss": 0.99484,
    "percentile": 0.99944,
-   "date": "2026-12-18"
+   "date": "2026-12-19"
   },
   "CVE-2024-38474": {
    "epss": 0.04449,
-   "percentile": 0.91864,
-   "date": "2026-12-18"
+   "percentile": 0.91873,
+   "date": "2026-12-19"
   },
   "CVE-2024-37152": {
-   "epss": 0.1999,
-   "percentile": 0.97563,
-   "date": "2026-12-18"
+   "epss": 0.20011,
+   "percentile": 0.97567,
+   "date": "2026-12-19"
   },
   "CVE-2024-3157": {
-   "epss": 0.01849,
-   "percentile": 0.8023,
-   "date": "2026-12-18"
+   "epss": 0.01891,
+   "percentile": 0.80711,
+   "date": "2026-12-19"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82323,
-   "date": "2026-12-18"
+   "percentile": 0.82337,
+   "date": "2026-12-19"
   },
   "CVE-2023-45648": {
    "epss": 0.27812,
-   "percentile": 0.98178,
-   "date": "2026-12-18"
+   "percentile": 0.98181,
+   "date": "2026-12-19"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83822,
-   "date": "2026-12-18"
+   "percentile": 0.83836,
+   "date": "2026-12-19"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87204,
-   "date": "2026-12-18"
+   "percentile": 0.87216,
+   "date": "2026-12-19"
   },
   "CVE-2022-0342": {
-   "epss": 0.99832,
-   "percentile": 0.99961,
-   "date": "2026-12-18"
+   "epss": 0.99784,
+   "percentile": 0.99956,
+   "date": "2026-12-19"
   }
  },
  "mentions": [
@@ -2449,6 +2490,34 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "source": "BleepingComputer",
+   "published": "2026-12-19T15:26:32Z",
+   "themes": [
+    "ai-security",
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "source": "BleepingComputer",
+   "published": "2026-12-19T15:17:34Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "source": "SecurityWeek",
+   "published": "2026-12-19T12:58:06Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",

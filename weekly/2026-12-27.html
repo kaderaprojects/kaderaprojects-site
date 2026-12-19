@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week of Dec 20 to Dec 27, 2026 | TheKader</title>
+<meta name="description" content="The week in security: Week of Dec 20 to Dec 27, 2026.">
+<link rel="icon" type="image/png" href="/img/favicon-64.png">
+<link rel="stylesheet" href="/style.css?v=7246ccd7e8">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap bar">
+    <div class="brand-wrap"><a class="brand" href="/"><img src="/img/mark-96.png" alt="" width="36" height="48"><span>TheKader</span></a><a class="partner" href="https://cvesentinel.com/">CVE intelligence by CVE Sentinel</a></div>
+    <nav aria-label="Main"><ul><li><a href="/">News</a></li><li><a href="/weekly/" aria-current="page">Weekly</a></li><li><a href="/patch-tuesday/">Patch Tuesday</a></li><li><a href="/posts/welcome.html">Posts</a></li><li><a href="/about.html">About</a></li></ul></nav>
+  </div>
+</header>
+
+<main class="wrap prose">
+  <article class="weekly weekly-page"><p class="weekly-kicker">The week in security</p>
+<h1 class="weekly-title">Week of Dec 20 to Dec 27, 2026</h1>
+<p class="weekly-lede">Attackers went after the systems that run the network: Cisco firewalls, vCenter, Mitel collaboration servers and Barracuda email gateways, plus a Drupal zero-day. 1Password explained how a fake job interview ended with attacker code in production. CISA added 37 flaws to the KEV catalog from Dec 15 to Dec 18, most with three-day federal deadlines.</p>
+
+<h3>Cisco ASA and FTD: VPN web server flaw rated 10.0, exploited since November</h3>
+<p>Cisco published <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV">its advisory</a> on Dec 16 for <a href="https://cvesentinel.com/report/CVE-2026-131524">CVE-2026-131524</a>, a heap buffer overflow in the VPN web server of Secure Firewall ASA and FTD software, rated 10.0. An unauthenticated attacker sends crafted HTTP requests and can run code as root or crash the device. Cisco says its PSIRT learned of active exploitation in November. A device is exposed if it runs SSL VPN or IKEv2 remote access VPN with client services. Secure FMC is not affected. CISA added it to the KEV catalog on Dec 16 with a federal due date of Dec 19.</p>
+<p><strong>What to do:</strong> Cisco says there is no workaround, so upgrade. Run <code>show running-config</code> and look for <code>webvpn</code> with <code>enable</code> on an interface, or <code>crypto ikev2 enable</code> with <code>client-services</code>. In FMC or FDM, check whether Remote Access VPN is configured. Use the Cisco Software Checker to find the first fixed release for your train, and pick one that also covers the separate SSL VPN advisory Cisco published the same week. Attacks started before the fix was public, so review internet-facing VPN firewalls for signs of compromise, not only for patch level.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-131524">CVE-2026-131524</a></p>
+
+<h3>VMware vCenter: SSO bypass exploited five days after the fix</h3>
+<p>Broadcom fixed <a href="https://cvesentinel.com/report/CVE-2026-123903">CVE-2026-123903</a> in VMSA-2026-0011 on Nov 24. It is an authentication bypass in the VMware Directory Service behind vCenter Single Sign-On, rated 9.8, and it needs only network access to vCenter. Broadcom says it is present whether or not you use Enhanced Linked Mode. <a href="https://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903">Hive Pro</a> reported that on Nov 29 an attacker used a modified public proof of concept against an internet-facing vCenter 8.0 server, created a rogue SSO administrator named <code>svcmon</code>, and took the SAML token-signing key, the Kerberos master key and password verifiers for 28 accounts. CISA added it to the KEV catalog on Dec 15 with a due date of Dec 18. Source: <a href="https://github.com/vmware/vcf-security-and-compliance-guidelines/blob/main/security-advisories/vmsa-2026-0011/README.md">Broadcom VMSA-2026-0011 FAQ</a>.</p>
+<p><strong>What to do:</strong> Upgrade to vCenter 8.0 U3m, the 9.0.2 express patch or 9.1.2. On VCF 5.x, apply vCenter 8.0 U3m through the async patch process in KB 88287. Quick Patch does not cover this update. vCenter 7.0 has no public fix, and extended support customers get one from Broadcom Support. Keep vCenter off the internet. On any server that was reachable before it was patched, look for administrator accounts you don't recognize in the SSO groups, rotate the STS signing certificate, and reset SSO, service account and ESXi root passwords. A stolen signing key lets an attacker forge SAML logins after you patch.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-123903">CVE-2026-123903</a></p>
+
+<h3>Mitel MiCollab: eight flaws exploited, KEV deadline Monday</h3>
+<p>Mitel updated <a href="https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015">MISA-2026-0015</a> on Dec 17 to say eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) are being actively exploited, and that chaining them makes the impact much worse. They include <a href="https://cvesentinel.com/report/CVE-2026-146888">CVE-2026-146888</a>, an unauthenticated command injection rated 9.0, and <a href="https://cvesentinel.com/report/CVE-2026-146868">CVE-2026-146868</a>, an authenticated file upload flaw rated 9.9. Affected versions are MiCollab 10.3 (10.3.0.18) and earlier and MiVB SVI R2.1.0.9-5 and earlier. CISA added all eight to the KEV catalog on Dec 18 with a federal due date of Monday, Dec 21.</p>
+<p><strong>What to do:</strong> Upgrade to MiCollab 10.3 HF1 (10.3.0.105) or MiVB SVI R2.1.0.9-6. If you can't patch now, apply Mitel's hardening script and guidance in KB000129466, which blocks the affected services from untrusted networks and will break some features. <a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">The Hacker News</a>, citing Lupovis, reports attackers dropping web shells in the conference slides folder, so check <code>/home/e-smith/awc/slides/</code> for unexpected .php, .sh, .log or .out files.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-146888">CVE-2026-146888</a>, <a href="https://cvesentinel.com/report/CVE-2026-146868">CVE-2026-146868</a></p>
+
+<h3>Barracuda ESG: third exploited flaw since November</h3>
+<p>Barracuda disclosed <a href="https://cvesentinel.com/report/CVE-2026-151754">CVE-2026-151754</a> on Dec 16, an unauthenticated command injection in the Email Security Gateway web interface, rated 9.2. Barracuda says attackers used it on a limited number of appliances to get root, plant persistent files and delete log entries. It is separate from CVE-2026-116606 and CVE-2026-111560, which were fixed in November, and those patches do not cover it. CISA added it to the KEV catalog on Dec 17 with a due date of Dec 20. Source: <a href="https://trust.barracuda.com/security/cve-2026-151754">Barracuda Trust Center</a>.</p>
+<p><strong>What to do:</strong> Confirm patch BNSF-40690 is installed on firmware 9.2.x through 9.4.x. It went out by itself only to appliances with automatic patching turned on. Appliances on 9.1.x or earlier get no patch and must upgrade to 9.4.0.033. Barracuda says the patch does not remove files or changes an attacker already made, so check exposed appliances for unexpected files, unexpected scheduled tasks and gaps in the logs. Limit the web interface to trusted networks.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-151754">CVE-2026-151754</a></p>
+
+<h3>Drupal core: JSON:API flaw exploited as a zero-day</h3>
+<p>Drupal released <a href="https://classic.drupal.org/sa-core-2026-020">SA-CORE-2026-020</a> on Dec 16 for <a href="https://cvesentinel.com/report/CVE-2026-154269">CVE-2026-154269</a>. The core JSON:API module does not check access to restricted data properly, so attackers can read data they should not see. Drupal says it is being exploited in the wild. Sites without JSON:API installed are not affected. CISA added it to the KEV catalog on Dec 17 with a due date of Dec 20.</p>
+<p><strong>What to do:</strong> Update to 12.0.1, 11.5.1 or 11.4.15. Drupal 10 is end of life, but Drupal released 10.6.24 for this flaw and says to move to 11.4 or later soon. Drupal 11.3.x and older 11 releases get no fix. If you can't update today, uninstall JSON:API. Drupal Steward blocks some attack paths but not all. Sites that use GraphQL or other web services modules should install those modules' latest updates too.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-154269">CVE-2026-154269</a></p>
+
+<h3>1Password: fake job interview led to a production code push</h3>
+<p>1Password published <a href="https://1password.com/blog/security-incident-root-cause-remediation-nov-2026">its root cause analysis</a> on Dec 17 for the November breach of its U.S. environment. On Nov 14 a developer ran a coding challenge from a fake recruiter on a personal computer. The attacker used an SSH connection from it to reach the developer's corporate Linux device, stole a GitHub token, and downloaded source code on Nov 17. On Nov 19 the attacker pushed and tagged code that the release automation deployed to a backend service without review. That code downloaded account records for a subset of U.S. users, including names, email addresses, SRP verifiers and invitation and recovery tokens. 1Password says no vault data was accessed, and it rolled back the service 24 minutes after the bad version went live. The Canadian and European environments were not affected.</p>
+<p><strong>What to do:</strong> If you got a notice from 1Password, follow it, and expect phishing that uses the breach as a lure. Open the app or type the address yourself. For your own pipelines, check the three gaps 1Password named: whether release tags can be created without a reviewed pull request, whether workflows on unreviewed branches can read repository secrets, and whether a personal device has any path into a corporate machine.</p></article>
+  <p class="note"><a href="/weekly/">All weekly write-ups</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Headlines link to the original publishers. TheKader shows titles, sources and dates only.</p>
+    <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>, which Kal also runs.</p>
+    <p><a href="/about.html">About</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; 2026 TheKader</p>
+  </div>
+</footer>
+</body>
+</html>

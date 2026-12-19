@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T02:12:09Z",
- "hash": "2dc5090a4488315c1b8ea9b5a4672b730212619218653d8a83bf7258fc856337",
+ "updated": "2026-12-19T09:15:16Z",
+ "hash": "77eab8ef86eab390b551a50b88d042de4ec576bda12b435bdf7be58a2a61ade2",
  "sources": [
   {
    "name": "CISA",
@@ -77,13 +77,46 @@
  ],
  "items": [
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-19T07:23:54Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-19T06:57:04Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-19T06:49:06Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -103,13 +136,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0332"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -585,47 +618,6 @@
    "kind": "news",
    "published": "2026-12-18T06:00:54Z",
    "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T05:21:43Z",
-   "cves": [
-    "CVE-2026-138442"
-   ],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T05:21:26Z",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T05:18:19Z",
-   "cves": [
-    "CVE-2026-149556"
-   ],
    "themes": [
     "vulnerabilities"
    ]
@@ -1223,6 +1215,17 @@
    ]
   },
   {
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
@@ -1236,24 +1239,13 @@
    "revision": false
   },
   {
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0334"
+    "CVE-2026-0336"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1797,7 +1789,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-18T02:12:09Z",
+  "since": "2026-12-18T09:15:16Z",
   "kev": [
    {
     "cve": "CVE-2026-155117",
@@ -1888,44 +1880,17 @@
     "date_added": "2026-12-18",
     "due_date": "2026-12-21",
     "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-154269",
-    "vendor": "Drupal",
-    "product": "Core",
-    "name": "Drupal Core Missing Authorization Vulnerability",
-    "date_added": "2026-12-17",
-    "due_date": "2026-12-20",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-151754",
-    "vendor": "Barracuda Networks",
-    "product": "Email Security Gateway (ESG)",
-    "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-    "date_added": "2026-12-17",
-    "due_date": "2026-12-20",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-133146",
-    "vendor": "Ping Identity",
-    "product": "PingAM",
-    "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-    "date_added": "2026-12-17",
-    "due_date": "2026-12-20",
-    "ransomware": false
    }
   ],
   "advisories": [
    {
-    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
     "source": "Palo Alto Networks",
     "kind": "advisory",
     "published": "2026-12-19T00:20:00Z",
     "cves": [
-     "CVE-2026-0339"
+     "CVE-2026-0332"
     ],
     "rating": "Medium",
     "cvss": "",
@@ -1947,13 +1912,13 @@
     "kev_cves": []
    },
    {
-    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
     "source": "Palo Alto Networks",
     "kind": "advisory",
     "published": "2026-12-19T00:20:00Z",
     "cves": [
-     "CVE-2026-0332"
+     "CVE-2026-0339"
     ],
     "rating": "Medium",
     "cvss": "",
@@ -2484,6 +2449,33 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "source": "The Hacker News",
+   "published": "2026-12-19T07:23:54Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "source": "The Hacker News",
+   "published": "2026-12-19T06:57:04Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "source": "The Hacker News",
+   "published": "2026-12-19T06:49:06Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",

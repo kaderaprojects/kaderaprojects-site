@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T15:54:43Z",
- "hash": "61ba3e0b10d625333ca69aaccc54b809ac568723236690bf116ab63aee1568c7",
+ "updated": "2026-12-19T22:10:45Z",
+ "hash": "d13feac8dffaccc46b395bd3938805ce85d30fe67797d9daf9ba13cab7faf056",
  "sources": [
   {
    "name": "CISA",
@@ -77,8 +77,8 @@
  ],
  "items": [
   {
-   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-19T15:26:32Z",
@@ -153,13 +153,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0332"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -179,13 +179,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1216,17 +1216,6 @@
    ]
   },
   {
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
@@ -1240,13 +1229,24 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0336"
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1790,7 +1790,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-18T15:54:43Z",
+  "since": "2026-12-18T22:10:45Z",
   "kev": [
    {
     "cve": "CVE-2026-155117",
@@ -1885,13 +1885,13 @@
   ],
   "advisories": [
    {
-    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
     "source": "Palo Alto Networks",
     "kind": "advisory",
     "published": "2026-12-19T00:20:00Z",
     "cves": [
-     "CVE-2026-0332"
+     "CVE-2026-0339"
     ],
     "rating": "Medium",
     "cvss": "",
@@ -1913,13 +1913,13 @@
     "kev_cves": []
    },
    {
-    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
     "source": "Palo Alto Networks",
     "kind": "advisory",
     "published": "2026-12-19T00:20:00Z",
     "cves": [
-     "CVE-2026-0339"
+     "CVE-2026-0332"
     ],
     "rating": "Medium",
     "cvss": "",
@@ -2493,6 +2493,16 @@
   {
    "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "source": "BleepingComputer",
+   "published": "2026-12-19T15:26:32Z",
+   "themes": [
+    "ai-security",
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "source": "BleepingComputer",
    "published": "2026-12-19T15:26:32Z",
    "themes": [

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T16:09:53Z",
- "hash": "1ef4e41e1fe09e74b17b58d0522d03cb3aa2859274eda266ba4b85bc49210458",
+ "updated": "2026-12-20T21:00:47Z",
+ "hash": "7b857399776789365443231dd581ddeb5f1e15ae1c5b20ef353f0bed4ed256be",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,28 @@
   }
  ],
  "items": [
+  {
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-20T16:43:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-20T16:22:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
   {
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -188,19 +210,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
@@ -221,6 +230,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -352,17 +374,6 @@
    ]
   },
   {
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-18T14:20:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
    "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
    "source": "Help Net Security",
@@ -448,17 +459,6 @@
    "published": "2026-12-18T11:37:38Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-18T11:26:00Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
@@ -1217,19 +1217,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0334"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
@@ -1250,6 +1237,19 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0335"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1793,7 +1793,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-19T16:09:53Z",
+  "since": "2026-12-19T21:00:47Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -2344,6 +2344,24 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "source": "The Record",
+   "published": "2026-12-20T16:43:00Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "source": "The Record",
+   "published": "2026-12-20T16:22:00Z",
+   "themes": [
+    "policy"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:10:45Z",
- "hash": "d13feac8dffaccc46b395bd3938805ce85d30fe67797d9daf9ba13cab7faf056",
+ "updated": "2026-12-20T01:56:13Z",
+ "hash": "a7a1975cd5fb549ada558a29d336a51cff409d2960653c131d22a558e5a56c7f",
  "sources": [
   {
    "name": "CISA",
@@ -1790,7 +1790,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-18T22:10:45Z",
+  "since": "2026-12-19T01:56:13Z",
   "kev": [
    {
     "cve": "CVE-2026-155117",
@@ -1883,50 +1883,7 @@
     "ransomware": false
    }
   ],
-  "advisories": [
-   {
-    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-    "source": "Palo Alto Networks",
-    "kind": "advisory",
-    "published": "2026-12-19T00:20:00Z",
-    "cves": [
-     "CVE-2026-0339"
-    ],
-    "rating": "Medium",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
-   },
-   {
-    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-    "source": "Palo Alto Networks",
-    "kind": "advisory",
-    "published": "2026-12-19T00:20:00Z",
-    "cves": [
-     "CVE-2026-0340"
-    ],
-    "rating": "Medium",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
-   },
-   {
-    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-    "source": "Palo Alto Networks",
-    "kind": "advisory",
-    "published": "2026-12-19T00:20:00Z",
-    "cves": [
-     "CVE-2026-0332"
-    ],
-    "rating": "Medium",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
-   }
-  ],
+  "advisories": [],
   "more": 0
  },
  "trending": [
@@ -2175,21 +2132,6 @@
   "CVE-2026-120017": {
    "epss": 0.01303,
    "percentile": 0.72049,
-   "date": "2026-12-19"
-  },
-  "CVE-2026-0340": {
-   "epss": 0.00701,
-   "percentile": 0.54935,
-   "date": "2026-12-19"
-  },
-  "CVE-2026-0339": {
-   "epss": 0.00254,
-   "percentile": 0.17567,
-   "date": "2026-12-19"
-  },
-  "CVE-2026-0332": {
-   "epss": 0.00771,
-   "percentile": 0.5746,
    "date": "2026-12-19"
   },
   "CVE-2025-54249": {

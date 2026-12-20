@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T09:24:25Z",
- "hash": "42911735e4f19ba092a9605e71130268be16768b12f3cdb3f97db39e726d3ce4",
+ "updated": "2026-12-20T16:09:53Z",
+ "hash": "1ef4e41e1fe09e74b17b58d0522d03cb3aa2859274eda266ba4b85bc49210458",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,29 @@
   }
  ],
  "items": [
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-20T15:26:44Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-20T11:00:00Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
    "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
@@ -608,18 +631,6 @@
    ]
   },
   {
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T09:06:31Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
    "source": "The Hacker News",
@@ -711,17 +722,6 @@
    "rating": "High",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-17T20:19:23Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
@@ -1161,19 +1161,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1183,6 +1170,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1230,19 +1230,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0336"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
@@ -1250,6 +1237,19 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0333"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0335"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1793,7 +1793,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-19T09:24:25Z",
+  "since": "2026-12-19T16:09:53Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1912,209 +1912,209 @@
  ],
  "epss": {
   "CVE-2026-86934": {
-   "epss": 0.10476,
-   "percentile": 0.95976,
-   "date": "2026-12-19"
+   "epss": 0.10487,
+   "percentile": 0.95983,
+   "date": "2026-12-20"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.7754,
-   "date": "2026-12-19"
+   "percentile": 0.77551,
+   "date": "2026-12-20"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.7469,
-   "date": "2026-12-19"
+   "percentile": 0.74705,
+   "date": "2026-12-20"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60293,
-   "date": "2026-12-19"
+   "percentile": 0.60316,
+   "date": "2026-12-20"
   },
   "CVE-2026-155117": {
    "epss": 0.00601,
-   "percentile": 0.50332,
-   "date": "2026-12-19"
+   "percentile": 0.50356,
+   "date": "2026-12-20"
   },
   "CVE-2026-155112": {
    "epss": 0.03215,
-   "percentile": 0.88856,
-   "date": "2026-12-19"
+   "percentile": 0.88862,
+   "date": "2026-12-20"
   },
   "CVE-2026-155111": {
    "epss": 0.01642,
-   "percentile": 0.7773,
-   "date": "2026-12-19"
+   "percentile": 0.77741,
+   "date": "2026-12-20"
   },
   "CVE-2026-154269": {
-   "epss": 0.01575,
-   "percentile": 0.76799,
-   "date": "2026-12-19"
+   "epss": 0.01687,
+   "percentile": 0.78298,
+   "date": "2026-12-20"
   },
   "CVE-2026-152079": {
    "epss": 0.03502,
-   "percentile": 0.89773,
-   "date": "2026-12-19"
+   "percentile": 0.89781,
+   "date": "2026-12-20"
   },
   "CVE-2026-152070": {
    "epss": 0.00801,
-   "percentile": 0.58433,
-   "date": "2026-12-19"
+   "percentile": 0.58456,
+   "date": "2026-12-20"
   },
   "CVE-2026-151754": {
    "epss": 0.02784,
-   "percentile": 0.87144,
-   "date": "2026-12-19"
+   "percentile": 0.87151,
+   "date": "2026-12-20"
   },
   "CVE-2026-147577": {
    "epss": 0.10608,
-   "percentile": 0.96012,
-   "date": "2026-12-19"
+   "percentile": 0.96015,
+   "date": "2026-12-20"
   },
   "CVE-2026-146888": {
    "epss": 0.03068,
-   "percentile": 0.88329,
-   "date": "2026-12-19"
+   "percentile": 0.88337,
+   "date": "2026-12-20"
   },
   "CVE-2026-146879": {
    "epss": 0.01572,
-   "percentile": 0.76743,
-   "date": "2026-12-19"
+   "percentile": 0.76755,
+   "date": "2026-12-20"
   },
   "CVE-2026-146868": {
    "epss": 0.02095,
-   "percentile": 0.8267,
-   "date": "2026-12-19"
+   "percentile": 0.82679,
+   "date": "2026-12-20"
   },
   "CVE-2026-146859": {
    "epss": 0.03403,
-   "percentile": 0.89478,
-   "date": "2026-12-19"
+   "percentile": 0.89487,
+   "date": "2026-12-20"
   },
   "CVE-2026-146857": {
    "epss": 0.01649,
-   "percentile": 0.77819,
-   "date": "2026-12-19"
+   "percentile": 0.77831,
+   "date": "2026-12-20"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
    "percentile": 0.9964,
-   "date": "2026-12-19"
+   "date": "2026-12-20"
   },
   "CVE-2026-142748": {
    "epss": 0.9984,
    "percentile": 0.99961,
-   "date": "2026-12-19"
+   "date": "2026-12-20"
   },
   "CVE-2026-142383": {
    "epss": 0.75921,
    "percentile": 0.99542,
-   "date": "2026-12-19"
+   "date": "2026-12-20"
   },
   "CVE-2026-142119": {
    "epss": 0.32436,
-   "percentile": 0.98409,
-   "date": "2026-12-19"
+   "percentile": 0.9841,
+   "date": "2026-12-20"
   },
   "CVE-2026-140097": {
    "epss": 0.59478,
-   "percentile": 0.99162,
-   "date": "2026-12-19"
+   "percentile": 0.99163,
+   "date": "2026-12-20"
   },
   "CVE-2026-136858": {
    "epss": 0.685,
-   "percentile": 0.9936,
-   "date": "2026-12-19"
+   "percentile": 0.99361,
+   "date": "2026-12-20"
   },
   "CVE-2026-133146": {
-   "epss": 0.02388,
-   "percentile": 0.84836,
-   "date": "2026-12-19"
+   "epss": 0.02714,
+   "percentile": 0.86804,
+   "date": "2026-12-20"
   },
   "CVE-2026-131524": {
    "epss": 0.09849,
-   "percentile": 0.95783,
-   "date": "2026-12-19"
+   "percentile": 0.95787,
+   "date": "2026-12-20"
   },
   "CVE-2026-123903": {
    "epss": 0.85561,
    "percentile": 0.99728,
-   "date": "2026-12-19"
+   "date": "2026-12-20"
   },
   "CVE-2026-120017": {
    "epss": 0.01303,
-   "percentile": 0.72049,
-   "date": "2026-12-19"
+   "percentile": 0.72066,
+   "date": "2026-12-20"
   },
   "CVE-2025-54249": {
    "epss": 0.25785,
-   "percentile": 0.98064,
-   "date": "2026-12-19"
+   "percentile": 0.98066,
+   "date": "2026-12-20"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77145,
-   "date": "2026-12-19"
+   "percentile": 0.77156,
+   "date": "2026-12-20"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89788,
-   "date": "2026-12-19"
+   "percentile": 0.89796,
+   "date": "2026-12-20"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97235,
-   "date": "2026-12-19"
+   "percentile": 0.97238,
+   "date": "2026-12-20"
   },
   "CVE-2025-4123": {
-   "epss": 0.98702,
-   "percentile": 0.99925,
-   "date": "2026-12-19"
+   "epss": 0.9881,
+   "percentile": 0.99927,
+   "date": "2026-12-20"
   },
   "CVE-2025-29927": {
-   "epss": 0.99484,
-   "percentile": 0.99944,
-   "date": "2026-12-19"
+   "epss": 0.99705,
+   "percentile": 0.99951,
+   "date": "2026-12-20"
   },
   "CVE-2024-38474": {
    "epss": 0.04449,
-   "percentile": 0.91873,
-   "date": "2026-12-19"
+   "percentile": 0.91877,
+   "date": "2026-12-20"
   },
   "CVE-2024-37152": {
    "epss": 0.20011,
-   "percentile": 0.97567,
-   "date": "2026-12-19"
+   "percentile": 0.97569,
+   "date": "2026-12-20"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.80711,
-   "date": "2026-12-19"
+   "percentile": 0.80722,
+   "date": "2026-12-20"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82337,
-   "date": "2026-12-19"
+   "percentile": 0.82346,
+   "date": "2026-12-20"
   },
   "CVE-2023-45648": {
    "epss": 0.27812,
-   "percentile": 0.98181,
-   "date": "2026-12-19"
+   "percentile": 0.98182,
+   "date": "2026-12-20"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83836,
-   "date": "2026-12-19"
+   "percentile": 0.83845,
+   "date": "2026-12-20"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87216,
-   "date": "2026-12-19"
+   "percentile": 0.87224,
+   "date": "2026-12-20"
   },
   "CVE-2022-0342": {
-   "epss": 0.99784,
-   "percentile": 0.99956,
-   "date": "2026-12-19"
+   "epss": 0.99844,
+   "percentile": 0.99961,
+   "date": "2026-12-20"
   }
  },
  "mentions": [
@@ -2344,6 +2344,25 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "source": "BleepingComputer",
+   "published": "2026-12-20T15:26:44Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "source": "SecurityWeek",
+   "published": "2026-12-20T11:00:00Z",
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
    "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",

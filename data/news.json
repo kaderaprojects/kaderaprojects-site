@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T21:00:47Z",
- "hash": "7b857399776789365443231dd581ddeb5f1e15ae1c5b20ef353f0bed4ed256be",
+ "updated": "2026-12-20T22:24:54Z",
+ "hash": "f6f51e34794847dad1f48c4ee6e31e24a9dcb84169bb8e60f161775d58162c75",
  "sources": [
   {
    "name": "CISA",
@@ -210,19 +210,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
@@ -230,6 +217,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1230,15 +1230,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0335"
-   ],
-   "rating": "Medium",
+   "cves": [],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1793,7 +1791,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-19T21:00:47Z",
+  "since": "2026-12-19T22:24:54Z",
   "kev": [],
   "advisories": [],
   "more": 0

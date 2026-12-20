@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T01:56:13Z",
- "hash": "a7a1975cd5fb549ada558a29d336a51cff409d2960653c131d22a558e5a56c7f",
+ "updated": "2026-12-20T09:24:25Z",
+ "hash": "42911735e4f19ba092a9605e71130268be16768b12f3cdb3f97db39e726d3ce4",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,18 @@
   }
  ],
  "items": [
+  {
+   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-20T09:00:32Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "ransomware"
+   ]
+  },
   {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -153,13 +165,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -179,13 +191,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0332"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -567,17 +579,6 @@
    "cves": [],
    "themes": [
     "ai-security"
-   ]
-  },
-  {
-   "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T09:46:05Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
    ]
   },
   {
@@ -1160,19 +1161,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1182,6 +1170,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1216,30 +1217,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0333"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
@@ -1247,6 +1224,32 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0334"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0336"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0333"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1790,99 +1793,8 @@
   }
  ],
  "last24": {
-  "since": "2026-12-19T01:56:13Z",
-  "kev": [
-   {
-    "cve": "CVE-2026-155117",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-155112",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-155111",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-152079",
-    "vendor": "Acronis",
-    "product": "Acronis Backup",
-    "name": "Acronis Backup OS Command Injection Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2027-01-01",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-152070",
-    "vendor": "Acronis",
-    "product": "Acronis Backup",
-    "name": "Acronis Backup Improper Authorization Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2027-01-01",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-146888",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-146879",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-146868",
-    "vendor": "Mitel",
-    "product": "MiCollab and MiVoice",
-    "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-146859",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-146857",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab SQL Injection Vulnerability",
-    "date_added": "2026-12-18",
-    "due_date": "2026-12-21",
-    "ransomware": false
-   }
-  ],
+  "since": "2026-12-19T09:24:25Z",
+  "kev": [],
   "advisories": [],
   "more": 0
  },
@@ -2432,6 +2344,16 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "source": "Help Net Security",
+   "published": "2026-12-20T09:00:32Z",
+   "themes": [
+    "data-breaches",
+    "ransomware"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",

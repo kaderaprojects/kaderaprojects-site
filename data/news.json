@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T10:36:31Z",
- "hash": "9ea58bc1214614b26d20d126348b7783490d86ec7441ab7604ebe827cce8b2bf",
+ "updated": "2026-12-21T20:15:25Z",
+ "hash": "c0d78500eea4f1e9406213479256c828a131b9c84b2d3f51f0ac0cc8edde9cb0",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,309 @@
   }
  ],
  "items": [
+  {
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T19:02:59Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T18:53:31Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T18:33:29Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T18:09:44Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T17:56:57Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T16:59:49Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-21T16:15:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T16:01:21Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T15:26:55Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T15:10:41Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T15:01:11Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-21T15:00:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T14:34:12Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T14:00:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T13:45:35Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-21T13:15:00Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T13:10:55Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T12:59:31Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T12:56:24Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T12:29:54Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
+  {
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T12:21:36Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "url": "https://isc.sans.edu/diary/rss/33644",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-21T12:07:47Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T11:38:02Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T11:30:25Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T11:30:00Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T11:17:50Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T10:40:10Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T10:38:11Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
   {
    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
    "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
@@ -220,17 +523,6 @@
    "themes": []
   },
   {
-   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-20T23:12:25Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "Senate approves FISA renewal, sending it to Trump",
    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
    "source": "The Record",
@@ -276,18 +568,6 @@
    ]
   },
   {
-   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-20T09:00:32Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "ransomware"
-   ]
-  },
-  {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "source": "BleepingComputer",
@@ -311,26 +591,6 @@
    ]
   },
   {
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-19T12:58:06Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-19T12:24:27Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
    "source": "The Hacker News",
@@ -351,30 +611,6 @@
    "themes": [
     "identity"
    ]
-  },
-  {
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T06:49:06Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
   },
   {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
@@ -403,6 +639,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
    "source": "BleepingComputer",
@@ -423,159 +672,6 @@
    "themes": []
   },
   {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T20:12:09Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T19:54:51Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "url": "https://therecord.media/italy-social-media-ban-children",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-18T18:32:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T17:45:31Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T17:44:35Z",
-   "cves": [
-    "CVE-2026-146888"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-18T15:22:00Z",
-   "cves": [
-    "CVE-2017-10271"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-18T15:21:00Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T15:00:10Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T14:36:17Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T14:31:09Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T13:02:58Z",
-   "cves": [
-    "CVE-2026-151754"
-   ],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T12:53:57Z",
-   "cves": [],
-   "themes": [
-    "cloud-saas"
-   ]
-  },
-  {
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T12:20:42Z",
-   "cves": [],
-   "themes": [
-    "edge-devices"
-   ]
-  },
-  {
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T12:02:23Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -592,97 +688,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T11:37:38Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T11:25:19Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T11:24:48Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T11:13:35Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T10:20:40Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T09:16:32Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T08:56:08Z",
-   "cves": [
-    "CVE-2026-133146"
-   ],
-   "themes": [
-    "edge-devices",
-    "policy"
-   ]
-  },
-  {
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T06:04:58Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
@@ -1134,15 +1139,6 @@
    ]
   },
   {
-   "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-   "url": "https://isc.sans.edu/diary/rss/33624",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-15T02:00:03Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "SSHole password authentication bypass (CVE-2026-123158)",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
    "source": "Fortinet PSIRT",
@@ -1226,24 +1222,26 @@
    "revision": false
   },
   {
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0336"
+    "CVE-2026-0333"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0335"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1787,7 +1785,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-20T10:36:31Z",
+  "since": "2026-12-20T20:15:25Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1871,228 +1869,213 @@
     "source": "Help Net Security",
     "published": "2026-12-18T13:02:58Z"
    }
-  },
-  {
-   "cve": "CVE-2026-140097",
-   "count": 2,
-   "sources": [
-    "Help Net Security",
-    "SecurityWeek"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-    "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
-    "source": "Help Net Security",
-    "published": "2026-12-15T13:14:58Z"
-   }
   }
  ],
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.95983,
-   "date": "2026-12-20"
+   "percentile": 0.95987,
+   "date": "2026-12-21"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77551,
-   "date": "2026-12-20"
+   "percentile": 0.77563,
+   "date": "2026-12-21"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74705,
-   "date": "2026-12-20"
+   "percentile": 0.74719,
+   "date": "2026-12-21"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60316,
-   "date": "2026-12-20"
+   "percentile": 0.60329,
+   "date": "2026-12-21"
   },
   "CVE-2026-155117": {
-   "epss": 0.00601,
-   "percentile": 0.50356,
-   "date": "2026-12-20"
+   "epss": 0.00642,
+   "percentile": 0.52408,
+   "date": "2026-12-21"
   },
   "CVE-2026-155112": {
-   "epss": 0.03215,
-   "percentile": 0.88862,
-   "date": "2026-12-20"
+   "epss": 0.03292,
+   "percentile": 0.89142,
+   "date": "2026-12-21"
   },
   "CVE-2026-155111": {
-   "epss": 0.01642,
-   "percentile": 0.77741,
-   "date": "2026-12-20"
+   "epss": 0.01771,
+   "percentile": 0.79372,
+   "date": "2026-12-21"
   },
   "CVE-2026-154269": {
    "epss": 0.01687,
-   "percentile": 0.78298,
-   "date": "2026-12-20"
+   "percentile": 0.78309,
+   "date": "2026-12-21"
   },
   "CVE-2026-152079": {
    "epss": 0.03502,
-   "percentile": 0.89781,
-   "date": "2026-12-20"
+   "percentile": 0.89787,
+   "date": "2026-12-21"
   },
   "CVE-2026-152070": {
-   "epss": 0.00801,
-   "percentile": 0.58456,
-   "date": "2026-12-20"
+   "epss": 0.01124,
+   "percentile": 0.67986,
+   "date": "2026-12-21"
   },
   "CVE-2026-151754": {
    "epss": 0.02784,
-   "percentile": 0.87151,
-   "date": "2026-12-20"
+   "percentile": 0.8716,
+   "date": "2026-12-21"
   },
   "CVE-2026-147577": {
    "epss": 0.10608,
-   "percentile": 0.96015,
-   "date": "2026-12-20"
+   "percentile": 0.96018,
+   "date": "2026-12-21"
   },
   "CVE-2026-146888": {
-   "epss": 0.03068,
-   "percentile": 0.88337,
-   "date": "2026-12-20"
+   "epss": 0.0408,
+   "percentile": 0.91225,
+   "date": "2026-12-21"
   },
   "CVE-2026-146879": {
    "epss": 0.01572,
-   "percentile": 0.76755,
-   "date": "2026-12-20"
+   "percentile": 0.76767,
+   "date": "2026-12-21"
   },
   "CVE-2026-146868": {
    "epss": 0.02095,
-   "percentile": 0.82679,
-   "date": "2026-12-20"
+   "percentile": 0.82689,
+   "date": "2026-12-21"
   },
   "CVE-2026-146859": {
    "epss": 0.03403,
-   "percentile": 0.89487,
-   "date": "2026-12-20"
+   "percentile": 0.89492,
+   "date": "2026-12-21"
   },
   "CVE-2026-146857": {
    "epss": 0.01649,
-   "percentile": 0.77831,
-   "date": "2026-12-20"
+   "percentile": 0.77842,
+   "date": "2026-12-21"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
    "percentile": 0.9964,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   },
   "CVE-2026-142748": {
    "epss": 0.9984,
    "percentile": 0.99961,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   },
   "CVE-2026-142383": {
    "epss": 0.75921,
    "percentile": 0.99542,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   },
   "CVE-2026-142119": {
-   "epss": 0.32436,
-   "percentile": 0.9841,
-   "date": "2026-12-20"
+   "epss": 0.34091,
+   "percentile": 0.98477,
+   "date": "2026-12-21"
   },
   "CVE-2026-140097": {
    "epss": 0.59478,
-   "percentile": 0.99163,
-   "date": "2026-12-20"
+   "percentile": 0.99164,
+   "date": "2026-12-21"
   },
   "CVE-2026-136858": {
    "epss": 0.685,
    "percentile": 0.99361,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   },
   "CVE-2026-133146": {
    "epss": 0.02714,
-   "percentile": 0.86804,
-   "date": "2026-12-20"
+   "percentile": 0.86814,
+   "date": "2026-12-21"
   },
   "CVE-2026-131524": {
    "epss": 0.09849,
-   "percentile": 0.95787,
-   "date": "2026-12-20"
+   "percentile": 0.9579,
+   "date": "2026-12-21"
   },
   "CVE-2026-123903": {
-   "epss": 0.85561,
-   "percentile": 0.99728,
-   "date": "2026-12-20"
+   "epss": 0.86046,
+   "percentile": 0.99735,
+   "date": "2026-12-21"
   },
   "CVE-2026-120017": {
    "epss": 0.01303,
-   "percentile": 0.72066,
-   "date": "2026-12-20"
+   "percentile": 0.7208,
+   "date": "2026-12-21"
   },
   "CVE-2025-54249": {
    "epss": 0.25785,
-   "percentile": 0.98066,
-   "date": "2026-12-20"
+   "percentile": 0.98067,
+   "date": "2026-12-21"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77156,
-   "date": "2026-12-20"
+   "percentile": 0.77167,
+   "date": "2026-12-21"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89796,
-   "date": "2026-12-20"
+   "percentile": 0.89802,
+   "date": "2026-12-21"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97238,
-   "date": "2026-12-20"
+   "percentile": 0.9724,
+   "date": "2026-12-21"
   },
   "CVE-2025-4123": {
    "epss": 0.9881,
    "percentile": 0.99927,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   },
   "CVE-2025-29927": {
    "epss": 0.99705,
    "percentile": 0.99951,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   },
   "CVE-2024-38474": {
    "epss": 0.04449,
-   "percentile": 0.91877,
-   "date": "2026-12-20"
+   "percentile": 0.91883,
+   "date": "2026-12-21"
   },
   "CVE-2024-37152": {
    "epss": 0.20011,
-   "percentile": 0.97569,
-   "date": "2026-12-20"
+   "percentile": 0.97571,
+   "date": "2026-12-21"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.80722,
-   "date": "2026-12-20"
+   "percentile": 0.80735,
+   "date": "2026-12-21"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82346,
-   "date": "2026-12-20"
+   "percentile": 0.82358,
+   "date": "2026-12-21"
   },
   "CVE-2023-45648": {
    "epss": 0.27812,
-   "percentile": 0.98182,
-   "date": "2026-12-20"
+   "percentile": 0.98183,
+   "date": "2026-12-21"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83845,
-   "date": "2026-12-20"
+   "percentile": 0.83854,
+   "date": "2026-12-21"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87224,
-   "date": "2026-12-20"
+   "percentile": 0.87232,
+   "date": "2026-12-21"
   },
   "CVE-2022-0342": {
    "epss": 0.99844,
    "percentile": 0.99961,
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   }
  },
  "mentions": [
@@ -2284,23 +2267,228 @@
    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
    "published": "2026-12-15T08:55:30Z"
-  },
-  {
-   "cve": "CVE-2026-140097",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-   "published": "2026-12-14T13:30:05Z"
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
-   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
-   "published": "2026-12-14T12:18:45Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T19:02:59Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "source": "The Hacker News",
+   "published": "2026-12-21T18:53:31Z",
+   "themes": [
+    "cloud-saas",
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "source": "The Hacker News",
+   "published": "2026-12-21T18:33:29Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "source": "The Hacker News",
+   "published": "2026-12-21T18:09:44Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "source": "The Hacker News",
+   "published": "2026-12-21T17:56:57Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T16:59:49Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T16:01:21Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T15:26:55Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "source": "The Hacker News",
+   "published": "2026-12-21T15:10:41Z",
+   "themes": [
+    "cloud-saas",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T15:01:11Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "source": "The Record",
+   "published": "2026-12-21T15:00:00Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+   "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+   "source": "Help Net Security",
+   "published": "2026-12-21T14:34:12Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T13:45:35Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "source": "The Record",
+   "published": "2026-12-21T13:15:00Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T13:10:55Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+   "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+   "source": "Help Net Security",
+   "published": "2026-12-21T12:59:31Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T12:56:24Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "source": "The Hacker News",
+   "published": "2026-12-21T12:29:54Z",
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "source": "The Hacker News",
+   "published": "2026-12-21T12:21:36Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "title": "European railway operator Eurostar discloses data breach",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T11:38:02Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "source": "The Hacker News",
+   "published": "2026-12-21T11:30:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T11:17:50Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T10:40:10Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
+   "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+   "source": "Help Net Security",
+   "published": "2026-12-21T10:38:11Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
   {
    "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T22:24:54Z",
- "hash": "f6f51e34794847dad1f48c4ee6e31e24a9dcb84169bb8e60f161775d58162c75",
+ "updated": "2026-12-21T02:06:54Z",
+ "hash": "c2e8f41a854589d9d2b20bd16e1611a7a28c96a9bb83d6c34bdeb4480478a7d8",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,26 @@
   }
  ],
  "items": [
+  {
+   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "url": "https://isc.sans.edu/diary/rss/33642",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-21T02:05:17Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-20T23:12:25Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "title": "Senate approves FISA renewal, sending it to Trump",
    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
@@ -210,19 +230,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
@@ -230,6 +237,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -590,17 +610,6 @@
    "cves": [],
    "themes": [
     "policy",
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T09:50:34Z",
-   "cves": [],
-   "themes": [
     "ai-security"
    ]
   },
@@ -1150,17 +1159,6 @@
    "products": []
   },
   {
-   "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
-   "url": "https://isc.sans.edu/diary/rss/33622",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-14T06:30:32Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1230,13 +1228,15 @@
    "revision": false
   },
   {
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
-   "cves": [],
-   "rating": "High",
+   "cves": [
+    "CVE-2026-0335"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1791,7 +1791,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-19T22:24:54Z",
+  "since": "2026-12-20T02:06:54Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -2342,6 +2342,15 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+   "source": "Help Net Security",
+   "published": "2026-12-20T23:12:25Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
    "title": "Senate approves FISA renewal, sending it to Trump",

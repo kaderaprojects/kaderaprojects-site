@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T02:06:54Z",
- "hash": "c2e8f41a854589d9d2b20bd16e1611a7a28c96a9bb83d6c34bdeb4480478a7d8",
+ "updated": "2026-12-21T10:36:31Z",
+ "hash": "9ea58bc1214614b26d20d126348b7783490d86ec7441ab7604ebe827cce8b2bf",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,140 @@
   }
  ],
  "items": [
+  {
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T09:50:31Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T08:37:18Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T08:28:26Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "identity"
+   ]
+  },
+  {
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T08:26:35Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T07:27:23Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "policy"
+   ]
+  },
+  {
+   "title": "Your compromised AI agent may look like a productive one",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T07:00:30Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "RedAmon: Open-source AI penetration testing",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T06:30:56Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Your browser tabs can spy on each other through the GPU",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T06:00:02Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Why fake a customer when you can hijack a real one?",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T05:30:52Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T05:00:17Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T03:53:54Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "GitHub AI Scan now flags weak cryptography by default",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-21T03:34:26Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
   {
    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
    "url": "https://isc.sans.edu/diary/rss/33642",
@@ -230,19 +364,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
@@ -263,6 +384,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0332"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -460,18 +594,6 @@
    "revision": false
   },
   {
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T11:41:57Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
    "source": "The Hacker News",
@@ -515,71 +637,6 @@
    ]
   },
   {
-   "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T11:05:52Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T11:04:15Z",
-   "cves": [
-    "CVE-2026-154269"
-   ],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Red Hat offers free readiness review to kick-start post-quantum migration",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T10:56:09Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T10:55:29Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T10:49:58Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "GitLab 19.7 adds safeguards for agent-driven software development",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T10:40:22Z",
-   "cves": [],
-   "themes": [
-    "supply-chain"
-   ]
-  },
-  {
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
    "source": "BleepingComputer",
@@ -591,49 +648,12 @@
    ]
   },
   {
-   "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T10:12:36Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-18T10:01:21Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ai-security"
-   ]
-  },
-  {
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-18T09:16:32Z",
    "cves": [],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-18T09:12:30Z",
-   "cves": [
-    "CVE-2026-151754"
-   ],
    "themes": [
     "edge-devices",
     "vulnerabilities"
@@ -654,17 +674,6 @@
    ]
   },
   {
-   "title": "1Password links November security breach to fake job interview",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T08:13:51Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
    "source": "The Hacker News",
@@ -673,17 +682,6 @@
    "cves": [],
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-18T06:00:54Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
    ]
   },
   {
@@ -1215,32 +1213,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0333"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0335"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
@@ -1248,6 +1220,30 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0334"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0336"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1791,7 +1787,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-20T02:06:54Z",
+  "since": "2026-12-20T10:36:31Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1862,22 +1858,6 @@
    }
   },
   {
-   "cve": "CVE-2026-140097",
-   "count": 3,
-   "sources": [
-    "Help Net Security",
-    "SecurityWeek",
-    "The Hacker News"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-    "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
-    "source": "Help Net Security",
-    "published": "2026-12-15T13:14:58Z"
-   }
-  },
-  {
    "cve": "CVE-2026-151754",
    "count": 2,
    "sources": [
@@ -1893,18 +1873,18 @@
    }
   },
   {
-   "cve": "CVE-2026-145705",
+   "cve": "CVE-2026-140097",
    "count": 2,
    "sources": [
-    "SecurityWeek",
-    "The Hacker News"
+    "Help Net Security",
+    "SecurityWeek"
    ],
    "kev": true,
    "latest": {
-    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-    "source": "SecurityWeek",
-    "published": "2026-12-17T11:53:15Z"
+    "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+    "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+    "source": "Help Net Security",
+    "published": "2026-12-15T13:14:58Z"
    }
   }
  ],
@@ -2318,30 +2298,105 @@
    "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
    "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
    "published": "2026-12-14T12:18:45Z"
-  },
-  {
-   "cve": "CVE-2026-145705",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "published": "2026-12-14T10:03:00Z"
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "published": "2026-12-14T10:03:00Z"
-  },
-  {
-   "cve": "CVE-2026-140097",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "published": "2026-12-14T07:57:25Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T09:50:31Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T08:37:18Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+   "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+   "source": "Help Net Security",
+   "published": "2026-12-21T08:28:26Z",
+   "themes": [
+    "data-breaches",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "source": "SecurityWeek",
+   "published": "2026-12-21T08:26:35Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "source": "The Hacker News",
+   "published": "2026-12-21T07:27:23Z",
+   "themes": [
+    "data-breaches",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+   "title": "Your compromised AI agent may look like a productive one",
+   "source": "Help Net Security",
+   "published": "2026-12-21T07:00:30Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+   "title": "RedAmon: Open-source AI penetration testing",
+   "source": "Help Net Security",
+   "published": "2026-12-21T06:30:56Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+   "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+   "source": "Help Net Security",
+   "published": "2026-12-21T05:00:17Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T03:53:54Z",
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+   "title": "GitHub AI Scan now flags weak cryptography by default",
+   "source": "Help Net Security",
+   "published": "2026-12-21T03:34:26Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
   {
    "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
    "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",

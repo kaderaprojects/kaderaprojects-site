@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T17:58:24Z",
- "hash": "67ab6bbf39c95ca15ecceae27c399bcc9d1387c7272ee31f9c615be680f77db3",
+ "updated": "2026-12-22T23:33:31Z",
+ "hash": "b891c0ad5e66df527ad11b2df1a1ec2764cd2ce06126ff7fc07f9571c20cbcfe",
  "sources": [
   {
    "name": "CISA",
@@ -77,6 +77,75 @@
  ],
  "items": [
   {
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T22:32:06Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T21:25:12Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T18:51:00Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T18:50:58Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T18:14:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T17:42:41Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
    "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
    "url": "https://therecord.media/uk-labor-party-data-breach",
    "source": "The Record",
@@ -84,6 +153,18 @@
    "published": "2026-12-22T17:39:00Z",
    "cves": [],
    "themes": []
+  },
+  {
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T17:31:20Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "cloud-saas"
+   ]
   },
   {
    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
@@ -116,6 +197,32 @@
    "themes": [
     "ai-security"
    ]
+  },
+  {
+   "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-22T16:00:00Z",
+   "cves": [
+    "CVE-2026-96321"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-22T16:00:00Z",
+   "cves": [
+    "CVE-2026-105537"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
   },
   {
    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -181,15 +288,6 @@
    "themes": [
     "vulnerabilities"
    ]
-  },
-  {
-   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
-   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-22T14:15:00Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
@@ -268,17 +366,6 @@
    ]
   },
   {
-   "title": "AI agents used in hacking campaign targeting US, European defense industries",
-   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-22T12:19:00Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
    "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
    "source": "SecurityWeek",
@@ -306,6 +393,20 @@
    "themes": [
     "ai-security"
    ]
+  },
+  {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "kind": "advisory",
+   "published": "2026-12-22T12:00:00Z",
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
@@ -607,61 +708,6 @@
    ]
   },
   {
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T18:09:44Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T17:56:57Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-21T16:01:21Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-21T15:26:55Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-21T15:01:11Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
    "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
    "url": "https://isc.sans.edu/diary/rss/33644",
    "source": "SANS ISC",
@@ -680,13 +726,13 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -706,13 +752,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0332"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -886,32 +932,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-17T16:00:00Z",
-   "cves": [
-    "CVE-2026-136560"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-17T16:00:00Z",
-   "cves": [
-    "CVE-2026-109500"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": true
-  },
-  {
    "title": "Inductive Automation Ignition",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
    "source": "CISA",
@@ -1023,20 +1043,6 @@
     "CVE-2026-149935",
     "CVE-2026-149936",
     "CVE-2026-149937"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "OFFIS DCMTK",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-12-17T12:00:00Z",
-   "cves": [
-    "CVE-2026-125131",
-    "CVE-2026-44031"
    ],
    "rating": "",
    "cvss": "",
@@ -1163,19 +1169,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1185,6 +1178,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1219,30 +1225,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0333"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
@@ -1250,6 +1232,32 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0334"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0336"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0333"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1431,6 +1439,24 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "date_added": "2026-12-22",
+   "due_date": "2026-12-25",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "date_added": "2026-12-22",
+   "due_date": "2026-12-25",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-155117",
    "vendor": "Mitel",
@@ -1772,49 +1798,31 @@
    "date_added": "2026-12-11",
    "due_date": "2026-12-14",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "date_added": "2026-12-10",
-   "due_date": "2026-12-13",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "date_added": "2026-12-10",
-   "due_date": "2026-12-13",
-   "ransomware": false
   }
  ],
  "last24": {
-  "since": "2026-12-21T17:58:24Z",
-  "kev": [],
-  "advisories": [
+  "since": "2026-12-21T23:33:31Z",
+  "kev": [
    {
-    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-    "source": "Cisco",
-    "kind": "advisory",
-    "published": "2026-12-21T21:31:42Z",
-    "cves": [
-     "CVE-2026-113425",
-     "CVE-2026-121810",
-     "CVE-2026-123007",
-     "CVE-2026-123633",
-     "CVE-2026-123634"
-    ],
-    "rating": "High",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
+    "cve": "CVE-2026-145459",
+    "vendor": "Apple",
+    "product": "iOS and iPadOS",
+    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-138442",
+    "vendor": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "ransomware": false
    }
   ],
+  "advisories": [],
   "more": 0
  },
  "trending": [
@@ -1873,7 +1881,7 @@
     "SecurityWeek",
     "The Hacker News"
    ],
-   "kev": false,
+   "kev": true,
    "latest": {
     "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
@@ -1953,11 +1961,6 @@
    "percentile": 0.87174,
    "date": "2026-12-22"
   },
-  "CVE-2026-147577": {
-   "epss": 0.10608,
-   "percentile": 0.96023,
-   "date": "2026-12-22"
-  },
   "CVE-2026-146888": {
    "epss": 0.03843,
    "percentile": 0.90697,
@@ -2008,9 +2011,9 @@
    "percentile": 0.99164,
    "date": "2026-12-22"
   },
-  "CVE-2026-136858": {
-   "epss": 0.685,
-   "percentile": 0.99362,
+  "CVE-2026-138442": {
+   "epss": 0.01582,
+   "percentile": 0.7693,
    "date": "2026-12-22"
   },
   "CVE-2026-133146": {
@@ -2028,34 +2031,9 @@
    "percentile": 0.99736,
    "date": "2026-12-22"
   },
-  "CVE-2026-123634": {
-   "epss": 0.18333,
-   "percentile": 0.97374,
-   "date": "2026-12-22"
-  },
-  "CVE-2026-123633": {
-   "epss": 0.24259,
-   "percentile": 0.97965,
-   "date": "2026-12-22"
-  },
-  "CVE-2026-123007": {
-   "epss": 0.9065,
-   "percentile": 0.99807,
-   "date": "2026-12-22"
-  },
-  "CVE-2026-121810": {
-   "epss": 0.17334,
-   "percentile": 0.97264,
-   "date": "2026-12-22"
-  },
   "CVE-2026-120017": {
    "epss": 0.01303,
    "percentile": 0.72106,
-   "date": "2026-12-22"
-  },
-  "CVE-2026-113425": {
-   "epss": 0.14872,
-   "percentile": 0.96876,
    "date": "2026-12-22"
   },
   "CVE-2025-54249": {
@@ -2307,6 +2285,73 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T22:32:06Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T21:25:12Z",
+   "themes": [
+    "cloud-saas",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "source": "The Record",
+   "published": "2026-12-22T18:51:00Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T18:50:58Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "source": "The Record",
+   "published": "2026-12-22T18:14:00Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "source": "The Hacker News",
+   "published": "2026-12-22T17:42:41Z",
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "source": "The Hacker News",
+   "published": "2026-12-22T17:31:20Z",
+   "themes": [
+    "identity",
+    "cloud-saas"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",

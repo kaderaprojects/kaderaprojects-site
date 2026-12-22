@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T03:56:19Z",
- "hash": "2d80c7de27eb916125cf225c63c696b44344e5192bae0e39689bfd214a4862ee",
+ "updated": "2026-12-22T17:58:24Z",
+ "hash": "67ab6bbf39c95ca15ecceae27c399bcc9d1387c7272ee31f9c615be680f77db3",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,408 @@
   }
  ],
  "items": [
+  {
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T17:39:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T16:33:51Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T16:32:08Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T16:20:00Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T15:36:47Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T15:30:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T14:53:38Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "cloud-saas"
+   ]
+  },
+  {
+   "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T14:48:47Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Abstract introduces real-time detection and response for AI-driven threats",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T14:34:10Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Game Over: Continue?",
+   "url": "https://www.securityweek.com/game-over-continue/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T14:30:00Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T14:15:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T13:48:11Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T13:47:29Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Airia expands AI control plane with agent identity and delegation controls",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T13:33:50Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T13:33:46Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Brava Voyage brings real-world SecOps to the CTF arena",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T13:00:15Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T12:27:55Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T12:26:58Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T12:19:00Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T12:18:55Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T12:17:34Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T12:01:04Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T12:00:00Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T11:52:33Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T11:20:48Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T11:11:31Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T10:50:26Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T10:05:05Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T09:44:41Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T09:38:23Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T09:30:18Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T09:01:11Z",
+   "cves": [],
+   "themes": [
+    "ransomware",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T08:51:20Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T07:33:08Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T07:17:13Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T07:06:58Z",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+   "url": "https://isc.sans.edu/diary/rss/33648",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-22T06:48:16Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -160,17 +562,6 @@
    "revision": false
   },
   {
-   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-21T21:20:00Z",
-   "cves": [],
-   "themes": [
-    "ransomware"
-   ]
-  },
-  {
    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
    "source": "BleepingComputer",
@@ -238,26 +629,6 @@
    ]
   },
   {
-   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T16:59:49Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-   "url": "https://therecord.media/quest-cyberattack-data-sec",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-21T16:15:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "LastPass warns of new phishing attacks targeting master passwords",
    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
    "source": "BleepingComputer",
@@ -280,18 +651,6 @@
    ]
   },
   {
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T15:10:41Z",
-   "cves": [],
-   "themes": [
-    "cloud-saas",
-    "ai-security"
-   ]
-  },
-  {
    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
    "source": "BleepingComputer",
@@ -300,115 +659,6 @@
    "cves": [],
    "themes": [
     "identity"
-   ]
-  },
-  {
-   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-21T15:00:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
-   "title": "China-linked attackers used AI agents to target nearly 300 organizations",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T14:34:12Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "2026: The Year Cybersecurity Changed Speed",
-   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T14:00:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T13:45:35Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-21T13:15:00Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T13:10:55Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T12:59:31Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-21T12:56:24Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T12:29:54Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "identity"
-   ]
-  },
-  {
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T12:21:36Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
    ]
   },
   {
@@ -421,192 +671,6 @@
    "themes": []
   },
   {
-   "title": "European railway operator Eurostar discloses data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-21T11:38:02Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T11:30:25Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T11:30:00Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T11:17:50Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T10:40:10Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T10:38:11Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T09:50:31Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T08:37:18Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T08:28:26Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "identity"
-   ]
-  },
-  {
-   "title": "Konami Data Breach May Affect 2.2 Million Records",
-   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-21T08:26:35Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Your compromised AI agent may look like a productive one",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T07:00:30Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "RedAmon: Open-source AI penetration testing",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T06:30:56Z",
-   "cves": [],
-   "themes": [
-    "supply-chain",
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Your browser tabs can spy on each other through the GPU",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T06:00:02Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Why fake a customer when you can hijack a real one?",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T05:30:52Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Signs of sensitive data keep turning up in workplace AI prompts",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T05:00:17Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-21T03:53:54Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "GitHub AI Scan now flags weak cryptography by default",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-21T03:34:26Z",
-   "cves": [],
-   "themes": [
-    "supply-chain",
-    "ai-security"
-   ]
-  },
-  {
    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
    "url": "https://isc.sans.edu/diary/rss/33642",
    "source": "SANS ISC",
@@ -616,61 +680,17 @@
    "themes": []
   },
   {
-   "title": "Senate approves FISA renewal, sending it to Trump",
-   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-20T16:43:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-20T15:26:44Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-20T11:00:00Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-19T15:26:32Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "supply-chain"
-   ]
-  },
-  {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-19T15:17:34Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
@@ -680,19 +700,6 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1129,15 +1136,6 @@
    ]
   },
   {
-   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33628",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-16T00:11:40Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
    "source": "Palo Alto Networks",
@@ -1234,15 +1232,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0335"
-   ],
-   "rating": "Medium",
+   "cves": [],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1797,7 +1793,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-21T03:56:19Z",
+  "since": "2026-12-21T17:58:24Z",
   "kev": [],
   "advisories": [
    {
@@ -1871,19 +1867,18 @@
    }
   },
   {
-   "cve": "CVE-2026-142748",
-   "count": 3,
+   "cve": "CVE-2026-145459",
+   "count": 2,
    "sources": [
-    "BleepingComputer",
-    "Help Net Security",
+    "SecurityWeek",
     "The Hacker News"
    ],
-   "kev": true,
+   "kev": false,
    "latest": {
-    "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
-    "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-    "source": "Help Net Security",
-    "published": "2026-12-16T11:04:57Z"
+    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+    "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-22T07:06:58Z"
    }
   },
   {
@@ -1905,236 +1900,243 @@
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.95987,
-   "date": "2026-12-21"
+   "percentile": 0.95992,
+   "date": "2026-12-22"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77563,
-   "date": "2026-12-21"
+   "percentile": 0.77587,
+   "date": "2026-12-22"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74719,
-   "date": "2026-12-21"
+   "percentile": 0.74745,
+   "date": "2026-12-22"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60329,
-   "date": "2026-12-21"
+   "percentile": 0.60345,
+   "date": "2026-12-22"
   },
   "CVE-2026-155117": {
-   "epss": 0.00642,
-   "percentile": 0.52408,
-   "date": "2026-12-21"
+   "epss": 0.0057,
+   "percentile": 0.48649,
+   "date": "2026-12-22"
   },
   "CVE-2026-155112": {
-   "epss": 0.03292,
-   "percentile": 0.89142,
-   "date": "2026-12-21"
+   "epss": 0.03128,
+   "percentile": 0.88573,
+   "date": "2026-12-22"
   },
   "CVE-2026-155111": {
-   "epss": 0.01771,
-   "percentile": 0.79372,
-   "date": "2026-12-21"
+   "epss": 0.01739,
+   "percentile": 0.78998,
+   "date": "2026-12-22"
   },
   "CVE-2026-154269": {
    "epss": 0.01687,
-   "percentile": 0.78309,
-   "date": "2026-12-21"
+   "percentile": 0.78331,
+   "date": "2026-12-22"
   },
   "CVE-2026-152079": {
-   "epss": 0.03502,
-   "percentile": 0.89787,
-   "date": "2026-12-21"
+   "epss": 0.03462,
+   "percentile": 0.89681,
+   "date": "2026-12-22"
   },
   "CVE-2026-152070": {
-   "epss": 0.01124,
-   "percentile": 0.67986,
-   "date": "2026-12-21"
+   "epss": 0.01,
+   "percentile": 0.64627,
+   "date": "2026-12-22"
   },
   "CVE-2026-151754": {
    "epss": 0.02784,
-   "percentile": 0.8716,
-   "date": "2026-12-21"
+   "percentile": 0.87174,
+   "date": "2026-12-22"
   },
   "CVE-2026-147577": {
    "epss": 0.10608,
-   "percentile": 0.96018,
-   "date": "2026-12-21"
+   "percentile": 0.96023,
+   "date": "2026-12-22"
   },
   "CVE-2026-146888": {
-   "epss": 0.0408,
-   "percentile": 0.91225,
-   "date": "2026-12-21"
+   "epss": 0.03843,
+   "percentile": 0.90697,
+   "date": "2026-12-22"
   },
   "CVE-2026-146879": {
-   "epss": 0.01572,
-   "percentile": 0.76767,
-   "date": "2026-12-21"
+   "epss": 0.01376,
+   "percentile": 0.7359,
+   "date": "2026-12-22"
   },
   "CVE-2026-146868": {
-   "epss": 0.02095,
-   "percentile": 0.82689,
-   "date": "2026-12-21"
+   "epss": 0.02451,
+   "percentile": 0.85276,
+   "date": "2026-12-22"
   },
   "CVE-2026-146859": {
-   "epss": 0.03403,
-   "percentile": 0.89492,
-   "date": "2026-12-21"
+   "epss": 0.03163,
+   "percentile": 0.88703,
+   "date": "2026-12-22"
   },
   "CVE-2026-146857": {
-   "epss": 0.01649,
-   "percentile": 0.77842,
-   "date": "2026-12-21"
+   "epss": 0.01488,
+   "percentile": 0.75506,
+   "date": "2026-12-22"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
-   "percentile": 0.9964,
-   "date": "2026-12-21"
+   "percentile": 0.99641,
+   "date": "2026-12-22"
   },
-  "CVE-2026-142748": {
-   "epss": 0.9984,
-   "percentile": 0.99961,
-   "date": "2026-12-21"
+  "CVE-2026-145459": {
+   "epss": 0.00355,
+   "percentile": 0.30893,
+   "date": "2026-12-22"
   },
   "CVE-2026-142383": {
    "epss": 0.75921,
-   "percentile": 0.99542,
-   "date": "2026-12-21"
+   "percentile": 0.99543,
+   "date": "2026-12-22"
   },
   "CVE-2026-142119": {
    "epss": 0.34091,
-   "percentile": 0.98477,
-   "date": "2026-12-21"
+   "percentile": 0.98479,
+   "date": "2026-12-22"
   },
   "CVE-2026-140097": {
    "epss": 0.59478,
    "percentile": 0.99164,
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "CVE-2026-136858": {
    "epss": 0.685,
-   "percentile": 0.99361,
-   "date": "2026-12-21"
+   "percentile": 0.99362,
+   "date": "2026-12-22"
   },
   "CVE-2026-133146": {
-   "epss": 0.02714,
-   "percentile": 0.86814,
-   "date": "2026-12-21"
+   "epss": 0.02874,
+   "percentile": 0.87582,
+   "date": "2026-12-22"
   },
   "CVE-2026-131524": {
    "epss": 0.09849,
-   "percentile": 0.9579,
-   "date": "2026-12-21"
+   "percentile": 0.95796,
+   "date": "2026-12-22"
   },
   "CVE-2026-123903": {
    "epss": 0.86046,
-   "percentile": 0.99735,
-   "date": "2026-12-21"
+   "percentile": 0.99736,
+   "date": "2026-12-22"
   },
   "CVE-2026-123634": {
    "epss": 0.18333,
-   "percentile": 0.97371,
-   "date": "2026-12-21"
+   "percentile": 0.97374,
+   "date": "2026-12-22"
   },
   "CVE-2026-123633": {
    "epss": 0.24259,
-   "percentile": 0.97962,
-   "date": "2026-12-21"
+   "percentile": 0.97965,
+   "date": "2026-12-22"
   },
   "CVE-2026-123007": {
    "epss": 0.9065,
    "percentile": 0.99807,
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "CVE-2026-121810": {
    "epss": 0.17334,
-   "percentile": 0.97261,
-   "date": "2026-12-21"
+   "percentile": 0.97264,
+   "date": "2026-12-22"
   },
   "CVE-2026-120017": {
    "epss": 0.01303,
-   "percentile": 0.7208,
-   "date": "2026-12-21"
+   "percentile": 0.72106,
+   "date": "2026-12-22"
   },
   "CVE-2026-113425": {
    "epss": 0.14872,
-   "percentile": 0.96872,
-   "date": "2026-12-21"
+   "percentile": 0.96876,
+   "date": "2026-12-22"
   },
   "CVE-2025-54249": {
    "epss": 0.25785,
-   "percentile": 0.98067,
-   "date": "2026-12-21"
+   "percentile": 0.9807,
+   "date": "2026-12-22"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77167,
-   "date": "2026-12-21"
+   "percentile": 0.77191,
+   "date": "2026-12-22"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89802,
-   "date": "2026-12-21"
+   "percentile": 0.89814,
+   "date": "2026-12-22"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.9724,
-   "date": "2026-12-21"
+   "percentile": 0.97243,
+   "date": "2026-12-22"
   },
   "CVE-2025-4123": {
    "epss": 0.9881,
-   "percentile": 0.99927,
-   "date": "2026-12-21"
+   "percentile": 0.99928,
+   "date": "2026-12-22"
   },
   "CVE-2025-29927": {
    "epss": 0.99705,
    "percentile": 0.99951,
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "CVE-2024-38474": {
    "epss": 0.04449,
-   "percentile": 0.91883,
-   "date": "2026-12-21"
+   "percentile": 0.91894,
+   "date": "2026-12-22"
   },
   "CVE-2024-37152": {
    "epss": 0.20011,
-   "percentile": 0.97571,
-   "date": "2026-12-21"
+   "percentile": 0.97574,
+   "date": "2026-12-22"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.80735,
-   "date": "2026-12-21"
+   "percentile": 0.80756,
+   "date": "2026-12-22"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82358,
-   "date": "2026-12-21"
+   "percentile": 0.82376,
+   "date": "2026-12-22"
   },
   "CVE-2023-45648": {
    "epss": 0.27812,
-   "percentile": 0.98183,
-   "date": "2026-12-21"
+   "percentile": 0.98185,
+   "date": "2026-12-22"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83854,
-   "date": "2026-12-21"
+   "percentile": 0.83869,
+   "date": "2026-12-22"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87232,
-   "date": "2026-12-21"
+   "percentile": 0.87246,
+   "date": "2026-12-22"
   },
   "CVE-2022-0342": {
    "epss": 0.99844,
    "percentile": 0.99961,
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-145459",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "published": "2026-12-22T07:06:58Z"
+  },
   {
    "cve": "CVE-2026-145459",
    "source": "The Hacker News",
@@ -2302,37 +2304,272 @@
    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
    "published": "2026-12-16T05:46:48Z"
-  },
-  {
-   "cve": "CVE-2026-140097",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
-   "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-   "published": "2026-12-15T13:14:58Z"
-  },
-  {
-   "cve": "CVE-2026-141110",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "published": "2026-12-15T12:35:00Z"
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "published": "2026-12-15T09:27:30Z"
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "published": "2026-12-15T08:55:30Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T16:32:08Z",
+   "themes": [
+    "identity",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "source": "The Record",
+   "published": "2026-12-22T16:20:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T15:36:47Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "source": "The Hacker News",
+   "published": "2026-12-22T14:53:38Z",
+   "themes": [
+    "identity",
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+   "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+   "source": "Help Net Security",
+   "published": "2026-12-22T14:48:47Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+   "title": "Abstract introduces real-time detection and response for AI-driven threats",
+   "source": "Help Net Security",
+   "published": "2026-12-22T14:34:10Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/game-over-continue/",
+   "title": "Game Over: Continue?",
+   "source": "SecurityWeek",
+   "published": "2026-12-22T14:30:00Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+   "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+   "source": "Help Net Security",
+   "published": "2026-12-22T13:48:11Z",
+   "themes": [
+    "cloud-saas",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "source": "SecurityWeek",
+   "published": "2026-12-22T13:47:29Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+   "title": "Airia expands AI control plane with agent identity and delegation controls",
+   "source": "Help Net Security",
+   "published": "2026-12-22T13:33:50Z",
+   "themes": [
+    "identity",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
+   "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+   "source": "Help Net Security",
+   "published": "2026-12-22T12:27:55Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "source": "SecurityWeek",
+   "published": "2026-12-22T12:26:58Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "source": "The Record",
+   "published": "2026-12-22T12:19:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "source": "The Hacker News",
+   "published": "2026-12-22T12:01:04Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "source": "The Hacker News",
+   "published": "2026-12-22T12:00:00Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "source": "SecurityWeek",
+   "published": "2026-12-22T11:52:33Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+   "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+   "source": "Help Net Security",
+   "published": "2026-12-22T11:20:48Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T11:11:31Z",
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "source": "SecurityWeek",
+   "published": "2026-12-22T10:50:26Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T10:05:05Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "source": "SecurityWeek",
+   "published": "2026-12-22T09:44:41Z",
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+   "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+   "source": "Help Net Security",
+   "published": "2026-12-22T09:38:23Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+   "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+   "source": "Help Net Security",
+   "published": "2026-12-22T09:30:18Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T09:01:11Z",
+   "themes": [
+    "ransomware",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "source": "The Hacker News",
+   "published": "2026-12-22T08:51:20Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "source": "The Hacker News",
+   "published": "2026-12-22T07:33:08Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+   "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+   "source": "Help Net Security",
+   "published": "2026-12-22T07:17:13Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "source": "SecurityWeek",
+   "published": "2026-12-22T07:06:58Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -2546,7 +2783,7 @@
   },
   {
    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "source": "The Hacker News",
    "published": "2026-12-21T12:29:54Z",
    "themes": [

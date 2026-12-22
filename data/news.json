@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T20:15:25Z",
- "hash": "c0d78500eea4f1e9406213479256c828a131b9c84b2d3f51f0ac0cc8edde9cb0",
+ "updated": "2026-12-22T03:56:19Z",
+ "hash": "2d80c7de27eb916125cf225c63c696b44344e5192bae0e39689bfd214a4862ee",
  "sources": [
   {
    "name": "CISA",
@@ -54,7 +54,7 @@
    "name": "Krebs on Security",
    "kind": "news",
    "status": "ok",
-   "items": 1
+   "items": 2
   },
   {
    "name": "The Hacker News",
@@ -76,6 +76,111 @@
   }
  ],
  "items": [
+  {
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T02:39:40Z",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T02:28:11Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T02:26:28Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "url": "https://isc.sans.edu/diary/rss/33646",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-22T02:00:02Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "kind": "news",
+   "published": "2026-12-21T23:05:56Z",
+   "cves": [],
+   "themes": [
+    "ransomware",
+    "policy"
+   ]
+  },
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T23:00:16Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "source": "Cisco",
+   "kind": "advisory",
+   "published": "2026-12-21T21:31:42Z",
+   "cves": [
+    "CVE-2026-113425",
+    "CVE-2026-121810",
+    "CVE-2026-123007",
+    "CVE-2026-123633",
+    "CVE-2026-123634"
+   ],
+   "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-21T21:20:00Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T21:02:55Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
@@ -426,18 +531,6 @@
    ]
   },
   {
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T07:27:23Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "policy"
-   ]
-  },
-  {
    "title": "Your compromised AI agent may look like a productive one",
    "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
    "source": "Help Net Security",
@@ -534,17 +627,6 @@
    ]
   },
   {
-   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-20T16:22:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
    "source": "BleepingComputer",
@@ -591,41 +673,6 @@
    ]
   },
   {
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T07:23:54Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T06:57:04Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
@@ -652,24 +699,17 @@
    "revision": false
   },
   {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T22:41:27Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-18T21:11:31Z",
-   "cves": [],
-   "themes": []
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0332"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -717,23 +757,6 @@
    "published": "2026-12-18T01:04:20Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "source": "Cisco",
-   "kind": "advisory",
-   "published": "2026-12-17T20:53:21Z",
-   "cves": [
-    "CVE-2026-113425",
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
   },
   {
    "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
@@ -1128,17 +1151,6 @@
    "revision": false
   },
   {
-   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-   "url": "https://isc.sans.edu/diary/rss/33626",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-15T13:33:19Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "SSHole password authentication bypass (CVE-2026-123158)",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
    "source": "Fortinet PSIRT",
@@ -1209,19 +1221,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0334"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
@@ -1242,6 +1241,19 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0335"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-09T22:20:00Z",
+   "cves": [
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1785,9 +1797,28 @@
   }
  ],
  "last24": {
-  "since": "2026-12-20T20:15:25Z",
+  "since": "2026-12-21T03:56:19Z",
   "kev": [],
-  "advisories": [],
+  "advisories": [
+   {
+    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+    "source": "Cisco",
+    "kind": "advisory",
+    "published": "2026-12-21T21:31:42Z",
+    "cves": [
+     "CVE-2026-113425",
+     "CVE-2026-121810",
+     "CVE-2026-123007",
+     "CVE-2026-123633",
+     "CVE-2026-123634"
+    ],
+    "rating": "High",
+    "cvss": "",
+    "revision": false,
+    "kev_cves": []
+   }
+  ],
   "more": 0
  },
  "trending": [
@@ -2002,9 +2033,34 @@
    "percentile": 0.99735,
    "date": "2026-12-21"
   },
+  "CVE-2026-123634": {
+   "epss": 0.18333,
+   "percentile": 0.97371,
+   "date": "2026-12-21"
+  },
+  "CVE-2026-123633": {
+   "epss": 0.24259,
+   "percentile": 0.97962,
+   "date": "2026-12-21"
+  },
+  "CVE-2026-123007": {
+   "epss": 0.9065,
+   "percentile": 0.99807,
+   "date": "2026-12-21"
+  },
+  "CVE-2026-121810": {
+   "epss": 0.17334,
+   "percentile": 0.97261,
+   "date": "2026-12-21"
+  },
   "CVE-2026-120017": {
    "epss": 0.01303,
    "percentile": 0.7208,
+   "date": "2026-12-21"
+  },
+  "CVE-2026-113425": {
+   "epss": 0.14872,
+   "percentile": 0.96872,
    "date": "2026-12-21"
   },
   "CVE-2025-54249": {
@@ -2079,6 +2135,13 @@
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-145459",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "published": "2026-12-22T02:39:40Z"
+  },
   {
    "cve": "CVE-2026-146888",
    "source": "The Hacker News",
@@ -2270,6 +2333,62 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "source": "The Hacker News",
+   "published": "2026-12-22T02:39:40Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "source": "The Hacker News",
+   "published": "2026-12-22T02:28:11Z",
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "source": "Krebs on Security",
+   "published": "2026-12-21T23:05:56Z",
+   "themes": [
+    "ransomware",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T23:00:16Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "source": "The Record",
+   "published": "2026-12-21T21:20:00Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T21:02:55Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",

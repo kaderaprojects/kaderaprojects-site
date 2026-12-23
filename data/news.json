@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T17:54:25Z",
- "hash": "d6eab3f5588822760580f32c287f2d54dcf30e8358eed93c2c527ab525de04d0",
+ "updated": "2026-12-23T23:43:48Z",
+ "hash": "a34317f9a410de2fd12fddb9b4eade9970a7df81e9a1834cf72e7e34b20e240e",
  "sources": [
   {
    "name": "CISA",
@@ -77,6 +77,72 @@
  ],
  "items": [
   {
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-23T21:25:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T20:56:29Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T20:19:22Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-23T20:00:00Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T19:36:16Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T18:33:14Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "source": "BleepingComputer",
@@ -120,6 +186,32 @@
     "identity",
     "vulnerabilities"
    ]
+  },
+  {
+   "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-23T16:00:00Z",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
+  },
+  {
+   "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-23T16:00:00Z",
+   "cves": [
+    "CVE-2026-126983"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -230,6 +322,22 @@
     "identity",
     "data-breaches"
    ]
+  },
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "kind": "advisory",
+   "published": "2026-12-23T12:00:00Z",
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980",
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
@@ -395,18 +503,6 @@
    ]
   },
   {
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T08:06:55Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "data-breaches"
-   ]
-  },
-  {
    "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
    "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
    "source": "Help Net Security",
@@ -526,17 +622,6 @@
    ]
   },
   {
-   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-22T18:51:00Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
    "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
    "source": "BleepingComputer",
@@ -549,17 +634,6 @@
    ]
   },
   {
-   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-22T18:14:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
    "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
    "source": "SecurityWeek",
@@ -567,18 +641,6 @@
    "published": "2026-12-22T16:33:51Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-22T16:32:08Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "ai-security"
-   ]
   },
   {
    "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
@@ -605,17 +667,6 @@
    "rating": "",
    "cvss": "",
    "revision": true
-  },
-  {
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-22T15:36:47Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
@@ -670,15 +721,6 @@
    "themes": [
     "data-breaches"
    ]
-  },
-  {
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-22T12:17:34Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -773,19 +815,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
@@ -793,6 +822,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -940,32 +982,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-17T16:00:00Z",
-   "cves": [
-    "CVE-2026-125148"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-17T16:00:00Z",
-   "cves": [
-    "CVE-2026-139928"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "Inductive Automation Ignition",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
    "source": "CISA",
@@ -1059,24 +1075,6 @@
    "published": "2026-12-17T12:00:00Z",
    "cves": [
     "CVE-2026-147761"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-12-17T12:00:00Z",
-   "cves": [
-    "CVE-2026-149932",
-    "CVE-2026-149933",
-    "CVE-2026-149934",
-    "CVE-2026-149935",
-    "CVE-2026-149936",
-    "CVE-2026-149937"
    ],
    "rating": "",
    "cvss": "",
@@ -1419,6 +1417,42 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
    "cve": "CVE-2026-145459",
    "vendor": "Apple",
    "product": "iOS and iPadOS",
@@ -1741,47 +1775,47 @@
    "date_added": "2026-12-16",
    "due_date": "2026-12-19",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2022-0342",
-   "vendor": "Zyxel",
-   "product": "Multiple Firewalls",
-   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "date_added": "2026-12-15",
-   "due_date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "date_added": "2026-12-15",
-   "due_date": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-140097",
-   "vendor": "Vite",
-   "product": "Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "date_added": "2026-12-11",
-   "due_date": "2026-12-14",
-   "ransomware": false
   }
  ],
  "last24": {
-  "since": "2026-12-22T17:54:25Z",
+  "since": "2026-12-22T23:43:48Z",
   "kev": [
+   {
+    "cve": "CVE-2026-156442",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-156441",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-144980",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-125615",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": false
+   },
    {
     "cve": "CVE-2026-145459",
     "vendor": "Apple",
@@ -1835,27 +1869,25 @@
      "CVE-2026-109618",
      "CVE-2026-109619"
     ]
+   },
+   {
+    "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+    "source": "Microsoft MSRC",
+    "kind": "advisory",
+    "published": "2026-12-23T16:00:00Z",
+    "cves": [
+     "CVE-2026-126983"
+    ],
+    "rating": "",
+    "cvss": "",
+    "revision": false,
+    "kev_cves": []
    }
   ],
   "more": 0
  },
  "trending": [
-  {
-   "cve": "CVE-2026-131524",
-   "count": 3,
-   "sources": [
-    "Help Net Security",
-    "SecurityWeek",
-    "The Hacker News"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
-    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
-    "source": "Help Net Security",
-    "published": "2026-12-17T12:30:04Z"
-   }
-  },
   {
    "cve": "CVE-2026-145459",
    "count": 2,
@@ -1885,6 +1917,21 @@
     "source": "Help Net Security",
     "published": "2026-12-18T13:02:58Z"
    }
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "SecurityWeek"
+   ],
+   "kev": true,
+   "latest": {
+    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+    "source": "Help Net Security",
+    "published": "2026-12-17T12:30:04Z"
+   }
   }
  ],
  "epss": {
@@ -1906,6 +1953,16 @@
   "CVE-2026-41225": {
    "epss": 0.0086,
    "percentile": 0.60449,
+   "date": "2026-12-23"
+  },
+  "CVE-2026-156442": {
+   "epss": 0.00457,
+   "percentile": 0.41259,
+   "date": "2026-12-23"
+  },
+  "CVE-2026-156441": {
+   "epss": 0.00817,
+   "percentile": 0.59096,
    "date": "2026-12-23"
   },
   "CVE-2026-155117": {
@@ -1978,19 +2035,14 @@
    "percentile": 0.48994,
    "date": "2026-12-23"
   },
+  "CVE-2026-144980": {
+   "epss": 0.00759,
+   "percentile": 0.5719,
+   "date": "2026-12-23"
+  },
   "CVE-2026-142383": {
    "epss": 0.75921,
    "percentile": 0.99544,
-   "date": "2026-12-23"
-  },
-  "CVE-2026-142119": {
-   "epss": 0.34091,
-   "percentile": 0.98484,
-   "date": "2026-12-23"
-  },
-  "CVE-2026-140097": {
-   "epss": 0.59478,
-   "percentile": 0.99167,
    "date": "2026-12-23"
   },
   "CVE-2026-138442": {
@@ -2008,9 +2060,14 @@
    "percentile": 0.95806,
    "date": "2026-12-23"
   },
-  "CVE-2026-123903": {
-   "epss": 0.86046,
-   "percentile": 0.99737,
+  "CVE-2026-126983": {
+   "epss": 0.01127,
+   "percentile": 0.6817,
+   "date": "2026-12-23"
+  },
+  "CVE-2026-125615": {
+   "epss": 0.26413,
+   "percentile": 0.98109,
    "date": "2026-12-23"
   },
   "CVE-2026-120017": {
@@ -2096,11 +2153,6 @@
   "CVE-2022-26771": {
    "epss": 0.028,
    "percentile": 0.87281,
-   "date": "2026-12-23"
-  },
-  "CVE-2022-0342": {
-   "epss": 0.99844,
-   "percentile": 0.99961,
    "date": "2026-12-23"
   }
  },
@@ -2216,23 +2268,56 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "published": "2026-12-17T05:16:22Z"
-  },
-  {
-   "cve": "CVE-2026-145930",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "published": "2026-12-16T19:26:51Z"
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "published": "2026-12-16T18:49:03Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "source": "The Record",
+   "published": "2026-12-23T21:25:00Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "source": "BleepingComputer",
+   "published": "2026-12-23T20:56:29Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "source": "The Record",
+   "published": "2026-12-23T20:00:00Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "source": "The Hacker News",
+   "published": "2026-12-23T19:36:16Z",
+   "themes": [
+    "ai-security",
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "source": "BleepingComputer",
+   "published": "2026-12-23T18:33:14Z",
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",

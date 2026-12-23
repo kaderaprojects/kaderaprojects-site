@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T23:50:25Z",
- "hash": "877b88d437a233215736d0047d88e0601f7a79b07ae3be5d14df1269816be7ec",
+ "updated": "2026-12-23T10:01:51Z",
+ "hash": "e1b6a221045d0760d5ae67036a6115099895d3dcf985e275c7a883c6a93ea8ee",
  "sources": [
   {
    "name": "CISA",
@@ -54,7 +54,7 @@
    "name": "Krebs on Security",
    "kind": "news",
    "status": "ok",
-   "items": 2
+   "items": 1
   },
   {
    "name": "The Hacker News",
@@ -76,6 +76,198 @@
   }
  ],
  "items": [
+  {
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T09:22:29Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T09:18:19Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T09:15:10Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Google DeepMind adds security checks between AI agents and their actions",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T09:06:57Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T08:30:49Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+   "url": "https://isc.sans.edu/diary/rss/33650",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-23T08:24:03Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T08:21:46Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Defending against agentic attacks without replacing your security stack",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T08:08:56Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T08:06:55Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T07:00:10Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T06:47:22Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T06:30:17Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "A 90-day plan for securing enterprise AI",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T06:00:30Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T05:30:12Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "They had backups, but 54% got only part of their data back",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T05:00:01Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+   "url": "https://isc.sans.edu/diary/rss/33652",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-23T02:00:02Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
   {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -290,18 +482,6 @@
    ]
   },
   {
-   "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T13:48:11Z",
-   "cves": [],
-   "themes": [
-    "cloud-saas",
-    "data-breaches"
-   ]
-  },
-  {
    "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
    "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
    "source": "SecurityWeek",
@@ -314,18 +494,6 @@
    ]
   },
   {
-   "title": "Airia expands AI control plane with agent identity and delegation controls",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T13:33:50Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "ai-security"
-   ]
-  },
-  {
    "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
    "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
    "source": "SecurityWeek",
@@ -333,26 +501,6 @@
    "published": "2026-12-22T13:33:46Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Brava Voyage brings real-world SecOps to the CTF arena",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T13:00:15Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Microsoft CEO warns AI could drive up the price of staying safe",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T12:27:55Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
   },
   {
    "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
@@ -432,17 +580,6 @@
    ]
   },
   {
-   "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T11:20:48Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
    "source": "BleepingComputer",
@@ -455,17 +592,6 @@
    ]
   },
   {
-   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T10:50:26Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
    "source": "BleepingComputer",
@@ -473,41 +599,6 @@
    "published": "2026-12-22T10:05:05Z",
    "cves": [],
    "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T09:44:41Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "edge-devices"
-   ]
-  },
-  {
-   "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T09:38:23Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T09:30:18Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
     "vulnerabilities"
    ]
   },
@@ -544,30 +635,6 @@
    "cves": [],
    "themes": [
     "ransomware"
-   ]
-  },
-  {
-   "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T07:17:13Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T07:06:58Z",
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "themes": [
-    "vulnerabilities"
    ]
   },
   {
@@ -674,40 +741,6 @@
    ]
   },
   {
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-21T19:02:59Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T18:53:31Z",
-   "cves": [],
-   "themes": [
-    "cloud-saas",
-    "edge-devices"
-   ]
-  },
-  {
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T18:33:29Z",
-   "cves": [],
-   "themes": [
-    "ransomware"
-   ]
-  },
-  {
    "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
    "url": "https://isc.sans.edu/diary/rss/33644",
    "source": "SANS ISC",
@@ -765,6 +798,17 @@
    "revision": false
   },
   {
+   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-18T23:35:00Z",
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -790,17 +834,6 @@
    "published": "2026-12-18T03:05:10Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-18T02:00:00Z",
-   "cves": [],
-   "rating": "Informational",
-   "cvss": "",
-   "revision": false
   },
   {
    "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
@@ -1113,35 +1146,6 @@
    "revision": false
   },
   {
-   "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33632",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-16T15:38:20Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33630",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-16T04:25:11Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Krebs on Security",
-   "kind": "news",
-   "published": "2026-12-16T03:00:29Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
    "source": "Palo Alto Networks",
@@ -1169,19 +1173,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1191,6 +1182,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1225,19 +1229,6 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0334"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
@@ -1245,19 +1236,6 @@
    "published": "2026-12-09T22:20:00Z",
    "cves": [
     "CVE-2026-0333"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-09T22:20:00Z",
-   "cves": [
-    "CVE-2026-0335"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1801,7 +1779,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-21T23:50:25Z",
+  "since": "2026-12-22T10:01:51Z",
   "kev": [
    {
     "cve": "CVE-2026-145459",
@@ -1822,7 +1800,42 @@
     "ransomware": false
    }
   ],
-  "advisories": [],
+  "advisories": [
+   {
+    "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+    "source": "Palo Alto Networks",
+    "kind": "advisory",
+    "published": "2026-12-23T00:00:00Z",
+    "cves": [
+     "CVE-2026-111497"
+    ],
+    "rating": "Critical",
+    "cvss": "",
+    "revision": false,
+    "kev_cves": [
+     "CVE-2026-111497"
+    ]
+   },
+   {
+    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+    "source": "Palo Alto Networks",
+    "kind": "advisory",
+    "published": "2026-12-23T00:00:00Z",
+    "cves": [
+     "CVE-2026-109618",
+     "CVE-2026-109619"
+    ],
+    "rating": "Critical",
+    "cvss": "",
+    "revision": false,
+    "kev_cves": [
+     "CVE-2026-109618",
+     "CVE-2026-109619"
+    ]
+   }
+  ],
   "more": 0
  },
  "trending": [
@@ -2034,6 +2047,21 @@
   "CVE-2026-120017": {
    "epss": 0.01303,
    "percentile": 0.72106,
+   "date": "2026-12-22"
+  },
+  "CVE-2026-111497": {
+   "epss": 0.99999,
+   "percentile": 0.99991,
+   "date": "2026-12-22"
+  },
+  "CVE-2026-109619": {
+   "epss": 0.99999,
+   "percentile": 0.99999,
+   "date": "2026-12-22"
+  },
+  "CVE-2026-109618": {
+   "epss": 0.99999,
+   "percentile": 0.99999,
    "date": "2026-12-22"
   },
   "CVE-2025-54249": {
@@ -2275,16 +2303,93 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
    "published": "2026-12-16T10:24:02Z"
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "published": "2026-12-16T05:46:48Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "source": "SecurityWeek",
+   "published": "2026-12-23T09:22:29Z",
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+   "source": "Help Net Security",
+   "published": "2026-12-23T09:18:19Z",
+   "themes": [
+    "ai-security",
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "source": "SecurityWeek",
+   "published": "2026-12-23T09:15:10Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+   "title": "Google DeepMind adds security checks between AI agents and their actions",
+   "source": "Help Net Security",
+   "published": "2026-12-23T09:06:57Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+   "title": "Defending against agentic attacks without replacing your security stack",
+   "source": "Help Net Security",
+   "published": "2026-12-23T08:08:56Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "source": "The Hacker News",
+   "published": "2026-12-23T08:06:55Z",
+   "themes": [
+    "edge-devices",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "source": "SecurityWeek",
+   "published": "2026-12-23T06:47:22Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+   "title": "A 90-day plan for securing enterprise AI",
+   "source": "Help Net Security",
+   "published": "2026-12-23T06:00:30Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
+   "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+   "source": "Help Net Security",
+   "published": "2026-12-23T05:30:12Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",

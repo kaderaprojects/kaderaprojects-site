@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T23:43:48Z",
- "hash": "a34317f9a410de2fd12fddb9b4eade9970a7df81e9a1834cf72e7e34b20e240e",
+ "updated": "2026-12-24T10:24:58Z",
+ "hash": "6fd7f06a8dfda1130a717d4476d4f798df22cded048688748ff2030cc90290ee",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,146 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 10
+   "items": 9
   }
  ],
  "items": [
+  {
+   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-24T10:14:00Z",
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T09:49:51Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T09:24:19Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T09:24:16Z",
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T08:59:53Z",
+   "cves": [],
+   "themes": [
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T06:32:03Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T06:29:15Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-24T06:00:09Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T05:48:28Z",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Healthcare has the worst record on identity recovery testing",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-24T05:30:29Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Mobile phishing on employee devices is up 380%",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-24T05:00:27Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-24T00:00:00Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
@@ -259,15 +395,6 @@
    ]
   },
   {
-   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-23T14:33:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Game marketplace itch.io discloses data breach affecting early users",
    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
    "source": "BleepingComputer",
@@ -352,26 +479,6 @@
    ]
   },
   {
-   "title": "Why Helpdesk Verification Has to Work Both Ways",
-   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T11:43:04Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T11:41:17Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
    "title": "Financial services giant Voya discloses data breach affecting advisors",
    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
    "source": "BleepingComputer",
@@ -380,18 +487,6 @@
    "cves": [],
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T10:00:46Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "supply-chain"
    ]
   },
   {
@@ -483,15 +578,6 @@
    "themes": []
   },
   {
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T08:21:46Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Defending against agentic attacks without replacing your security stack",
    "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
    "source": "Help Net Security",
@@ -541,26 +627,6 @@
    "themes": [
     "ai-security"
    ]
-  },
-  {
-   "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T05:30:12Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "They had backups, but 54% got only part of their data back",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T05:00:01Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
@@ -622,18 +688,6 @@
    ]
   },
   {
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-22T18:50:58Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ai-security"
-   ]
-  },
-  {
    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
    "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
    "source": "SecurityWeek",
@@ -669,17 +723,6 @@
    "revision": true
   },
   {
-   "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-22T14:48:47Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
    "title": "Game Over: Continue?",
    "url": "https://www.securityweek.com/game-over-continue/",
    "source": "SecurityWeek",
@@ -700,26 +743,6 @@
    "themes": [
     "ai-security",
     "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T13:33:46Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T12:26:58Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
    ]
   },
   {
@@ -802,6 +825,19 @@
    "themes": []
   },
   {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -824,30 +860,6 @@
     "CVE-2026-0340"
    ],
    "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
-   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-18T23:35:00Z",
-   "cves": [],
-   "rating": "Informational",
    "cvss": "",
    "revision": false
   },
@@ -1091,15 +1103,6 @@
     "identity",
     "ai-security"
    ]
-  },
-  {
-   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-   "url": "https://isc.sans.edu/diary/rss/33634",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-17T02:55:12Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
@@ -1778,7 +1781,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-22T23:43:48Z",
+  "since": "2026-12-23T10:24:58Z",
   "kev": [
    {
     "cve": "CVE-2026-156442",
@@ -1815,60 +1818,20 @@
     "date_added": "2026-12-23",
     "due_date": "2026-12-26",
     "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-145459",
-    "vendor": "Apple",
-    "product": "iOS and iPadOS",
-    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-    "date_added": "2026-12-22",
-    "due_date": "2026-12-25",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-138442",
-    "vendor": "ServiceNow",
-    "product": "ServiceNow AI Platform",
-    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-    "date_added": "2026-12-22",
-    "due_date": "2026-12-25",
-    "ransomware": false
    }
   ],
   "advisories": [
    {
-    "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+    "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
     "source": "Palo Alto Networks",
     "kind": "advisory",
-    "published": "2026-12-23T00:00:00Z",
-    "cves": [
-     "CVE-2026-111497"
-    ],
-    "rating": "Critical",
+    "published": "2026-12-24T10:14:00Z",
+    "cves": [],
+    "rating": "Informational",
     "cvss": "",
     "revision": false,
-    "kev_cves": [
-     "CVE-2026-111497"
-    ]
-   },
-   {
-    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
-    "source": "Palo Alto Networks",
-    "kind": "advisory",
-    "published": "2026-12-23T00:00:00Z",
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ],
-    "rating": "Critical",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ]
+    "kev_cves": []
    },
    {
     "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
@@ -2075,21 +2038,6 @@
    "percentile": 0.72177,
    "date": "2026-12-23"
   },
-  "CVE-2026-111497": {
-   "epss": 0.99999,
-   "percentile": 0.99991,
-   "date": "2026-12-23"
-  },
-  "CVE-2026-109619": {
-   "epss": 0.99999,
-   "percentile": 0.99999,
-   "date": "2026-12-23"
-  },
-  "CVE-2026-109618": {
-   "epss": 0.99999,
-   "percentile": 0.99999,
-   "date": "2026-12-23"
-  },
   "CVE-2025-54249": {
    "epss": 0.25785,
    "percentile": 0.98075,
@@ -2157,6 +2105,20 @@
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-107101",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "published": "2026-12-24T09:24:16Z"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "published": "2026-12-24T05:48:28Z"
+  },
   {
    "cve": "CVE-2026-155101",
    "source": "The Hacker News",
@@ -2261,16 +2223,101 @@
    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
    "published": "2026-12-17T10:37:49Z"
-  },
-  {
-   "cve": "CVE-2026-142383",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "published": "2026-12-17T05:16:22Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "source": "BleepingComputer",
+   "published": "2026-12-24T09:49:51Z",
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "source": "The Hacker News",
+   "published": "2026-12-24T09:24:19Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "source": "The Hacker News",
+   "published": "2026-12-24T09:24:16Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "source": "SecurityWeek",
+   "published": "2026-12-24T08:59:53Z",
+   "themes": [
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "source": "The Hacker News",
+   "published": "2026-12-24T06:32:03Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "source": "SecurityWeek",
+   "published": "2026-12-24T06:29:15Z",
+   "themes": [
+    "ai-security",
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "source": "Help Net Security",
+   "published": "2026-12-24T06:00:09Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "source": "The Hacker News",
+   "published": "2026-12-24T05:48:28Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+   "title": "Healthcare has the worst record on identity recovery testing",
+   "source": "Help Net Security",
+   "published": "2026-12-24T05:30:29Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+   "title": "Mobile phishing on employee devices is up 380%",
+   "source": "Help Net Security",
+   "published": "2026-12-24T05:00:27Z",
+   "themes": [
+    "identity"
+   ]
+  },
   {
    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",

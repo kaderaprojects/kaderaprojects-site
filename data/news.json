@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T10:24:58Z",
- "hash": "6fd7f06a8dfda1130a717d4476d4f798df22cded048688748ff2030cc90290ee",
+ "updated": "2026-12-24T17:45:24Z",
+ "hash": "228df9e88c356c72bc6ad317b3b2c0f6a1b5752acbe57655559e1c5024ca831e",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,119 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 9
+   "items": 8
   }
  ],
  "items": [
+  {
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T16:02:30Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-24T15:00:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T14:09:37Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T14:06:20Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T14:00:43Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T13:02:50Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T12:34:14Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T12:25:47Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T12:19:04Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "cloud-saas"
+   ]
+  },
+  {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T10:50:25Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
@@ -98,6 +207,15 @@
     "identity",
     "vulnerabilities"
    ]
+  },
+  {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-24T09:30:00Z",
+   "cves": [],
+   "themes": []
   },
   {
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -202,15 +320,6 @@
    "themes": [
     "identity"
    ]
-  },
-  {
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-24T00:00:00Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -372,17 +481,6 @@
    ]
   },
   {
-   "title": "Suspected scam compound boss extradited to US from Japan",
-   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-23T15:20:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
    "source": "BleepingComputer",
@@ -414,40 +512,6 @@
    "cves": [],
    "themes": [
     "ai-security"
-   ]
-  },
-  {
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T12:56:04Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T12:16:48Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T12:09:21Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "data-breaches"
    ]
   },
   {
@@ -560,15 +624,6 @@
    ]
   },
   {
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T08:30:49Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
    "url": "https://isc.sans.edu/diary/rss/33650",
    "source": "SANS ISC",
@@ -665,38 +720,6 @@
    "revision": false
   },
   {
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-22T22:32:06Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-22T21:25:12Z",
-   "cves": [],
-   "themes": [
-    "cloud-saas",
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T16:33:51Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
    "source": "Microsoft MSRC",
@@ -721,29 +744,6 @@
    "rating": "",
    "cvss": "",
    "revision": true
-  },
-  {
-   "title": "Game Over: Continue?",
-   "url": "https://www.securityweek.com/game-over-continue/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T14:30:00Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-22T13:47:29Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
   },
   {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -825,19 +825,6 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -858,6 +845,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1093,18 +1093,6 @@
    "revision": false
   },
   {
-   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-   "url": "https://isc.sans.edu/diary/rss/33596",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-17T11:41:08Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "ai-security"
-   ]
-  },
-  {
    "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
    "source": "Cisco",
@@ -1175,19 +1163,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1197,6 +1172,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1781,7 +1769,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-23T10:24:58Z",
+  "since": "2026-12-23T17:45:24Z",
   "kev": [
    {
     "cve": "CVE-2026-156442",
@@ -1832,20 +1820,6 @@
     "cvss": "",
     "revision": false,
     "kev_cves": []
-   },
-   {
-    "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
-    "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
-    "source": "Microsoft MSRC",
-    "kind": "advisory",
-    "published": "2026-12-23T16:00:00Z",
-    "cves": [
-     "CVE-2026-126983"
-    ],
-    "rating": "",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
    }
   ],
   "more": 0
@@ -1880,228 +1854,208 @@
     "source": "Help Net Security",
     "published": "2026-12-18T13:02:58Z"
    }
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "count": 2,
-   "sources": [
-    "Help Net Security",
-    "SecurityWeek"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
-    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
-    "source": "Help Net Security",
-    "published": "2026-12-17T12:30:04Z"
-   }
   }
  ],
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96002,
-   "date": "2026-12-23"
+   "percentile": 0.96007,
+   "date": "2026-12-24"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77648,
-   "date": "2026-12-23"
+   "percentile": 0.77673,
+   "date": "2026-12-24"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.7481,
-   "date": "2026-12-23"
+   "percentile": 0.74837,
+   "date": "2026-12-24"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60449,
-   "date": "2026-12-23"
+   "percentile": 0.60488,
+   "date": "2026-12-24"
   },
   "CVE-2026-156442": {
-   "epss": 0.00457,
-   "percentile": 0.41259,
-   "date": "2026-12-23"
+   "epss": 0.00868,
+   "percentile": 0.60734,
+   "date": "2026-12-24"
   },
   "CVE-2026-156441": {
-   "epss": 0.00817,
-   "percentile": 0.59096,
-   "date": "2026-12-23"
+   "epss": 0.01404,
+   "percentile": 0.74183,
+   "date": "2026-12-24"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48731,
-   "date": "2026-12-23"
+   "percentile": 0.48759,
+   "date": "2026-12-24"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88607,
-   "date": "2026-12-23"
+   "percentile": 0.88621,
+   "date": "2026-12-24"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79053,
-   "date": "2026-12-23"
+   "percentile": 0.79076,
+   "date": "2026-12-24"
   },
   "CVE-2026-154269": {
-   "epss": 0.01687,
-   "percentile": 0.78389,
-   "date": "2026-12-23"
+   "epss": 0.11303,
+   "percentile": 0.9621,
+   "date": "2026-12-24"
   },
   "CVE-2026-152079": {
    "epss": 0.03462,
-   "percentile": 0.89708,
-   "date": "2026-12-23"
+   "percentile": 0.89722,
+   "date": "2026-12-24"
   },
   "CVE-2026-152070": {
    "epss": 0.01,
-   "percentile": 0.64712,
-   "date": "2026-12-23"
+   "percentile": 0.64747,
+   "date": "2026-12-24"
   },
   "CVE-2026-151754": {
    "epss": 0.02784,
-   "percentile": 0.87209,
-   "date": "2026-12-23"
+   "percentile": 0.87222,
+   "date": "2026-12-24"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.90722,
-   "date": "2026-12-23"
+   "percentile": 0.90735,
+   "date": "2026-12-24"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73664,
-   "date": "2026-12-23"
+   "percentile": 0.73691,
+   "date": "2026-12-24"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85316,
-   "date": "2026-12-23"
+   "percentile": 0.85332,
+   "date": "2026-12-24"
   },
   "CVE-2026-146859": {
    "epss": 0.03163,
-   "percentile": 0.88735,
-   "date": "2026-12-23"
+   "percentile": 0.88748,
+   "date": "2026-12-24"
   },
   "CVE-2026-146857": {
    "epss": 0.01488,
-   "percentile": 0.75567,
-   "date": "2026-12-23"
+   "percentile": 0.75593,
+   "date": "2026-12-24"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
    "percentile": 0.99641,
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   "CVE-2026-145459": {
    "epss": 0.00574,
-   "percentile": 0.48994,
-   "date": "2026-12-23"
+   "percentile": 0.49023,
+   "date": "2026-12-24"
   },
   "CVE-2026-144980": {
-   "epss": 0.00759,
-   "percentile": 0.5719,
-   "date": "2026-12-23"
+   "epss": 0.01172,
+   "percentile": 0.69279,
+   "date": "2026-12-24"
   },
   "CVE-2026-142383": {
-   "epss": 0.75921,
-   "percentile": 0.99544,
-   "date": "2026-12-23"
+   "epss": 0.71915,
+   "percentile": 0.99451,
+   "date": "2026-12-24"
   },
   "CVE-2026-138442": {
    "epss": 0.02836,
-   "percentile": 0.87443,
-   "date": "2026-12-23"
+   "percentile": 0.87455,
+   "date": "2026-12-24"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87618,
-   "date": "2026-12-23"
+   "percentile": 0.87632,
+   "date": "2026-12-24"
   },
   "CVE-2026-131524": {
    "epss": 0.09849,
-   "percentile": 0.95806,
-   "date": "2026-12-23"
-  },
-  "CVE-2026-126983": {
-   "epss": 0.01127,
-   "percentile": 0.6817,
-   "date": "2026-12-23"
+   "percentile": 0.95811,
+   "date": "2026-12-24"
   },
   "CVE-2026-125615": {
-   "epss": 0.26413,
-   "percentile": 0.98109,
-   "date": "2026-12-23"
+   "epss": 0.74634,
+   "percentile": 0.99518,
+   "date": "2026-12-24"
   },
   "CVE-2026-120017": {
    "epss": 0.01303,
-   "percentile": 0.72177,
-   "date": "2026-12-23"
+   "percentile": 0.72205,
+   "date": "2026-12-24"
   },
   "CVE-2025-54249": {
    "epss": 0.25785,
-   "percentile": 0.98075,
-   "date": "2026-12-23"
+   "percentile": 0.98078,
+   "date": "2026-12-24"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77251,
-   "date": "2026-12-23"
+   "percentile": 0.77276,
+   "date": "2026-12-24"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89841,
-   "date": "2026-12-23"
+   "percentile": 0.89855,
+   "date": "2026-12-24"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97251,
-   "date": "2026-12-23"
+   "percentile": 0.97254,
+   "date": "2026-12-24"
   },
   "CVE-2025-4123": {
    "epss": 0.9881,
    "percentile": 0.99928,
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   "CVE-2025-29927": {
    "epss": 0.99705,
    "percentile": 0.99951,
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   "CVE-2024-38474": {
    "epss": 0.04449,
-   "percentile": 0.91917,
-   "date": "2026-12-23"
+   "percentile": 0.91928,
+   "date": "2026-12-24"
   },
   "CVE-2024-37152": {
    "epss": 0.20011,
-   "percentile": 0.97581,
-   "date": "2026-12-23"
+   "percentile": 0.97585,
+   "date": "2026-12-24"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.80805,
-   "date": "2026-12-23"
+   "percentile": 0.80826,
+   "date": "2026-12-24"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.8242,
-   "date": "2026-12-23"
+   "percentile": 0.82438,
+   "date": "2026-12-24"
   },
   "CVE-2023-45648": {
    "epss": 0.27812,
-   "percentile": 0.9819,
-   "date": "2026-12-23"
+   "percentile": 0.98192,
+   "date": "2026-12-24"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83914,
-   "date": "2026-12-23"
+   "percentile": 0.83931,
+   "date": "2026-12-24"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87281,
-   "date": "2026-12-23"
+   "percentile": 0.87293,
+   "date": "2026-12-24"
   }
  },
  "mentions": [
@@ -2202,30 +2156,84 @@
    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "published": "2026-12-18T05:18:19Z"
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
-   "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
-   "published": "2026-12-17T12:30:04Z"
-  },
-  {
-   "cve": "CVE-2026-145705",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "published": "2026-12-17T11:53:15Z"
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-   "published": "2026-12-17T10:37:49Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "source": "The Hacker News",
+   "published": "2026-12-24T16:02:30Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "source": "The Hacker News",
+   "published": "2026-12-24T14:06:20Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "source": "BleepingComputer",
+   "published": "2026-12-24T14:00:43Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-24T13:02:50Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "source": "SecurityWeek",
+   "published": "2026-12-24T12:34:14Z",
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "source": "SecurityWeek",
+   "published": "2026-12-24T12:25:47Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "source": "SecurityWeek",
+   "published": "2026-12-24T12:19:04Z",
+   "themes": [
+    "data-breaches",
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "source": "BleepingComputer",
+   "published": "2026-12-24T10:50:25Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
    "title": "MongoDB warns of critical flaw enabling admin password resets",

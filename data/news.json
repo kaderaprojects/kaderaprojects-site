@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T17:45:24Z",
- "hash": "228df9e88c356c72bc6ad317b3b2c0f6a1b5752acbe57655559e1c5024ca831e",
+ "updated": "2026-12-24T23:27:50Z",
+ "hash": "e0959b7478ce69632369a8608ce8e4499a7abb8771d1f03bbf27aaa88068b3c9",
  "sources": [
   {
    "name": "CISA",
@@ -77,14 +77,25 @@
  ],
  "items": [
   {
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T20:35:45Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-24T16:02:30Z",
    "cves": [],
    "themes": [
-    "ai-security"
+    "vulnerabilities"
    ]
   },
   {
@@ -566,18 +577,6 @@
    ]
   },
   {
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T09:34:17Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
    "source": "SecurityWeek",
@@ -693,19 +692,6 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -714,6 +700,19 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -825,6 +824,19 @@
    "themes": []
   },
   {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -845,19 +857,6 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1163,19 +1162,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1185,6 +1171,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1769,7 +1768,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-23T17:45:24Z",
+  "since": "2026-12-23T23:27:50Z",
   "kev": [
    {
     "cve": "CVE-2026-156442",
@@ -2160,12 +2159,21 @@
  ],
  "themed": [
   {
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "source": "BleepingComputer",
+   "published": "2026-12-24T20:35:45Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "source": "The Hacker News",
    "published": "2026-12-24T16:02:30Z",
    "themes": [
-    "ai-security"
+    "vulnerabilities"
    ]
   },
   {

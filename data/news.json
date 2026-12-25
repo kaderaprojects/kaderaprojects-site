@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T17:46:41Z",
- "hash": "6aea4401e7e95570ab3b568375f38520cd949ffbabc0342b8eb3f0605a0a38d3",
+ "updated": "2026-12-25T23:26:27Z",
+ "hash": "25d2602a17b779cabd74b55ef9202724118fc026df5a7b86690a8e6b93d5c585",
  "sources": [
   {
    "name": "CISA",
@@ -65,8 +65,9 @@
   {
    "name": "Help Net Security",
    "kind": "news",
-   "status": "ok",
-   "items": 10
+   "status": "failed, kept previous",
+   "items": 10,
+   "error": "HTTPError"
   },
   {
    "name": "SANS ISC",
@@ -76,6 +77,39 @@
   }
  ],
  "items": [
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T22:10:54Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T18:28:52Z",
+   "cves": [],
+   "themes": [
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T17:19:21Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -327,30 +361,6 @@
    "themes": []
   },
   {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T09:24:19Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T09:24:16Z",
-   "cves": [
-    "CVE-2026-107101"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
    "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
    "source": "SecurityWeek",
@@ -359,17 +369,6 @@
    "cves": [],
    "themes": [
     "edge-devices"
-   ]
-  },
-  {
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T06:32:03Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
    ]
   },
   {
@@ -696,19 +695,6 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -717,6 +703,19 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -1148,19 +1147,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1170,6 +1156,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1754,7 +1753,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-24T17:46:41Z",
+  "since": "2026-12-24T23:26:27Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -2023,6 +2022,33 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "source": "The Hacker News",
+   "published": "2026-12-25T22:10:54Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "source": "The Hacker News",
+   "published": "2026-12-25T18:28:52Z",
+   "themes": [
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "source": "The Hacker News",
+   "published": "2026-12-25T17:19:21Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T10:35:00Z",
- "hash": "cd3aeed028fa5d56afdf5f80fb31311b1a2aad47bd0533ff65e21d4b4970211f",
+ "updated": "2026-12-25T17:46:41Z",
+ "hash": "6aea4401e7e95570ab3b568375f38520cd949ffbabc0342b8eb3f0605a0a38d3",
  "sources": [
   {
    "name": "CISA",
@@ -77,6 +77,38 @@
  ],
  "items": [
   {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T15:53:47Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-25T15:21:32Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-25T12:33:46Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
    "url": "https://isc.sans.edu/diary/rss/33654",
    "source": "SANS ISC",
@@ -84,6 +116,28 @@
    "published": "2026-12-25T10:15:10Z",
    "cves": [],
    "themes": []
+  },
+  {
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T10:01:01Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T09:15:38Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
   },
   {
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -342,19 +396,6 @@
    ]
   },
   {
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T05:48:28Z",
-   "cves": [
-    "CVE-2026-156441"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Healthcare has the worst record on identity recovery testing",
    "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
    "source": "Help Net Security",
@@ -419,18 +460,6 @@
    ]
   },
   {
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T19:36:16Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "supply-chain"
-   ]
-  },
-  {
    "title": "W3C resets all account passwords after hackers breach its systems",
    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
    "source": "BleepingComputer",
@@ -450,17 +479,6 @@
    "published": "2026-12-23T17:40:49Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T16:50:51Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
   },
   {
    "title": "Fidelity becomes latest UK investment platform to report data breach",
@@ -562,17 +580,6 @@
    ]
   },
   {
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T10:40:05Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
    "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
    "source": "Help Net Security",
@@ -660,17 +667,6 @@
    "themes": []
   },
   {
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-23T06:47:22Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
    "url": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
    "source": "Help Net Security",
@@ -700,6 +696,19 @@
    "themes": []
   },
   {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -708,19 +717,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -1152,19 +1148,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1174,6 +1157,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1758,7 +1754,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-24T10:35:00Z",
+  "since": "2026-12-24T17:46:41Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1783,203 +1779,203 @@
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96007,
-   "date": "2026-12-24"
+   "percentile": 0.96008,
+   "date": "2026-12-25"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77673,
-   "date": "2026-12-24"
+   "percentile": 0.77683,
+   "date": "2026-12-25"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74837,
-   "date": "2026-12-24"
+   "percentile": 0.74847,
+   "date": "2026-12-25"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60488,
-   "date": "2026-12-24"
+   "percentile": 0.60449,
+   "date": "2026-12-25"
   },
   "CVE-2026-156442": {
-   "epss": 0.00868,
-   "percentile": 0.60734,
-   "date": "2026-12-24"
+   "epss": 0.01143,
+   "percentile": 0.68546,
+   "date": "2026-12-25"
   },
   "CVE-2026-156441": {
-   "epss": 0.01404,
-   "percentile": 0.74183,
-   "date": "2026-12-24"
+   "epss": 0.01624,
+   "percentile": 0.77597,
+   "date": "2026-12-25"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48759,
-   "date": "2026-12-24"
+   "percentile": 0.48674,
+   "date": "2026-12-25"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88621,
-   "date": "2026-12-24"
+   "percentile": 0.88625,
+   "date": "2026-12-25"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79076,
-   "date": "2026-12-24"
+   "percentile": 0.79087,
+   "date": "2026-12-25"
   },
   "CVE-2026-154269": {
    "epss": 0.11303,
-   "percentile": 0.9621,
-   "date": "2026-12-24"
+   "percentile": 0.96212,
+   "date": "2026-12-25"
   },
   "CVE-2026-152079": {
    "epss": 0.03462,
-   "percentile": 0.89722,
-   "date": "2026-12-24"
+   "percentile": 0.89726,
+   "date": "2026-12-25"
   },
   "CVE-2026-152070": {
    "epss": 0.01,
-   "percentile": 0.64747,
-   "date": "2026-12-24"
+   "percentile": 0.64733,
+   "date": "2026-12-25"
   },
   "CVE-2026-151754": {
-   "epss": 0.02784,
-   "percentile": 0.87222,
-   "date": "2026-12-24"
+   "epss": 0.07256,
+   "percentile": 0.94661,
+   "date": "2026-12-25"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.90735,
-   "date": "2026-12-24"
+   "percentile": 0.90738,
+   "date": "2026-12-25"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73691,
-   "date": "2026-12-24"
+   "percentile": 0.73698,
+   "date": "2026-12-25"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85332,
-   "date": "2026-12-24"
+   "percentile": 0.85341,
+   "date": "2026-12-25"
   },
   "CVE-2026-146859": {
    "epss": 0.03163,
-   "percentile": 0.88748,
-   "date": "2026-12-24"
+   "percentile": 0.88752,
+   "date": "2026-12-25"
   },
   "CVE-2026-146857": {
    "epss": 0.01488,
-   "percentile": 0.75593,
-   "date": "2026-12-24"
+   "percentile": 0.75601,
+   "date": "2026-12-25"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
-   "percentile": 0.99641,
-   "date": "2026-12-24"
+   "percentile": 0.99642,
+   "date": "2026-12-25"
   },
   "CVE-2026-145459": {
-   "epss": 0.00574,
-   "percentile": 0.49023,
-   "date": "2026-12-24"
+   "epss": 0.01835,
+   "percentile": 0.80217,
+   "date": "2026-12-25"
   },
   "CVE-2026-144980": {
-   "epss": 0.01172,
-   "percentile": 0.69279,
-   "date": "2026-12-24"
+   "epss": 0.01298,
+   "percentile": 0.72121,
+   "date": "2026-12-25"
   },
   "CVE-2026-142383": {
    "epss": 0.71915,
-   "percentile": 0.99451,
-   "date": "2026-12-24"
+   "percentile": 0.99452,
+   "date": "2026-12-25"
   },
   "CVE-2026-138442": {
-   "epss": 0.02836,
-   "percentile": 0.87455,
-   "date": "2026-12-24"
+   "epss": 0.03128,
+   "percentile": 0.88626,
+   "date": "2026-12-25"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87632,
-   "date": "2026-12-24"
+   "percentile": 0.87638,
+   "date": "2026-12-25"
   },
   "CVE-2026-131524": {
-   "epss": 0.09849,
-   "percentile": 0.95811,
-   "date": "2026-12-24"
+   "epss": 0.15465,
+   "percentile": 0.9699,
+   "date": "2026-12-25"
   },
   "CVE-2026-125615": {
-   "epss": 0.74634,
-   "percentile": 0.99518,
-   "date": "2026-12-24"
+   "epss": 0.8246,
+   "percentile": 0.99676,
+   "date": "2026-12-25"
   },
   "CVE-2026-120017": {
-   "epss": 0.01303,
-   "percentile": 0.72205,
-   "date": "2026-12-24"
+   "epss": 0.01286,
+   "percentile": 0.71873,
+   "date": "2026-12-25"
   },
   "CVE-2025-54249": {
    "epss": 0.25785,
-   "percentile": 0.98078,
-   "date": "2026-12-24"
+   "percentile": 0.98079,
+   "date": "2026-12-25"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77276,
-   "date": "2026-12-24"
+   "percentile": 0.77284,
+   "date": "2026-12-25"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89855,
-   "date": "2026-12-24"
+   "percentile": 0.89858,
+   "date": "2026-12-25"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97254,
-   "date": "2026-12-24"
+   "percentile": 0.97256,
+   "date": "2026-12-25"
   },
   "CVE-2025-4123": {
    "epss": 0.9881,
    "percentile": 0.99928,
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "CVE-2025-29927": {
    "epss": 0.99705,
    "percentile": 0.99951,
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "CVE-2024-38474": {
    "epss": 0.04449,
-   "percentile": 0.91928,
-   "date": "2026-12-24"
+   "percentile": 0.91931,
+   "date": "2026-12-25"
   },
   "CVE-2024-37152": {
    "epss": 0.20011,
-   "percentile": 0.97585,
-   "date": "2026-12-24"
+   "percentile": 0.97587,
+   "date": "2026-12-25"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.80826,
-   "date": "2026-12-24"
+   "percentile": 0.80836,
+   "date": "2026-12-25"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82438,
-   "date": "2026-12-24"
+   "percentile": 0.82447,
+   "date": "2026-12-25"
   },
   "CVE-2023-45648": {
    "epss": 0.27812,
-   "percentile": 0.98192,
-   "date": "2026-12-24"
+   "percentile": 0.98193,
+   "date": "2026-12-25"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83931,
-   "date": "2026-12-24"
+   "percentile": 0.83938,
+   "date": "2026-12-25"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87293,
-   "date": "2026-12-24"
+   "percentile": 0.87299,
+   "date": "2026-12-25"
   }
  },
  "mentions": [
@@ -2024,37 +2020,46 @@
    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
    "published": "2026-12-22T02:39:40Z"
-  },
-  {
-   "cve": "CVE-2026-146888",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "published": "2026-12-18T17:44:35Z"
-  },
-  {
-   "cve": "CVE-2017-10271",
-   "source": "The Record",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "published": "2026-12-18T15:22:00Z"
-  },
-  {
-   "cve": "CVE-2026-151754",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-   "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-   "published": "2026-12-18T13:02:58Z"
-  },
-  {
-   "cve": "CVE-2026-154269",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "published": "2026-12-18T11:04:15Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "source": "The Hacker News",
+   "published": "2026-12-25T15:53:47Z",
+   "themes": [
+    "cloud-saas",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "source": "SecurityWeek",
+   "published": "2026-12-25T12:33:46Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "source": "The Hacker News",
+   "published": "2026-12-25T10:01:01Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "source": "The Hacker News",
+   "published": "2026-12-25T09:15:38Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",

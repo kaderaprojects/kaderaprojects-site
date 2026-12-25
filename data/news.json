@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T23:27:50Z",
- "hash": "e0959b7478ce69632369a8608ce8e4499a7abb8771d1f03bbf27aaa88068b3c9",
+ "updated": "2026-12-25T10:35:00Z",
+ "hash": "cd3aeed028fa5d56afdf5f80fb31311b1a2aad47bd0533ff65e21d4b4970211f",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,54 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 8
+   "items": 7
   }
  ],
  "items": [
+  {
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "url": "https://isc.sans.edu/diary/rss/33654",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-25T10:15:10Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T06:53:34Z",
+   "cves": [
+    "CVE-2026-114015"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T06:09:38Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T05:46:28Z",
+   "cves": [],
+   "themes": [
+    "supply-chain"
+   ]
+  },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -430,20 +474,6 @@
    ]
   },
   {
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T16:09:00Z",
-   "cves": [
-    "CVE-2026-155101"
-   ],
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
    "source": "Microsoft MSRC",
@@ -468,28 +498,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T15:43:25Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-23T15:29:06Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
   },
   {
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -824,19 +832,6 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -863,6 +858,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -879,24 +887,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-   "url": "https://isc.sans.edu/diary/rss/33640",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-18T03:05:10Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-   "url": "https://isc.sans.edu/diary/rss/33636",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-18T01:04:20Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
@@ -1768,59 +1758,9 @@
   }
  ],
  "last24": {
-  "since": "2026-12-23T23:27:50Z",
-  "kev": [
-   {
-    "cve": "CVE-2026-156442",
-    "vendor": "Quantum",
-    "product": "CatDV",
-    "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-156441",
-    "vendor": "Quantum",
-    "product": "CatDV",
-    "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-144980",
-    "vendor": "Six Apart",
-    "product": "Movable Type",
-    "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-125615",
-    "vendor": "Six Apart",
-    "product": "Movable Type",
-    "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": false
-   }
-  ],
-  "advisories": [
-   {
-    "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
-    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-    "source": "Palo Alto Networks",
-    "kind": "advisory",
-    "published": "2026-12-24T10:14:00Z",
-    "cves": [],
-    "rating": "Informational",
-    "cvss": "",
-    "revision": false,
-    "kev_cves": []
-   }
-  ],
+  "since": "2026-12-24T10:35:00Z",
+  "kev": [],
+  "advisories": [],
   "more": 0
  },
  "trending": [
@@ -1837,21 +1777,6 @@
     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
     "source": "SecurityWeek",
     "published": "2026-12-22T07:06:58Z"
-   }
-  },
-  {
-   "cve": "CVE-2026-151754",
-   "count": 2,
-   "sources": [
-    "Help Net Security",
-    "SecurityWeek"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-    "source": "Help Net Security",
-    "published": "2026-12-18T13:02:58Z"
    }
   }
  ],
@@ -2059,6 +1984,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-114015",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "published": "2026-12-25T06:53:34Z"
+  },
+  {
    "cve": "CVE-2026-107101",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
@@ -2120,44 +2052,36 @@
    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
    "published": "2026-12-18T11:04:15Z"
-  },
-  {
-   "cve": "CVE-2026-151754",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "published": "2026-12-18T09:12:30Z"
-  },
-  {
-   "cve": "CVE-2026-133146",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "published": "2026-12-18T08:56:08Z"
-  },
-  {
-   "cve": "CVE-2026-138442",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "published": "2026-12-18T05:21:43Z"
-  },
-  {
-   "cve": "CVE-2026-152654",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "published": "2026-12-18T05:21:26Z"
-  },
-  {
-   "cve": "CVE-2026-149556",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "published": "2026-12-18T05:18:19Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "source": "The Hacker News",
+   "published": "2026-12-25T06:53:34Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "source": "The Hacker News",
+   "published": "2026-12-25T06:09:38Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "source": "The Hacker News",
+   "published": "2026-12-25T05:46:28Z",
+   "themes": [
+    "supply-chain"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "title": "Singapore healthcare data breach impacts 1.1 million people",

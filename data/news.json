@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T16:51:57Z",
- "hash": "fa98e06aba583cc092d635fe9aadce781cd732bb1a5b0acef06737ba960d5a05",
+ "updated": "2026-12-26T22:47:44Z",
+ "hash": "de93011200b5f49a4429d5ffc1b14cc9f6760cba68907946aa720fb8c68c2846",
  "sources": [
   {
    "name": "CISA",
@@ -77,7 +77,7 @@
  ],
  "items": [
   {
-   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
    "source": "BleepingComputer",
    "kind": "news",
@@ -825,19 +825,6 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -858,6 +845,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1751,7 +1751,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-25T16:51:57Z",
+  "since": "2026-12-25T22:47:44Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -2022,7 +2022,7 @@
  "themed": [
   {
    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "source": "BleepingComputer",
    "published": "2026-12-26T16:49:38Z",
    "themes": [

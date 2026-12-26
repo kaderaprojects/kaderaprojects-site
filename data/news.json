@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T10:00:19Z",
- "hash": "dcb922b7f088cc29cd8666df63da4f0e2717beee6209d8cc236978f876e12eee",
+ "updated": "2026-12-26T16:51:57Z",
+ "hash": "fa98e06aba583cc092d635fe9aadce781cd732bb1a5b0acef06737ba960d5a05",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,37 @@
   }
  ],
  "items": [
+  {
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-26T16:49:38Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-26T15:32:34Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-26T14:31:40Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -470,15 +501,6 @@
    ]
   },
   {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T17:40:49Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Fidelity becomes latest UK investment platform to report data breach",
    "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
    "source": "The Record",
@@ -514,29 +536,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T15:00:10Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T13:54:39Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
@@ -826,6 +825,19 @@
    "themes": []
   },
   {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -846,19 +858,6 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1752,7 +1751,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-25T10:00:19Z",
+  "since": "2026-12-25T16:51:57Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1777,203 +1776,203 @@
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96008,
-   "date": "2026-12-25"
+   "percentile": 0.96004,
+   "date": "2026-12-26"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77683,
-   "date": "2026-12-25"
+   "percentile": 0.77655,
+   "date": "2026-12-26"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74847,
-   "date": "2026-12-25"
+   "percentile": 0.7481,
+   "date": "2026-12-26"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60449,
-   "date": "2026-12-25"
+   "percentile": 0.60322,
+   "date": "2026-12-26"
   },
   "CVE-2026-156442": {
    "epss": 0.01143,
-   "percentile": 0.68546,
-   "date": "2026-12-25"
+   "percentile": 0.68479,
+   "date": "2026-12-26"
   },
   "CVE-2026-156441": {
    "epss": 0.01624,
-   "percentile": 0.77597,
-   "date": "2026-12-25"
+   "percentile": 0.7757,
+   "date": "2026-12-26"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48674,
-   "date": "2026-12-25"
+   "percentile": 0.48414,
+   "date": "2026-12-26"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88625,
-   "date": "2026-12-25"
+   "percentile": 0.88607,
+   "date": "2026-12-26"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79087,
-   "date": "2026-12-25"
+   "percentile": 0.79061,
+   "date": "2026-12-26"
   },
   "CVE-2026-154269": {
-   "epss": 0.11303,
-   "percentile": 0.96212,
-   "date": "2026-12-25"
+   "epss": 0.23955,
+   "percentile": 0.97952,
+   "date": "2026-12-26"
   },
   "CVE-2026-152079": {
-   "epss": 0.03462,
-   "percentile": 0.89726,
-   "date": "2026-12-25"
+   "epss": 0.03171,
+   "percentile": 0.88765,
+   "date": "2026-12-26"
   },
   "CVE-2026-152070": {
-   "epss": 0.01,
-   "percentile": 0.64733,
-   "date": "2026-12-25"
+   "epss": 0.00916,
+   "percentile": 0.6202,
+   "date": "2026-12-26"
   },
   "CVE-2026-151754": {
    "epss": 0.07256,
-   "percentile": 0.94661,
-   "date": "2026-12-25"
+   "percentile": 0.94655,
+   "date": "2026-12-26"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.90738,
-   "date": "2026-12-25"
+   "percentile": 0.9072,
+   "date": "2026-12-26"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73698,
-   "date": "2026-12-25"
+   "percentile": 0.73658,
+   "date": "2026-12-26"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85341,
-   "date": "2026-12-25"
+   "percentile": 0.85322,
+   "date": "2026-12-26"
   },
   "CVE-2026-146859": {
-   "epss": 0.03163,
-   "percentile": 0.88752,
-   "date": "2026-12-25"
+   "epss": 0.0556,
+   "percentile": 0.93273,
+   "date": "2026-12-26"
   },
   "CVE-2026-146857": {
-   "epss": 0.01488,
-   "percentile": 0.75601,
-   "date": "2026-12-25"
+   "epss": 0.01634,
+   "percentile": 0.77733,
+   "date": "2026-12-26"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
-   "percentile": 0.99642,
-   "date": "2026-12-25"
+   "percentile": 0.99639,
+   "date": "2026-12-26"
   },
   "CVE-2026-145459": {
    "epss": 0.01835,
-   "percentile": 0.80217,
-   "date": "2026-12-25"
+   "percentile": 0.80193,
+   "date": "2026-12-26"
   },
   "CVE-2026-144980": {
    "epss": 0.01298,
-   "percentile": 0.72121,
-   "date": "2026-12-25"
+   "percentile": 0.72072,
+   "date": "2026-12-26"
   },
   "CVE-2026-142383": {
-   "epss": 0.71915,
-   "percentile": 0.99452,
-   "date": "2026-12-25"
+   "epss": 0.78185,
+   "percentile": 0.99592,
+   "date": "2026-12-26"
   },
   "CVE-2026-138442": {
-   "epss": 0.03128,
-   "percentile": 0.88626,
-   "date": "2026-12-25"
+   "epss": 0.03327,
+   "percentile": 0.89301,
+   "date": "2026-12-26"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87638,
-   "date": "2026-12-25"
+   "percentile": 0.87617,
+   "date": "2026-12-26"
   },
   "CVE-2026-131524": {
    "epss": 0.15465,
-   "percentile": 0.9699,
-   "date": "2026-12-25"
+   "percentile": 0.96988,
+   "date": "2026-12-26"
   },
   "CVE-2026-125615": {
    "epss": 0.8246,
-   "percentile": 0.99676,
-   "date": "2026-12-25"
+   "percentile": 0.99675,
+   "date": "2026-12-26"
   },
   "CVE-2026-120017": {
    "epss": 0.01286,
-   "percentile": 0.71873,
-   "date": "2026-12-25"
+   "percentile": 0.71822,
+   "date": "2026-12-26"
   },
   "CVE-2025-54249": {
-   "epss": 0.25785,
-   "percentile": 0.98079,
-   "date": "2026-12-25"
+   "epss": 0.28867,
+   "percentile": 0.98248,
+   "date": "2026-12-26"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77284,
-   "date": "2026-12-25"
+   "percentile": 0.77256,
+   "date": "2026-12-26"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89858,
-   "date": "2026-12-25"
+   "percentile": 0.89835,
+   "date": "2026-12-26"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97256,
-   "date": "2026-12-25"
+   "percentile": 0.97255,
+   "date": "2026-12-26"
   },
   "CVE-2025-4123": {
    "epss": 0.9881,
    "percentile": 0.99928,
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   "CVE-2025-29927": {
-   "epss": 0.99705,
-   "percentile": 0.99951,
-   "date": "2026-12-25"
+   "epss": 0.99026,
+   "percentile": 0.99931,
+   "date": "2026-12-26"
   },
   "CVE-2024-38474": {
-   "epss": 0.04449,
-   "percentile": 0.91931,
-   "date": "2026-12-25"
+   "epss": 0.05016,
+   "percentile": 0.92698,
+   "date": "2026-12-26"
   },
   "CVE-2024-37152": {
-   "epss": 0.20011,
-   "percentile": 0.97587,
-   "date": "2026-12-25"
+   "epss": 0.80107,
+   "percentile": 0.99627,
+   "date": "2026-12-26"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.80836,
-   "date": "2026-12-25"
+   "percentile": 0.80809,
+   "date": "2026-12-26"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82447,
-   "date": "2026-12-25"
+   "percentile": 0.82423,
+   "date": "2026-12-26"
   },
   "CVE-2023-45648": {
-   "epss": 0.27812,
-   "percentile": 0.98193,
-   "date": "2026-12-25"
+   "epss": 0.35464,
+   "percentile": 0.98537,
+   "date": "2026-12-26"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83938,
-   "date": "2026-12-25"
+   "percentile": 0.83918,
+   "date": "2026-12-26"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87299,
-   "date": "2026-12-25"
+   "percentile": 0.87276,
+   "date": "2026-12-26"
   }
  },
  "mentions": [
@@ -2021,6 +2020,24 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T16:49:38Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "source": "BleepingComputer",
+   "published": "2026-12-26T15:32:34Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",

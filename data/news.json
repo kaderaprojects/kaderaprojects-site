@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T23:26:27Z",
- "hash": "25d2602a17b779cabd74b55ef9202724118fc026df5a7b86690a8e6b93d5c585",
+ "updated": "2026-12-26T10:00:19Z",
+ "hash": "dcb922b7f088cc29cd8666df63da4f0e2717beee6209d8cc236978f876e12eee",
  "sources": [
   {
    "name": "CISA",
@@ -65,9 +65,8 @@
   {
    "name": "Help Net Security",
    "kind": "news",
-   "status": "failed, kept previous",
-   "items": 10,
-   "error": "HTTPError"
+   "status": "ok",
+   "items": 10
   },
   {
    "name": "SANS ISC",
@@ -77,6 +76,26 @@
   }
  ],
  "items": [
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-26T08:47:44Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-26T06:46:11Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -238,26 +257,6 @@
    "published": "2026-12-24T15:00:00Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T14:09:37Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T14:06:20Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
   },
   {
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -1753,7 +1752,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-24T23:26:27Z",
+  "since": "2026-12-25T10:00:19Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -2022,6 +2021,15 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "source": "The Hacker News",
+   "published": "2026-12-26T08:47:44Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",

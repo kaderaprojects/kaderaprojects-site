@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T02:35:21Z",
- "hash": "c5f840aacf8536508230af3e9880672be54d7d9ebb91fb01534db72568e4a640",
+ "updated": "2026-12-27T10:18:31Z",
+ "hash": "eb2c22f148910bb633efd5ba699487bc7f09da3e065852536b1d430c9d332318",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,21 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 7
+   "items": 8
   }
  ],
  "items": [
+  {
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "url": "https://isc.sans.edu/diary/rss/33656",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-27T09:37:43Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -825,19 +836,6 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
@@ -845,6 +843,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1145,19 +1156,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1167,6 +1165,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1201,13 +1212,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0333"
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1751,7 +1762,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-26T02:35:21Z",
+  "since": "2026-12-26T10:18:31Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -2020,6 +2031,15 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://isc.sans.edu/diary/rss/33656",
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "source": "SANS ISC",
+   "published": "2026-12-27T09:37:43Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",

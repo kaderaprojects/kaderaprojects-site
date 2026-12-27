@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T10:18:31Z",
- "hash": "eb2c22f148910bb633efd5ba699487bc7f09da3e065852536b1d430c9d332318",
+ "updated": "2026-12-27T17:23:05Z",
+ "hash": "4d7e3e5164c081feb3182f839f57d44fa0757ae0ec0e76d6756e52d579443b57",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,28 @@
   }
  ],
  "items": [
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-27T16:40:59Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-27T15:37:46Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
   {
    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
    "url": "https://isc.sans.edu/diary/rss/33656",
@@ -480,15 +502,6 @@
    ]
   },
   {
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T20:19:22Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
    "source": "The Record",
@@ -497,18 +510,6 @@
    "cves": [],
    "themes": [
     "ransomware"
-   ]
-  },
-  {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T18:33:14Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "data-breaches"
    ]
   },
   {
@@ -836,19 +837,6 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -856,6 +844,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0332"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1156,19 +1157,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1178,6 +1166,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1212,13 +1213,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0334"
+    "CVE-2026-0333"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1762,7 +1763,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-26T10:18:31Z",
+  "since": "2026-12-26T17:23:05Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1787,203 +1788,203 @@
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96004,
-   "date": "2026-12-26"
+   "percentile": 0.96005,
+   "date": "2026-12-27"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77655,
-   "date": "2026-12-26"
+   "percentile": 0.77667,
+   "date": "2026-12-27"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.7481,
-   "date": "2026-12-26"
+   "percentile": 0.74824,
+   "date": "2026-12-27"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60322,
-   "date": "2026-12-26"
+   "percentile": 0.60338,
+   "date": "2026-12-27"
   },
   "CVE-2026-156442": {
    "epss": 0.01143,
-   "percentile": 0.68479,
-   "date": "2026-12-26"
+   "percentile": 0.68492,
+   "date": "2026-12-27"
   },
   "CVE-2026-156441": {
    "epss": 0.01624,
-   "percentile": 0.7757,
-   "date": "2026-12-26"
+   "percentile": 0.77582,
+   "date": "2026-12-27"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48414,
-   "date": "2026-12-26"
+   "percentile": 0.48427,
+   "date": "2026-12-27"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88607,
-   "date": "2026-12-26"
+   "percentile": 0.88613,
+   "date": "2026-12-27"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79061,
-   "date": "2026-12-26"
+   "percentile": 0.79076,
+   "date": "2026-12-27"
   },
   "CVE-2026-154269": {
    "epss": 0.23955,
-   "percentile": 0.97952,
-   "date": "2026-12-26"
+   "percentile": 0.97953,
+   "date": "2026-12-27"
   },
   "CVE-2026-152079": {
    "epss": 0.03171,
-   "percentile": 0.88765,
-   "date": "2026-12-26"
+   "percentile": 0.88771,
+   "date": "2026-12-27"
   },
   "CVE-2026-152070": {
    "epss": 0.00916,
-   "percentile": 0.6202,
-   "date": "2026-12-26"
+   "percentile": 0.62037,
+   "date": "2026-12-27"
   },
   "CVE-2026-151754": {
    "epss": 0.07256,
-   "percentile": 0.94655,
-   "date": "2026-12-26"
+   "percentile": 0.94657,
+   "date": "2026-12-27"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.9072,
-   "date": "2026-12-26"
+   "percentile": 0.90724,
+   "date": "2026-12-27"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73658,
-   "date": "2026-12-26"
+   "percentile": 0.73672,
+   "date": "2026-12-27"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85322,
-   "date": "2026-12-26"
+   "percentile": 0.8533,
+   "date": "2026-12-27"
   },
   "CVE-2026-146859": {
    "epss": 0.0556,
-   "percentile": 0.93273,
-   "date": "2026-12-26"
+   "percentile": 0.93276,
+   "date": "2026-12-27"
   },
   "CVE-2026-146857": {
    "epss": 0.01634,
-   "percentile": 0.77733,
-   "date": "2026-12-26"
+   "percentile": 0.77744,
+   "date": "2026-12-27"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
    "percentile": 0.99639,
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "CVE-2026-145459": {
    "epss": 0.01835,
-   "percentile": 0.80193,
-   "date": "2026-12-26"
+   "percentile": 0.80203,
+   "date": "2026-12-27"
   },
   "CVE-2026-144980": {
    "epss": 0.01298,
-   "percentile": 0.72072,
-   "date": "2026-12-26"
+   "percentile": 0.72087,
+   "date": "2026-12-27"
   },
   "CVE-2026-142383": {
    "epss": 0.78185,
    "percentile": 0.99592,
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "CVE-2026-138442": {
    "epss": 0.03327,
-   "percentile": 0.89301,
-   "date": "2026-12-26"
+   "percentile": 0.89307,
+   "date": "2026-12-27"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87617,
-   "date": "2026-12-26"
+   "percentile": 0.87625,
+   "date": "2026-12-27"
   },
   "CVE-2026-131524": {
    "epss": 0.15465,
-   "percentile": 0.96988,
-   "date": "2026-12-26"
+   "percentile": 0.9699,
+   "date": "2026-12-27"
   },
   "CVE-2026-125615": {
    "epss": 0.8246,
    "percentile": 0.99675,
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "CVE-2026-120017": {
    "epss": 0.01286,
-   "percentile": 0.71822,
-   "date": "2026-12-26"
+   "percentile": 0.71836,
+   "date": "2026-12-27"
   },
   "CVE-2025-54249": {
    "epss": 0.28867,
-   "percentile": 0.98248,
-   "date": "2026-12-26"
+   "percentile": 0.98249,
+   "date": "2026-12-27"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77256,
-   "date": "2026-12-26"
+   "percentile": 0.77269,
+   "date": "2026-12-27"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.89835,
-   "date": "2026-12-26"
+   "percentile": 0.8984,
+   "date": "2026-12-27"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97255,
-   "date": "2026-12-26"
+   "percentile": 0.97257,
+   "date": "2026-12-27"
   },
   "CVE-2025-4123": {
    "epss": 0.9881,
    "percentile": 0.99928,
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "CVE-2025-29927": {
    "epss": 0.99026,
-   "percentile": 0.99931,
-   "date": "2026-12-26"
+   "percentile": 0.99932,
+   "date": "2026-12-27"
   },
   "CVE-2024-38474": {
    "epss": 0.05016,
-   "percentile": 0.92698,
-   "date": "2026-12-26"
+   "percentile": 0.92703,
+   "date": "2026-12-27"
   },
   "CVE-2024-37152": {
    "epss": 0.80107,
    "percentile": 0.99627,
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.80809,
-   "date": "2026-12-26"
+   "percentile": 0.8082,
+   "date": "2026-12-27"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82423,
-   "date": "2026-12-26"
+   "percentile": 0.82432,
+   "date": "2026-12-27"
   },
   "CVE-2023-45648": {
-   "epss": 0.35464,
-   "percentile": 0.98537,
-   "date": "2026-12-26"
+   "epss": 0.36562,
+   "percentile": 0.98578,
+   "date": "2026-12-27"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83918,
-   "date": "2026-12-26"
+   "percentile": 0.83927,
+   "date": "2026-12-27"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87276,
-   "date": "2026-12-26"
+   "percentile": 0.87283,
+   "date": "2026-12-27"
   }
  },
  "mentions": [
@@ -2031,6 +2032,24 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "source": "BleepingComputer",
+   "published": "2026-12-27T16:40:59Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "source": "BleepingComputer",
+   "published": "2026-12-27T15:37:46Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
   {
    "url": "https://isc.sans.edu/diary/rss/33656",
    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T22:47:44Z",
- "hash": "de93011200b5f49a4429d5ffc1b14cc9f6760cba68907946aa720fb8c68c2846",
+ "updated": "2026-12-27T02:35:21Z",
+ "hash": "c5f840aacf8536508230af3e9880672be54d7d9ebb91fb01534db72568e4a640",
  "sources": [
   {
    "name": "CISA",
@@ -1751,7 +1751,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-25T22:47:44Z",
+  "since": "2026-12-26T02:35:21Z",
   "kev": [],
   "advisories": [],
   "more": 0

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T22:52:45Z",
- "hash": "d5fdfdb17cf984761e88546a780d264190ab6ca4e25b65e0d6fa7fd22c433427",
+ "updated": "2026-12-28T02:51:55Z",
+ "hash": "798155049c081c497d9d86c76b3bb229bed97311126d24c891e6be4e3a397a58",
  "sources": [
   {
    "name": "CISA",
@@ -72,7 +72,7 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 8
+   "items": 7
   }
  ],
  "items": [
@@ -824,15 +824,6 @@
    "source": "SANS ISC",
    "kind": "news",
    "published": "2026-12-21T12:07:47Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-   "url": "https://isc.sans.edu/diary/rss/33642",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-21T02:05:17Z",
    "cves": [],
    "themes": []
   },
@@ -1763,7 +1754,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-26T22:52:45Z",
+  "since": "2026-12-27T02:51:55Z",
   "kev": [],
   "advisories": [],
   "more": 0

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week of Dec 27 to Jan 3, 2027 | TheKader</title>
+<meta name="description" content="The week in security: Week of Dec 27 to Jan 3, 2027.">
+<link rel="icon" type="image/png" href="/img/favicon-64.png">
+<link rel="stylesheet" href="/style.css?v=7246ccd7e8">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap bar">
+    <div class="brand-wrap"><a class="brand" href="/"><img src="/img/mark-96.png" alt="" width="36" height="48"><span>TheKader</span></a><a class="partner" href="https://cvesentinel.com/">CVE intelligence by CVE Sentinel</a></div>
+    <nav aria-label="Main"><ul><li><a href="/">News</a></li><li><a href="/weekly/" aria-current="page">Weekly</a></li><li><a href="/patch-tuesday/">Patch Tuesday</a></li><li><a href="/posts/welcome.html">Posts</a></li><li><a href="/about.html">About</a></li></ul></nav>
+  </div>
+</header>
+
+<main class="wrap prose">
+  <article class="weekly weekly-page"><p class="weekly-kicker">The week in security</p>
+<h1 class="weekly-title">Week of Dec 27 to Jan 3, 2027</h1>
+<p class="weekly-lede">Attackers worked through the holidays. Ivanti took its cloud service desk offline after credentials stored in it were stolen, PaperCut told customers to pull internet-facing print servers ahead of a fix, and ServiceNow, Apple and Movable Type flaws were exploited. Microsoft also has an unpatched SMB signing flaw with mitigations only. CISA added six flaws to the KEV catalog on Dec 22 and Dec 23.</p>
+
+<h3>Ivanti ITSM cloud: offline, and the credentials it held are stolen</h3>
+<p>Ivanti suspended all of its IT Service Management cloud environments, along with ITAM, which runs on the same platform. In <a href="https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US">its incident notice</a>, Ivanti says suspicious activity started on Dec 17 in one environment and spread to others from Dec 20. Attackers reached a database that held the credentials customers stored in ITSM for email, identity and other integrations. Ivanti says hundreds of customers have seen attempts to use those credentials, and that they have been used in a limited number of customer environments. It describes an automated attack from AI tooling, including ARTEX, that abused legitimate features, and says it does not believe a zero-day was used. As of its Dec 26 update there is no date for service to return. The FedRAMP environment is still online.</p>
+<p><strong>What to do:</strong> If you run Ivanti ITSM or ITAM in the cloud, treat every credential you stored there as compromised and rotate it now, without waiting for service to return. Ivanti says to start with email and identity: Entra ID and Microsoft Graph app secrets, Exchange and mailbox passwords, LDAP bind accounts and ADFS or SAML signing keys. Review Entra service principal sign-ins and Microsoft Graph activity for your Ivanti integration apps from Dec 20 onward. Treat inbound traffic that claims to come from ITSM as hostile, and block Tencent-hosted IP addresses, which Ivanti says its products never use. If you run ITSM on premises, Ivanti says to turn off the Anonymous User feature.</p>
+
+<h3>PaperCut NG/MF: take internet-facing servers offline before tonight's fix</h3>
+<p>PaperCut posted <a href="https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/">an advance notice</a> on Dec 24 saying attackers are using multi-step, AI-generated exploit chains against PaperCut NG and MF servers that can be reached from the internet. It credits briefings from security intelligence groups and Anthropic's security research lab. Fixed versions 26.0.8 and 25.0.15 are scheduled for 23:00 UTC on Monday, Dec 28 (6 PM Eastern). PaperCut says 26.0.7 and 25.0.14 do not include these fixes, version 24 and older will not get them, and attackers now reverse engineer patches within 24 to 48 hours. PaperCut Hive, Pocket, Mobility Print and Print Deploy are not affected.</p>
+<p><strong>What to do:</strong> Block all inbound internet access to NG and MF servers now, including through reverse proxies, and use a VPN for remote management. PaperCut says a reverse proxy alone does not protect you. Check for administrator or user accounts you don't recognize, plugin files you didn't install in <code>[install dir]/server/lib-ext/</code>, a missing or cut-short <code>server.log</code>, unexplained service restarts and outbound connections from the Application Server. Install 26.0.8 or 25.0.15 as soon as it ships. If you find signs of compromise, PaperCut says to wipe and rebuild the Application Server from a clean backup.</p>
+
+<h3>ServiceNow AI Platform: sandbox escape exploited before the fix</h3>
+<p>ServiceNow issued <a href="https://cvesentinel.com/report/CVE-2026-138442">CVE-2026-138442</a> on Dec 17, a sandbox escape it rates critical that lets an unauthenticated user get around script sandbox restrictions and run code on the instance. ServiceNow says it detected limited exploitation before remediation and contacted affected customers directly. Customers in its November patching program already received the update. CISA added it to the KEV catalog on Dec 22 with a federal due date of Dec 25. Source: <a href="https://support.servicenow.com/kb?id=kb_article_view&amp;sysparm_article=KB3241765">ServiceNow KB3241765</a>.</p>
+<p><strong>What to do:</strong> Confirm your instance version against the KB. Zurich Patch 12 W46, Australia Patch 5a W46, Brazil Patch 2 W46 and later builds contain the fix for all three December CVEs. Self-hosted customers should apply the update now. If ServiceNow contacted you about this flaw, follow that notice.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-138442">CVE-2026-138442</a></p>
+
+<h3>iOS and iPadOS 27.3.1: MobileBackup zero-day</h3>
+<p>Apple released <a href="https://support.apple.com/en-us/150281">iOS and iPadOS 27.3.1</a> on Dec 21 to fix <a href="https://cvesentinel.com/report/CVE-2026-145459">CVE-2026-145459</a>, a flaw in MobileBackup where processing a crafted SQLite database can lead to code execution. Apple says it may have been exploited in an extremely sophisticated attack against specific targeted individuals. It was reported by researchers at OpenAI and The Citizen Lab. The update covers iPhone 11 and later and recent iPad models. CISA added it to the KEV catalog on Dec 22 with a due date of Dec 25.</p>
+<p><strong>What to do:</strong> Push iOS and iPadOS 27.3.1 through your device management tool and set a short deadline. Start with executives, travelers and anyone else likely to be targeted.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-145459">CVE-2026-145459</a></p>
+
+<h3>Windows SMB: signing flaw with no patch yet</h3>
+<p>Microsoft published <a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003">ADV260003</a> on Dec 23 for <a href="https://cvesentinel.com/report/CVE-2026-126983">CVE-2026-126983</a>, a nonce reuse weakness in SMB 3.1.1 rated 7.4. An attacker who can intercept SMB traffic on a session that uses AES-GMAC signing can forge signed messages and read, change or delete any file the signed-in user can reach, with no account on the server. Microsoft says it is publicly disclosed but not exploited, and a security update is in development with no date. Samba reported it, and Microsoft says the weakness affects many SMB implementations, including Windows.</p>
+<p><strong>What to do:</strong> Pick one of Microsoft's three mitigations. Enforcing SMB encryption on servers and clients is the only safe choice for SMB over RDMA. Removing AES-GMAC from <code>SigningAlgorithmOrder</code> needs a reboot and is unsafe on RDMA systems, which can crash with bug check 0x27. Disabling SMB Multichannel works but costs significant performance. Limit TCP 445 to trusted segments either way, and ask the vendors of NAS and other non-Microsoft SMB gear for their fix.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-126983">CVE-2026-126983</a></p>
+
+<h3>Movable Type: three flaws exploited, end-of-life versions included</h3>
+<p>Six Apart released Movable Type 9.3.3, 9.0.13 and 8.8.9 on Dec 22 and said attackers were already exploiting <a href="https://cvesentinel.com/report/CVE-2026-144980">CVE-2026-144980</a>, which exposes hidden data through Data API list endpoints. On Dec 24 it <a href="https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html">updated the advisory</a> to say <a href="https://cvesentinel.com/report/CVE-2026-139968">CVE-2026-139968</a>, a remote code execution flaw in the listing framework, is under attack too. CISA added CVE-2026-144980 and <a href="https://cvesentinel.com/report/CVE-2026-125615">CVE-2026-125615</a>, an OS command injection flaw, to the KEV catalog on Dec 23 with a due date of Dec 26. Six Apart says every version from 5.1 on is affected, including end-of-life releases that get no fix. Cloud customers were updated automatically.</p>
+<p><strong>What to do:</strong> Upgrade self-hosted and AMI installs to 9.3.3, 9.0.13 or 8.8.9, or Premium 9.3.3, 9.0.13 or 2.21. If you can't upgrade now, turn off the Data API and restrict access to <code>mt.cgi</code> and <code>mt-data-api.cgi</code>. Check access logs for suspicious requests to <code>mt-data-api.cgi</code>. Move off end-of-life versions.</p>
+<p class="weekly-more">Full analysis on CVE Sentinel: <a href="https://cvesentinel.com/report/CVE-2026-139968">CVE-2026-139968</a>, <a href="https://cvesentinel.com/report/CVE-2026-144980">CVE-2026-144980</a>, <a href="https://cvesentinel.com/report/CVE-2026-125615">CVE-2026-125615</a></p></article>
+  <p class="note"><a href="/weekly/">All weekly write-ups</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Headlines link to the original publishers. TheKader shows titles, sources and dates only.</p>
+    <p>CVE details by <a href="https://cvesentinel.com/">CVE Sentinel</a>, which Kal also runs.</p>
+    <p><a href="/about.html">About</a> &middot; <a href="/privacy.html">Privacy</a> &middot; &copy; 2026 TheKader</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T11:32:11Z",
- "hash": "a1142e2fb006f91a5992563fb7283a7d62fdbe516362831a828213e33e985944",
+ "updated": "2026-12-28T14:54:04Z",
+ "hash": "4ae9d40d670eafd32fc75736db471c8b48552387680eabdefff2dd5e69ad7c5d",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,60 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 7
+   "items": 6
   }
  ],
  "items": [
+  {
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-28T14:39:18Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas"
+   ]
+  },
+  {
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-28T13:28:56Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+   "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-28T13:00:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-28T12:23:41Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-28T12:15:22Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "ai-security"
+   ]
+  },
   {
    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
@@ -483,17 +533,6 @@
    ]
   },
   {
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-24T10:50:25Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
    "source": "Palo Alto Networks",
@@ -505,18 +544,6 @@
    "revision": false
   },
   {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-24T09:49:51Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
    "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
    "source": "The Record",
@@ -524,17 +551,6 @@
    "published": "2026-12-24T09:30:00Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-24T08:59:53Z",
-   "cves": [],
-   "themes": [
-    "edge-devices"
-   ]
   },
   {
    "title": "Cybercriminals find new ways to weaponize AI in Android malware",
@@ -581,17 +597,6 @@
    ]
   },
   {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-23T20:56:29Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
    "source": "The Record",
@@ -600,17 +605,6 @@
    "cves": [],
    "themes": [
     "ransomware"
-   ]
-  },
-  {
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-23T16:30:00Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
    ]
   },
   {
@@ -709,6 +703,19 @@
    "themes": []
   },
   {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -717,19 +724,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -821,15 +815,6 @@
    "rating": "High",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-   "url": "https://isc.sans.edu/diary/rss/33644",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-21T12:07:47Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
@@ -1152,19 +1137,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1174,6 +1146,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1758,7 +1743,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-27T11:32:11Z",
+  "since": "2026-12-27T14:54:04Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1783,203 +1768,203 @@
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96005,
-   "date": "2026-12-27"
+   "percentile": 0.96008,
+   "date": "2026-12-28"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77667,
-   "date": "2026-12-27"
+   "percentile": 0.77681,
+   "date": "2026-12-28"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74824,
-   "date": "2026-12-27"
+   "percentile": 0.74838,
+   "date": "2026-12-28"
   },
   "CVE-2026-41225": {
    "epss": 0.0086,
-   "percentile": 0.60338,
-   "date": "2026-12-27"
+   "percentile": 0.6036,
+   "date": "2026-12-28"
   },
   "CVE-2026-156442": {
-   "epss": 0.01143,
-   "percentile": 0.68492,
-   "date": "2026-12-27"
+   "epss": 0.02174,
+   "percentile": 0.83397,
+   "date": "2026-12-28"
   },
   "CVE-2026-156441": {
-   "epss": 0.01624,
-   "percentile": 0.77582,
-   "date": "2026-12-27"
+   "epss": 0.03033,
+   "percentile": 0.88275,
+   "date": "2026-12-28"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48427,
-   "date": "2026-12-27"
+   "percentile": 0.48445,
+   "date": "2026-12-28"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88613,
-   "date": "2026-12-27"
+   "percentile": 0.88621,
+   "date": "2026-12-28"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79076,
-   "date": "2026-12-27"
+   "percentile": 0.79088,
+   "date": "2026-12-28"
   },
   "CVE-2026-154269": {
    "epss": 0.23955,
-   "percentile": 0.97953,
-   "date": "2026-12-27"
+   "percentile": 0.97954,
+   "date": "2026-12-28"
   },
   "CVE-2026-152079": {
    "epss": 0.03171,
-   "percentile": 0.88771,
-   "date": "2026-12-27"
+   "percentile": 0.88779,
+   "date": "2026-12-28"
   },
   "CVE-2026-152070": {
    "epss": 0.00916,
-   "percentile": 0.62037,
-   "date": "2026-12-27"
+   "percentile": 0.62059,
+   "date": "2026-12-28"
   },
   "CVE-2026-151754": {
    "epss": 0.07256,
-   "percentile": 0.94657,
-   "date": "2026-12-27"
+   "percentile": 0.94662,
+   "date": "2026-12-28"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.90724,
-   "date": "2026-12-27"
+   "percentile": 0.90731,
+   "date": "2026-12-28"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73672,
-   "date": "2026-12-27"
+   "percentile": 0.73687,
+   "date": "2026-12-28"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.8533,
-   "date": "2026-12-27"
+   "percentile": 0.85341,
+   "date": "2026-12-28"
   },
   "CVE-2026-146859": {
    "epss": 0.0556,
-   "percentile": 0.93276,
-   "date": "2026-12-27"
+   "percentile": 0.93282,
+   "date": "2026-12-28"
   },
   "CVE-2026-146857": {
    "epss": 0.01634,
-   "percentile": 0.77744,
-   "date": "2026-12-27"
+   "percentile": 0.77758,
+   "date": "2026-12-28"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
    "percentile": 0.99639,
-   "date": "2026-12-27"
+   "date": "2026-12-28"
   },
   "CVE-2026-145459": {
    "epss": 0.01835,
-   "percentile": 0.80203,
-   "date": "2026-12-27"
+   "percentile": 0.80218,
+   "date": "2026-12-28"
   },
   "CVE-2026-144980": {
    "epss": 0.01298,
-   "percentile": 0.72087,
-   "date": "2026-12-27"
+   "percentile": 0.72103,
+   "date": "2026-12-28"
   },
   "CVE-2026-142383": {
    "epss": 0.78185,
-   "percentile": 0.99592,
-   "date": "2026-12-27"
+   "percentile": 0.99593,
+   "date": "2026-12-28"
   },
   "CVE-2026-138442": {
    "epss": 0.03327,
-   "percentile": 0.89307,
-   "date": "2026-12-27"
+   "percentile": 0.89314,
+   "date": "2026-12-28"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87625,
-   "date": "2026-12-27"
+   "percentile": 0.87633,
+   "date": "2026-12-28"
   },
   "CVE-2026-131524": {
    "epss": 0.15465,
-   "percentile": 0.9699,
-   "date": "2026-12-27"
+   "percentile": 0.96991,
+   "date": "2026-12-28"
   },
   "CVE-2026-125615": {
    "epss": 0.8246,
    "percentile": 0.99675,
-   "date": "2026-12-27"
+   "date": "2026-12-28"
   },
   "CVE-2026-120017": {
    "epss": 0.01286,
-   "percentile": 0.71836,
-   "date": "2026-12-27"
+   "percentile": 0.71852,
+   "date": "2026-12-28"
   },
   "CVE-2025-54249": {
    "epss": 0.28867,
-   "percentile": 0.98249,
-   "date": "2026-12-27"
+   "percentile": 0.9825,
+   "date": "2026-12-28"
   },
   "CVE-2025-46337": {
    "epss": 0.01602,
-   "percentile": 0.77269,
-   "date": "2026-12-27"
+   "percentile": 0.77283,
+   "date": "2026-12-28"
   },
   "CVE-2025-4576": {
    "epss": 0.03507,
-   "percentile": 0.8984,
-   "date": "2026-12-27"
+   "percentile": 0.89847,
+   "date": "2026-12-28"
   },
   "CVE-2025-4388": {
    "epss": 0.17143,
-   "percentile": 0.97257,
-   "date": "2026-12-27"
+   "percentile": 0.97258,
+   "date": "2026-12-28"
   },
   "CVE-2025-4123": {
    "epss": 0.9881,
    "percentile": 0.99928,
-   "date": "2026-12-27"
+   "date": "2026-12-28"
   },
   "CVE-2025-29927": {
    "epss": 0.99026,
    "percentile": 0.99932,
-   "date": "2026-12-27"
+   "date": "2026-12-28"
   },
   "CVE-2024-38474": {
    "epss": 0.05016,
-   "percentile": 0.92703,
-   "date": "2026-12-27"
+   "percentile": 0.92709,
+   "date": "2026-12-28"
   },
   "CVE-2024-37152": {
    "epss": 0.80107,
    "percentile": 0.99627,
-   "date": "2026-12-27"
+   "date": "2026-12-28"
   },
   "CVE-2024-3157": {
    "epss": 0.01891,
-   "percentile": 0.8082,
-   "date": "2026-12-27"
+   "percentile": 0.80833,
+   "date": "2026-12-28"
   },
   "CVE-2024-25608": {
    "epss": 0.02058,
-   "percentile": 0.82432,
-   "date": "2026-12-27"
+   "percentile": 0.82443,
+   "date": "2026-12-28"
   },
   "CVE-2023-45648": {
    "epss": 0.36562,
-   "percentile": 0.98578,
-   "date": "2026-12-27"
+   "percentile": 0.98579,
+   "date": "2026-12-28"
   },
   "CVE-2022-32793": {
    "epss": 0.02247,
-   "percentile": 0.83927,
-   "date": "2026-12-27"
+   "percentile": 0.83937,
+   "date": "2026-12-28"
   },
   "CVE-2022-26771": {
    "epss": 0.028,
-   "percentile": 0.87283,
-   "date": "2026-12-27"
+   "percentile": 0.8729,
+   "date": "2026-12-28"
   }
  },
  "mentions": [
@@ -2034,6 +2019,25 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T14:39:18Z",
+   "themes": [
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "source": "SecurityWeek",
+   "published": "2026-12-28T12:15:22Z",
+   "themes": [
+    "data-breaches",
+    "ai-security"
+   ]
+  },
   {
    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
    "title": "Blackboard Breach Triggers Global Learning Platform Outage",

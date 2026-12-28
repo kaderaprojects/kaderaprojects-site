@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T02:51:55Z",
- "hash": "798155049c081c497d9d86c76b3bb229bed97311126d24c891e6be4e3a397a58",
+ "updated": "2026-12-28T11:32:11Z",
+ "hash": "a1142e2fb006f91a5992563fb7283a7d62fdbe516362831a828213e33e985944",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,165 @@
   }
  ],
  "items": [
+  {
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-28T09:57:23Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-28T09:04:53Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-28T07:50:08Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-28T07:27:09Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-28T06:30:17Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas",
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "Companies give AI agents human-level access, often without a key security control",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-28T06:00:46Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-28T05:46:55Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-28T05:41:08Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-28T05:30:31Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "The old data you delete today could be what AI needs tomorrow",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-28T05:00:31Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-28T04:34:56Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-28T04:16:20Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-28T03:49:24Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-28T03:04:29Z",
+   "cves": [
+    "CVE-2026-160591"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "Vodafone data breach exposes banking details of some UK customers",
    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -246,52 +405,6 @@
    ]
   },
   {
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-25T09:15:38Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-25T06:53:34Z",
-   "cves": [
-    "CVE-2026-114015"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-25T06:09:38Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-25T05:46:28Z",
-   "cves": [],
-   "themes": [
-    "supply-chain"
-   ]
-  },
-  {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "source": "BleepingComputer",
@@ -300,17 +413,6 @@
    "cves": [],
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T16:02:30Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
    ]
   },
   {
@@ -435,18 +537,6 @@
    ]
   },
   {
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-24T06:29:15Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "supply-chain"
-   ]
-  },
-  {
    "title": "Cybercriminals find new ways to weaponize AI in Android malware",
    "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
    "source": "Help Net Security",
@@ -550,17 +640,6 @@
    "revision": false
   },
   {
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-23T13:49:52Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -577,18 +656,6 @@
    "revision": false
   },
   {
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-23T11:49:58Z",
-   "cves": [],
-   "themes": [
-    "supply-chain",
-    "data-breaches"
-   ]
-  },
-  {
    "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
    "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
    "source": "Help Net Security",
@@ -601,18 +668,6 @@
    ]
   },
   {
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-23T09:22:29Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
    "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
    "source": "Help Net Security",
@@ -622,17 +677,6 @@
    "themes": [
     "ai-security",
     "edge-devices"
-   ]
-  },
-  {
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-23T09:15:10Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
    ]
   },
   {
@@ -656,46 +700,6 @@
    "themes": []
   },
   {
-   "title": "Defending against agentic attacks without replacing your security stack",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T08:08:56Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T07:00:10Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T06:30:17Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "A 90-day plan for securing enterprise AI",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T06:00:30Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
    "url": "https://isc.sans.edu/diary/rss/33652",
    "source": "SANS ISC",
@@ -703,19 +707,6 @@
    "published": "2026-12-23T02:00:02Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
   },
   {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
@@ -726,6 +717,19 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -828,13 +832,13 @@
    "themes": []
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -854,13 +858,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0340"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1148,19 +1152,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1170,6 +1161,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1204,13 +1208,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0333"
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1754,7 +1758,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-27T02:51:55Z",
+  "since": "2026-12-27T11:32:11Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -1980,6 +1984,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-160591",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "published": "2026-12-28T03:04:29Z"
+  },
+  {
    "cve": "CVE-2026-114015",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -2023,6 +2034,128 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "source": "SecurityWeek",
+   "published": "2026-12-28T09:04:53Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "source": "SecurityWeek",
+   "published": "2026-12-28T07:50:08Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "source": "SecurityWeek",
+   "published": "2026-12-28T07:27:09Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+   "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+   "source": "Help Net Security",
+   "published": "2026-12-28T06:30:17Z",
+   "themes": [
+    "cloud-saas",
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+   "title": "Companies give AI agents human-level access, often without a key security control",
+   "source": "Help Net Security",
+   "published": "2026-12-28T06:00:46Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "source": "The Hacker News",
+   "published": "2026-12-28T05:46:55Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "source": "SecurityWeek",
+   "published": "2026-12-28T05:41:08Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+   "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+   "source": "Help Net Security",
+   "published": "2026-12-28T05:30:31Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+   "title": "The old data you delete today could be what AI needs tomorrow",
+   "source": "Help Net Security",
+   "published": "2026-12-28T05:00:31Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "source": "The Hacker News",
+   "published": "2026-12-28T04:34:56Z",
+   "themes": [
+    "data-breaches",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "source": "The Hacker News",
+   "published": "2026-12-28T04:16:20Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "source": "The Hacker News",
+   "published": "2026-12-28T03:49:24Z",
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "source": "The Hacker News",
+   "published": "2026-12-28T03:04:29Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
    "title": "Vodafone data breach exposes banking details of some UK customers",

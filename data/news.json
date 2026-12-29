@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T18:51:21Z",
- "hash": "19eedde16e1180913164a1939032346ba675f589a41b6a3e22c579c8334495e3",
+ "updated": "2026-12-29T23:55:45Z",
+ "hash": "05e2d9209a8560ac0b16ddf15c6e44d5feb5d21624d7002766de88893edb8328",
  "sources": [
   {
    "name": "CISA",
@@ -54,7 +54,7 @@
    "name": "Krebs on Security",
    "kind": "news",
    "status": "ok",
-   "items": 0
+   "items": 1
   },
   {
    "name": "The Hacker News",
@@ -76,6 +76,60 @@
   }
  ],
  "items": [
+  {
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "kind": "news",
+   "published": "2026-12-29T23:17:21Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-29T21:19:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-29T20:36:45Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-29T19:45:00Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-29T19:17:32Z",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
@@ -324,17 +378,6 @@
    ]
   },
   {
-   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-29T13:27:00Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "CISO Conversations: James Blake, CISO of CISOs",
    "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
    "source": "SecurityWeek",
@@ -352,17 +395,6 @@
    "cves": [],
    "themes": [
     "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
-   "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-29T13:00:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
    ]
   },
   {
@@ -423,6 +455,22 @@
     "edge-devices",
     "policy"
    ]
+  },
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "kind": "advisory",
+   "published": "2026-12-29T12:00:00Z",
+   "cves": [
+    "CVE-2020-15175",
+    "CVE-2026-52728",
+    "CVE-2026-149358",
+    "CVE-2026-161211"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
@@ -652,29 +700,6 @@
    ]
   },
   {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-28T15:45:22Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-28T15:23:54Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
    "source": "SecurityWeek",
@@ -810,22 +835,6 @@
    ]
   },
   {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-12-23T12:00:00Z",
-   "cves": [
-    "CVE-2026-125615",
-    "CVE-2026-144980",
-    "CVE-2026-156441",
-    "CVE-2026-156442"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
    "url": "https://isc.sans.edu/diary/rss/33650",
    "source": "SANS ISC",
@@ -844,6 +853,19 @@
    "themes": []
   },
   {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -852,19 +874,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -1116,19 +1125,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1138,6 +1134,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1722,7 +1731,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-28T18:51:21Z",
+  "since": "2026-12-28T23:55:45Z",
   "kev": [
    {
     "cve": "CVE-2026-52728",
@@ -1791,11 +1800,32 @@
   "advisories": [],
   "more": 0
  },
- "trending": [],
+ "trending": [
+  {
+   "cve": "CVE-2026-81735",
+   "count": 2,
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "kev": false,
+   "latest": {
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29T19:17:32Z"
+   }
+  }
+ ],
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
    "percentile": 0.96012,
+   "date": "2026-12-29"
+  },
+  "CVE-2026-81735": {
+   "epss": 0.00547,
+   "percentile": 0.47142,
    "date": "2026-12-29"
   },
   "CVE-2026-58073": {
@@ -1991,6 +2021,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-81735",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "published": "2026-12-29T19:17:32Z"
+  },
+  {
    "cve": "CVE-2026-157642",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
@@ -2041,6 +2078,34 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-29T20:36:45Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "source": "The Record",
+   "published": "2026-12-29T19:45:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "source": "BleepingComputer",
+   "published": "2026-12-29T19:17:32Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",

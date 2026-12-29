@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T00:12:37Z",
- "hash": "f08a45c3971b009b2d681e408bbb91b5cd5e4982e13a60e5d843131d6d851c84",
+ "updated": "2026-12-29T10:59:13Z",
+ "hash": "605ab4f0854ee7e87d811cd00e1cb345ecae6e67e4d95e25b35fa15ce64f66b5",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,229 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 6
+   "items": 4
   }
  ],
  "items": [
+  {
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-29T10:56:50Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-29T10:50:00Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "cloud-saas"
+   ]
+  },
+  {
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-29T10:25:43Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-29T09:16:32Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "identity"
+   ]
+  },
+  {
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-29T08:42:00Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-29T08:22:46Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-29T08:14:58Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "identity"
+   ]
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T07:50:25Z",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "themes": [
+    "supply-chain",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-29T07:00:55Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "AI is changing cybersecurity from the codebase to the factory floor",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-29T06:30:18Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-29T06:00:41Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Automation overtakes humans in responding to high-impact security incidents",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-29T05:30:17Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-29T05:00:33Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T04:18:04Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T04:07:44Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T03:48:40Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "edge-devices"
+   ]
+  },
+  {
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T03:36:54Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T03:18:00Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T03:17:05Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-29T03:01:25Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "Japan suspends some online services after My Number Portal breach",
    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -137,7 +356,7 @@
    "themes": []
   },
   {
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "source": "The Hacker News",
    "kind": "news",
@@ -322,17 +541,6 @@
    "revision": true
   },
   {
-   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-28T15:47:05Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "Mistral AI discloses breach, asks users to rotate credentials",
    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
    "source": "BleepingComputer",
@@ -487,17 +695,6 @@
    ]
   },
   {
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-28T05:46:55Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
    "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
    "source": "SecurityWeek",
@@ -532,70 +729,11 @@
    ]
   },
   {
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-28T04:34:56Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-28T04:16:20Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-28T03:49:24Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-28T03:04:29Z",
-   "cves": [
-    "CVE-2026-160591"
-   ],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Vodafone data breach exposes banking details of some UK customers",
    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-27T16:40:59Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-27T15:37:46Z",
    "cves": [],
    "themes": [
     "data-breaches"
@@ -613,59 +751,6 @@
    ]
   },
   {
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-26T16:49:38Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-26T15:32:34Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-26T08:47:44Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-26T06:46:11Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-25T12:33:46Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
    "url": "https://isc.sans.edu/diary/rss/33654",
    "source": "SANS ISC",
@@ -673,41 +758,6 @@
    "published": "2026-12-25T10:15:10Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-24T12:34:14Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-24T12:25:47Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-24T12:19:04Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "cloud-saas"
-   ]
   },
   {
    "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
@@ -732,28 +782,6 @@
    ]
   },
   {
-   "title": "Healthcare has the worst record on identity recovery testing",
-   "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-24T05:30:29Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "Mobile phishing on employee devices is up 380%",
-   "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-24T05:00:27Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -768,41 +796,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T09:58:27Z",
-   "cves": [],
-   "themes": [
-    "ransomware",
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T09:18:19Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "edge-devices"
-   ]
-  },
-  {
-   "title": "Google DeepMind adds security checks between AI agents and their actions",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-23T09:06:57Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
   },
   {
    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
@@ -864,24 +857,6 @@
    "revision": false
   },
   {
-   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-   "url": "https://isc.sans.edu/diary/rss/33648",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-22T06:48:16Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-   "url": "https://isc.sans.edu/diary/rss/33646",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-22T02:00:02Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
    "source": "Cisco",
@@ -899,19 +874,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
@@ -919,6 +881,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1113,19 +1088,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1135,6 +1097,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1169,13 +1144,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0333"
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1719,7 +1694,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-28T00:12:37Z",
+  "since": "2026-12-28T10:59:13Z",
   "kev": [
    {
     "cve": "CVE-2026-155261",
@@ -1752,23 +1727,7 @@
   "advisories": [],
   "more": 0
  },
- "trending": [
-  {
-   "cve": "CVE-2026-145459",
-   "count": 2,
-   "sources": [
-    "SecurityWeek",
-    "The Hacker News"
-   ],
-   "kev": true,
-   "latest": {
-    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-    "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-    "source": "SecurityWeek",
-    "published": "2026-12-22T07:06:58Z"
-   }
-  }
- ],
+ "trending": [],
  "epss": {
   "CVE-2026-86934": {
    "epss": 0.10487,
@@ -1973,6 +1932,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-81735",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "published": "2026-12-29T07:50:25Z"
+  },
+  {
    "cve": "CVE-2026-160591",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
@@ -2006,23 +1972,151 @@
    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
    "published": "2026-12-23T16:09:00Z"
-  },
-  {
-   "cve": "CVE-2026-145459",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "published": "2026-12-22T07:06:58Z"
-  },
-  {
-   "cve": "CVE-2026-145459",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "published": "2026-12-22T02:39:40Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "source": "SecurityWeek",
+   "published": "2026-12-29T10:50:00Z",
+   "themes": [
+    "edge-devices",
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "source": "SecurityWeek",
+   "published": "2026-12-29T10:25:43Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-29T09:16:32Z",
+   "themes": [
+    "edge-devices",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "source": "SecurityWeek",
+   "published": "2026-12-29T08:42:00Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "source": "BleepingComputer",
+   "published": "2026-12-29T08:14:58Z",
+   "themes": [
+    "edge-devices",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "source": "The Hacker News",
+   "published": "2026-12-29T07:50:25Z",
+   "themes": [
+    "supply-chain",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+   "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+   "source": "Help Net Security",
+   "published": "2026-12-29T07:00:55Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+   "title": "AI is changing cybersecurity from the codebase to the factory floor",
+   "source": "Help Net Security",
+   "published": "2026-12-29T06:30:18Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "source": "The Hacker News",
+   "published": "2026-12-29T04:18:04Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "source": "The Hacker News",
+   "published": "2026-12-29T04:07:44Z",
+   "themes": [
+    "edge-devices",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:48:40Z",
+   "themes": [
+    "data-breaches",
+    "edge-devices"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:36:54Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:18:00Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:17:05Z",
+   "themes": [
+    "identity",
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "source": "The Hacker News",
+   "published": "2026-12-29T03:01:25Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
    "title": "Japan suspends some online services after My Number Portal breach",
@@ -2052,7 +2146,7 @@
   },
   {
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "source": "The Hacker News",
    "published": "2026-12-28T17:00:39Z",
    "themes": [

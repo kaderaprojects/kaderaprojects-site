@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T00:39:07Z",
- "hash": "40d8bb37c50f0e4d90eb5ae860c62a7574edcd6603e7c8aa55a229bb2527f34a",
+ "updated": "2026-12-30T02:13:48Z",
+ "hash": "d8ed2ce8903f87a28f1a984967f89cd4ca8e825eac728486e3006daa2270ea40",
  "sources": [
   {
    "name": "CISA",
@@ -72,7 +72,7 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 6
+   "items": 5
   }
  ],
  "items": [
@@ -844,13 +844,18 @@
    "themes": []
   },
   {
-   "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-   "url": "https://isc.sans.edu/diary/rss/33652",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-23T02:00:02Z",
-   "cves": [],
-   "themes": []
+   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
   },
   {
    "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
@@ -860,20 +865,6 @@
    "published": "2026-12-23T00:00:00Z",
    "cves": [
     "CVE-2026-111497"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -911,13 +902,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -937,13 +928,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0340"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1125,19 +1116,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1147,6 +1125,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1181,13 +1172,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0333"
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1730,8 +1721,2331 @@
    "ransomware": false
   }
  ],
+ "kev_recent": [
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "date_added": "2026-12-29",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "date_added": "2026-12-29",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "date_added": "2026-12-29",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "date_added": "2026-12-29",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "date_added": "2026-12-28",
+   "due_date": "2026-12-31",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-28",
+   "due_date": "2026-12-31",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "date_added": "2026-12-28",
+   "due_date": "2026-12-31",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "date_added": "2026-12-23",
+   "due_date": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "date_added": "2026-12-22",
+   "due_date": "2026-12-25",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "date_added": "2026-12-22",
+   "due_date": "2026-12-25",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab SQL Injection Vulnerability",
+   "date_added": "2026-12-18",
+   "due_date": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "date_added": "2026-12-17",
+   "due_date": "2026-12-20",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "date_added": "2026-12-17",
+   "due_date": "2026-12-20",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "date_added": "2026-12-17",
+   "due_date": "2026-12-20",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall…",
+   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "vendor": "ADOdb",
+   "product": "ADOdb",
+   "name": "ADOdb SQL Injection Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "name": "Vercel Next.js Improper Authorization Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "vendor": "Apache",
+   "product": "HTTP Server",
+   "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "vendor": "Zyxel",
+   "product": "Multiple Firewalls",
+   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "date_added": "2026-12-15",
+   "due_date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "date_added": "2026-12-15",
+   "due_date": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "date_added": "2026-12-11",
+   "due_date": "2026-12-14",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "date_added": "2026-12-10",
+   "due_date": "2026-12-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "date_added": "2026-12-10",
+   "due_date": "2026-12-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "date_added": "2026-12-10",
+   "due_date": "2026-12-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "date_added": "2026-12-10",
+   "due_date": "2026-12-24",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "date_added": "2026-12-09",
+   "due_date": "2026-12-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "date_added": "2026-12-09",
+   "due_date": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "date_added": "2026-12-09",
+   "due_date": "2026-12-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "date_added": "2026-12-09",
+   "due_date": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "date_added": "2026-12-09",
+   "due_date": "2026-12-12",
+   "ransomware": true
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "date_added": "2026-12-09",
+   "due_date": "2026-12-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "date_added": "2026-12-07",
+   "due_date": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-139934",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "date_added": "2026-12-04",
+   "due_date": "2026-12-07",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "date_added": "2026-12-03",
+   "due_date": "2026-12-17",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "date_added": "2026-11-30",
+   "due_date": "2026-12-03",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-125160",
+   "vendor": "TYPO3",
+   "product": "TYPO3 CMS",
+   "name": "TYPO3 CMS Information Disclosure Vulnerability",
+   "date_added": "2026-11-30",
+   "due_date": "2026-12-14",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-136716",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "date_added": "2026-11-27",
+   "due_date": "2026-11-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-129243",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "date_added": "2026-11-27",
+   "due_date": "2026-11-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-120705",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer XML Injection Vulnerability",
+   "date_added": "2026-11-27",
+   "due_date": "2026-11-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133469",
+   "vendor": "Vates",
+   "product": "Xen Orchestra",
+   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133324",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Not Failing Securely Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133323",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133311",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Weak Authentication Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133303",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab XML Injection Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133275",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-103406",
+   "vendor": "Hewlett Packard Enterprise (HPE)",
+   "product": "Juniper Session Smart Conductor and Session Smart Router",
+   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-41450",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2023-25915",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2023-25914",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+   "date_added": "2026-11-25",
+   "due_date": "2026-11-28",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-132224",
+   "vendor": "Optimizely",
+   "product": "Web Experimentation",
+   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "date_added": "2026-11-24",
+   "due_date": "2026-11-27",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-132165",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Remote Code Execution Vulnerability",
+   "date_added": "2026-11-24",
+   "due_date": "2026-11-27",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-131914",
+   "vendor": "Idunno",
+   "product": "AntiCsrf",
+   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+   "date_added": "2026-11-24",
+   "due_date": "2026-11-27",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-134624",
+   "vendor": "N-able",
+   "product": "MailAssure",
+   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+   "date_added": "2026-11-23",
+   "due_date": "2026-11-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133968",
+   "vendor": "Project MONAI",
+   "product": "MONAI Label",
+   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "date_added": "2026-11-23",
+   "due_date": "2026-11-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-76466",
+   "vendor": "Cisco",
+   "product": "Expressway Series",
+   "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+   "date_added": "2026-11-20",
+   "due_date": "2026-11-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-129448",
+   "vendor": "Apache",
+   "product": "Roller",
+   "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
+   "date_added": "2026-11-20",
+   "due_date": "2026-11-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-123890",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-11-20",
+   "due_date": "2026-11-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-42884",
+   "vendor": "SAP",
+   "product": "NetWeaver",
+   "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+   "date_added": "2026-11-20",
+   "due_date": "2026-11-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-90817",
+   "vendor": "Vanderbilt University",
+   "product": "Research Electronic Data Capture (REDCap)",
+   "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+   "date_added": "2026-11-18",
+   "due_date": "2026-11-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-90436",
+   "vendor": "Apache",
+   "product": "Axis",
+   "name": "Apache Axis Unsafe Reflection Vulnerability",
+   "date_added": "2026-11-18",
+   "due_date": "2026-11-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-40217",
+   "vendor": "BerriAI",
+   "product": "LiteLLM",
+   "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+   "date_added": "2026-11-18",
+   "due_date": "2026-12-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-10441",
+   "vendor": "Synology",
+   "product": "DiskStation Manager (DSM)",
+   "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+   "date_added": "2026-11-18",
+   "due_date": "2026-11-21",
+   "ransomware": true
+  },
+  {
+   "cve": "CVE-2026-115731",
+   "vendor": "Perforce",
+   "product": "Puppet Enterprise",
+   "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+   "date_added": "2026-11-17",
+   "due_date": "2026-12-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-123039",
+   "vendor": "Check Point",
+   "product": "Multiple Products",
+   "name": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "date_added": "2026-11-13",
+   "due_date": "2026-11-16",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-114713",
+   "vendor": "UnrealIRCd",
+   "product": "UnrealIRCd",
+   "name": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+   "date_added": "2026-11-13",
+   "due_date": "2026-11-16",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-20320",
+   "vendor": "Cisco",
+   "product": "BroadWorks",
+   "name": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-24",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-125350",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Use-After-Free Vulnerability",
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-24",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-124194",
+   "vendor": "Microsoft",
+   "product": "Office",
+   "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-24",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-116606",
+   "vendor": "Barracuda Networks",
+   "product": "Barracuda Email Security Gateway (ESG)",
+   "name": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-111793",
+   "vendor": "Openwave Messaging Limited",
+   "product": "Webtop Media Transcoder",
+   "name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-24",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-111560",
+   "vendor": "Barracuda Networks",
+   "product": "Multiple Products",
+   "name": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-123218",
+   "vendor": "IBM",
+   "product": "Aspera Faspex",
+   "name": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
+   "date_added": "2026-11-09",
+   "due_date": "2026-11-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-123158",
+   "vendor": "OpenBSD",
+   "product": "OpenSSH",
+   "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+   "date_added": "2026-11-09",
+   "due_date": "2026-11-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-116779",
+   "vendor": "SignalWire",
+   "product": "FreeSwitch",
+   "name": "SignalWire FreeSwitch Code Injection Vulnerability",
+   "date_added": "2026-11-09",
+   "due_date": "2026-11-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-102895",
+   "vendor": "GPUStack",
+   "product": "GPUStack",
+   "name": "GPUStack Improper Authentication Vulnerability",
+   "date_added": "2026-11-09",
+   "due_date": "2026-11-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-19868",
+   "vendor": "SonicWall",
+   "product": "SonicOS SSLVPN",
+   "name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
+   "date_added": "2026-11-06",
+   "due_date": "2026-11-20",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-27834",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Improper Authentication Vulnerability",
+   "date_added": "2026-11-04",
+   "due_date": "2026-11-18",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-119977",
+   "vendor": "WordPress",
+   "product": "WordPress Core",
+   "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
+   "date_added": "2026-11-03",
+   "due_date": "2026-11-06",
+   "ransomware": false
+  }
+ ],
+ "adv_store": [
+  {
+   "title": "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-87709"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-83830"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-69898"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-69720"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-69617"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-69386"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-62703"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-62701"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-122560"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-122505"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-119872"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-119856 Win32k Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-29T16:00:00Z",
+   "cves": [
+    "CVE-2026-119856"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-96921"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-96912"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-96016 Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-96016"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-88134"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-88115"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-85834 Windows TCP/IP Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-85834"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-85829 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-85829"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-85814"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-85809"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-85365 Servicing Stack Updates Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-85365"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-85318"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-84018"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-83904"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-83895"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-83685"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-83650"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-83634 Windows BitLocker Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-83634"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-72982"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-72940"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-72934"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-71352"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-71336"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-71334 Windows NFS Portmapper Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-71334"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-70584"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-70583 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70583",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-70583"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-70294 Win32k Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-70294"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-70252"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-70167 Windows Domain Name Service Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-70167"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-70127"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-70054"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69918"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69896"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69875"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69841"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69675"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69625"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69620"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69619"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69618"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69591 Windows NTFS Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69591",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69591"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69582"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69577"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69572"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69532 Windows NTFS Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69532"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69510"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69470 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69470"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69447 Windows Audio Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69447",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69447"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69372 Windows Network File System Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69372",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69372"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69368 Windows Overlay Filter Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69368"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69342 Windows DHCP Server Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69342",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69342"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69331 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69331",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69331"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69314"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69301 Windows Win32k Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69301"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69283 Windows CD-ROM Driver Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69283"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69270 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69270"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-69266"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-65787"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-62801"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-62783"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-62748"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-62695"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-62688"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-61939"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-61359 Windows Storage Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61359",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-61359"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-59127"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-56172"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-54115 Windows Message Queuing (MSMQ) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54115",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-54115"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-50485 Windows Hyper-V Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50485",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-50485"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-50453 Windows USB Audio Class Driver Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50453",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-50453"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-50451 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50451",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-50451"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-50333 Windows Spaceport.sys Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50333",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-50333"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-122920"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-119829"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-119825"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-111294"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108403",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-28T16:00:00Z",
+   "cves": [
+    "CVE-2026-108403"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-24T10:14:00Z",
+   "cves": [],
+   "rating": "Informational",
+   "cvss": "",
+   "products": [],
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-23T16:00:00Z",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-23T16:00:00Z",
+   "cves": [
+    "CVE-2026-126983"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "products": [],
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "products": [],
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-22T16:00:00Z",
+   "cves": [
+    "CVE-2026-96321"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-22T16:00:00Z",
+   "cves": [
+    "CVE-2026-105537"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "source": "Cisco",
+   "kind": "advisory",
+   "published": "2026-12-21T21:31:42Z",
+   "cves": [
+    "CVE-2026-113425",
+    "CVE-2026-121810",
+    "CVE-2026-123007",
+    "CVE-2026-123633",
+    "CVE-2026-123634"
+   ],
+   "rating": "High",
+   "cvss": "",
+   "products": [],
+   "revision": false
+  }
+ ],
  "last24": {
-  "since": "2026-12-29T00:39:07Z",
+  "since": "2026-12-29T02:13:48Z",
   "kev": [
    {
     "cve": "CVE-2026-52728",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T10:46:18Z",
- "hash": "dda4b0ab5e71c335135bc3945f3bcd34467a03b6d6765818967659e159935756",
+ "updated": "2026-12-30T23:07:57Z",
+ "hash": "059e363b2ec8faff2ea7de5905c6ec81518b3492effcd77b12216951eda5cdc5",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,232 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 4
+   "items": 5
   }
  ],
  "items": [
+  {
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T22:47:28Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-30T22:00:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-30T20:52:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-30T19:55:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-30T18:30:00Z",
+   "cves": [],
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-30T17:34:33Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T16:31:42Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-30T16:00:00Z",
+   "cves": [
+    "CVE-2026-142746"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-30T16:00:00Z",
+   "cves": [
+    "CVE-2026-145337"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": true
+  },
+  {
+   "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+   "url": "https://isc.sans.edu/diary/rss/33662",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-30T15:45:03Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T15:26:18Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas"
+   ]
+  },
+  {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-30T15:18:58Z",
+   "cves": [
+    "CVE-2026-19490"
+   ],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-30T15:07:26Z",
+   "cves": [
+    "CVE-2026-162355"
+   ],
+   "themes": [
+    "edge-devices",
+    "identity"
+   ]
+  },
+  {
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T13:58:29Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Slovakia confirms cyberattack on government systems",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-30T13:15:00Z",
+   "cves": [],
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T13:10:18Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T12:51:52Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "kind": "advisory",
+   "published": "2026-12-30T12:00:00Z",
+   "cves": [
+    "CVE-2026-13403",
+    "CVE-2026-94182",
+    "CVE-2026-107101",
+    "CVE-2026-107105",
+    "CVE-2026-149566",
+    "CVE-2026-160616"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-30T11:42:48Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
   {
    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
@@ -233,15 +455,6 @@
    "themes": []
   },
   {
-   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-29T21:19:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
    "source": "BleepingComputer",
@@ -250,17 +463,6 @@
    "cves": [],
    "themes": [
     "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-   "url": "https://therecord.media/playstation-privacy-policy-ai",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-29T19:45:00Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
    ]
   },
   {
@@ -287,15 +489,6 @@
    "themes": [
     "ai-security"
    ]
-  },
-  {
-   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-   "url": "https://therecord.media/starlink-hack-vienna-students",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-29T16:45:00Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -444,43 +637,6 @@
    "revision": true
   },
   {
-   "title": "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-29T16:00:00Z",
-   "cves": [
-    "CVE-2026-69617"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": true
-  },
-  {
-   "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-29T16:00:00Z",
-   "cves": [
-    "CVE-2026-69720"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": true
-  },
-  {
-   "title": "Testing environment for two AI models penetrated by attacker, Google says",
-   "url": "https://therecord.media/google-gemini-cyberattack-ai",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-29T15:45:00Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
    "url": "https://isc.sans.edu/diary/rss/33660",
    "source": "SANS ISC",
@@ -499,29 +655,6 @@
    "themes": [
     "ai-security",
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Hidden Claude Code data collector used on less than 10% of users",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T14:43:10Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Citrix says breach exposed customers’ device management credentials",
-   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-29T13:30:00Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "identity"
    ]
   },
   {
@@ -570,17 +703,6 @@
    ]
   },
   {
-   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T12:28:42Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "A Defensive Framework to Mitigate Agentic Attacks",
    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
    "source": "The Hacker News",
@@ -589,18 +711,6 @@
    "cves": [],
    "themes": [
     "ai-security"
-   ]
-  },
-  {
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T12:03:05Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "policy"
    ]
   },
   {
@@ -629,15 +739,6 @@
    "themes": []
   },
   {
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T10:56:50Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
    "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
    "source": "SecurityWeek",
@@ -657,55 +758,6 @@
    "published": "2026-12-29T10:25:43Z",
    "cves": [],
    "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T09:16:32Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "identity"
-   ]
-  },
-  {
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-29T08:42:00Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T08:14:58Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "identity"
-   ]
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T07:50:25Z",
-   "cves": [
-    "CVE-2026-81735"
-   ],
-   "themes": [
-    "supply-chain",
     "vulnerabilities"
    ]
   },
@@ -757,28 +809,6 @@
    "published": "2026-12-29T05:00:33Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T04:18:04Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-28T22:51:08Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -839,6 +869,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -847,19 +890,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -897,19 +927,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -917,6 +934,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0332"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1021,20 +1051,6 @@
    "published": "2026-12-17T12:00:00Z",
    "cves": [
     "CVE-2026-147536"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "Tenda Technology Co. HG15",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-12-17T12:00:00Z",
-   "cves": [
-    "CVE-2026-134905",
-    "CVE-2026-146410"
    ],
    "rating": "",
    "cvss": "",
@@ -1167,13 +1183,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0334"
+    "CVE-2026-0333"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1355,6 +1371,78 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-52728",
    "vendor": "pluginsGLPI",
@@ -1642,81 +1730,81 @@
    "date_added": "2026-12-16",
    "due_date": "2026-12-19",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall…",
-   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-120017",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-54249",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-30",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-46337",
-   "vendor": "ADOdb",
-   "product": "ADOdb",
-   "name": "ADOdb SQL Injection Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4576",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4388",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4123",
-   "vendor": "Grafana",
-   "product": "Grafana",
-   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-30",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-29927",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
   }
  ],
  "kev_recent": [
+  {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "date_added": "2026-12-30",
+   "due_date": "2027-01-02",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-52728",
    "vendor": "pluginsGLPI",
@@ -2691,6 +2779,34 @@
   }
  ],
  "adv_store": [
+  {
+   "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-30T16:00:00Z",
+   "cves": [
+    "CVE-2026-145337"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
+  {
+   "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+   "source": "Microsoft MSRC",
+   "kind": "advisory",
+   "published": "2026-12-30T16:00:00Z",
+   "cves": [
+    "CVE-2026-142746"
+   ],
+   "rating": "",
+   "cvss": "",
+   "products": [],
+   "revision": true
+  },
   {
    "title": "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
@@ -4040,8 +4156,80 @@
   }
  ],
  "last24": {
-  "since": "2026-12-29T10:46:18Z",
+  "since": "2026-12-29T23:07:57Z",
   "kev": [
+   {
+    "cve": "CVE-2026-94182",
+    "vendor": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-160619",
+    "vendor": "PaperCut",
+    "product": "MF",
+    "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-160618",
+    "vendor": "PaperCut",
+    "product": "NG/MF",
+    "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-160616",
+    "vendor": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-149566",
+    "vendor": "Broadcom",
+    "product": "VMware vCenter",
+    "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-13403",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-107105",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": false
+   },
+   {
+    "cve": "CVE-2026-107101",
+    "vendor": "Trellix",
+    "product": "Trellix HX Console",
+    "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": false
+   },
    {
     "cve": "CVE-2026-52728",
     "vendor": "pluginsGLPI",
@@ -4100,208 +4288,222 @@
   }
  ],
  "epss": {
+  "CVE-2026-94182": {
+   "epss": 0.0076,
+   "percentile": 0.5711,
+   "date": "2026-12-30"
+  },
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96012,
-   "date": "2026-12-29"
+   "percentile": 0.96024,
+   "date": "2026-12-30"
   },
   "CVE-2026-81735": {
-   "epss": 0.00547,
-   "percentile": 0.47142,
-   "date": "2026-12-29"
+   "epss": 0.00558,
+   "percentile": 0.47802,
+   "date": "2026-12-30"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77703,
-   "date": "2026-12-29"
+   "percentile": 0.77742,
+   "date": "2026-12-30"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74863,
-   "date": "2026-12-29"
+   "percentile": 0.74903,
+   "date": "2026-12-30"
   },
   "CVE-2026-52728": {
-   "epss": 0.00685,
-   "percentile": 0.54233,
-   "date": "2026-12-29"
+   "epss": 0.02113,
+   "percentile": 0.82953,
+   "date": "2026-12-30"
   },
   "CVE-2026-41225": {
-   "epss": 0.0086,
-   "percentile": 0.60384,
-   "date": "2026-12-29"
+   "epss": 0.00879,
+   "percentile": 0.61004,
+   "date": "2026-12-30"
   },
   "CVE-2026-161211": {
-   "epss": 0.02955,
-   "percentile": 0.87987,
-   "date": "2026-12-29"
+   "epss": 0.06258,
+   "percentile": 0.9396,
+   "date": "2026-12-30"
+  },
+  "CVE-2026-160619": {
+   "epss": 0.01479,
+   "percentile": 0.75516,
+   "date": "2026-12-30"
+  },
+  "CVE-2026-160618": {
+   "epss": 0.00613,
+   "percentile": 0.5077,
+   "date": "2026-12-30"
+  },
+  "CVE-2026-160616": {
+   "epss": 0.0054,
+   "percentile": 0.46749,
+   "date": "2026-12-30"
   },
   "CVE-2026-156442": {
    "epss": 0.02174,
-   "percentile": 0.83412,
-   "date": "2026-12-29"
+   "percentile": 0.8344,
+   "date": "2026-12-30"
   },
   "CVE-2026-156441": {
    "epss": 0.03033,
-   "percentile": 0.88287,
-   "date": "2026-12-29"
+   "percentile": 0.88307,
+   "date": "2026-12-30"
   },
   "CVE-2026-155261": {
-   "epss": 0.01396,
-   "percentile": 0.74061,
-   "date": "2026-12-29"
+   "epss": 0.01601,
+   "percentile": 0.77337,
+   "date": "2026-12-30"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48439,
-   "date": "2026-12-29"
+   "percentile": 0.48447,
+   "date": "2026-12-30"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88632,
-   "date": "2026-12-29"
+   "percentile": 0.88652,
+   "date": "2026-12-30"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79109,
-   "date": "2026-12-29"
+   "percentile": 0.79144,
+   "date": "2026-12-30"
   },
   "CVE-2026-154269": {
    "epss": 0.23955,
-   "percentile": 0.97956,
-   "date": "2026-12-29"
+   "percentile": 0.9796,
+   "date": "2026-12-30"
   },
   "CVE-2026-152654": {
-   "epss": 0.02665,
-   "percentile": 0.86638,
-   "date": "2026-12-29"
+   "epss": 0.02702,
+   "percentile": 0.86853,
+   "date": "2026-12-30"
   },
   "CVE-2026-152079": {
    "epss": 0.03171,
-   "percentile": 0.88791,
-   "date": "2026-12-29"
+   "percentile": 0.88812,
+   "date": "2026-12-30"
   },
   "CVE-2026-152070": {
    "epss": 0.00916,
-   "percentile": 0.62082,
-   "date": "2026-12-29"
+   "percentile": 0.62127,
+   "date": "2026-12-30"
   },
   "CVE-2026-151754": {
    "epss": 0.07256,
-   "percentile": 0.94667,
-   "date": "2026-12-29"
+   "percentile": 0.94683,
+   "date": "2026-12-30"
+  },
+  "CVE-2026-149566": {
+   "epss": 0.01263,
+   "percentile": 0.71444,
+   "date": "2026-12-30"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.9074,
-   "date": "2026-12-29"
+   "percentile": 0.90757,
+   "date": "2026-12-30"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73711,
-   "date": "2026-12-29"
+   "percentile": 0.73752,
+   "date": "2026-12-30"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85355,
-   "date": "2026-12-29"
+   "percentile": 0.85381,
+   "date": "2026-12-30"
   },
   "CVE-2026-146859": {
    "epss": 0.0556,
-   "percentile": 0.93289,
-   "date": "2026-12-29"
+   "percentile": 0.93304,
+   "date": "2026-12-30"
   },
   "CVE-2026-146857": {
    "epss": 0.01634,
-   "percentile": 0.77781,
-   "date": "2026-12-29"
+   "percentile": 0.7782,
+   "date": "2026-12-30"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
    "percentile": 0.9964,
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   "CVE-2026-145459": {
    "epss": 0.01835,
-   "percentile": 0.80235,
-   "date": "2026-12-29"
+   "percentile": 0.80265,
+   "date": "2026-12-30"
   },
   "CVE-2026-144980": {
    "epss": 0.01298,
-   "percentile": 0.72126,
-   "date": "2026-12-29"
+   "percentile": 0.72168,
+   "date": "2026-12-30"
   },
   "CVE-2026-142383": {
    "epss": 0.78185,
-   "percentile": 0.99593,
-   "date": "2026-12-29"
+   "percentile": 0.99594,
+   "date": "2026-12-30"
   },
   "CVE-2026-139968": {
-   "epss": 0.08812,
-   "percentile": 0.95464,
-   "date": "2026-12-29"
+   "epss": 0.09362,
+   "percentile": 0.95677,
+   "date": "2026-12-30"
   },
   "CVE-2026-138442": {
    "epss": 0.03327,
-   "percentile": 0.89325,
-   "date": "2026-12-29"
+   "percentile": 0.89343,
+   "date": "2026-12-30"
+  },
+  "CVE-2026-13403": {
+   "epss": 0.00679,
+   "percentile": 0.54019,
+   "date": "2026-12-30"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87644,
-   "date": "2026-12-29"
-  },
-  "CVE-2026-131524": {
-   "epss": 0.15465,
-   "percentile": 0.96993,
-   "date": "2026-12-29"
+   "percentile": 0.87665,
+   "date": "2026-12-30"
   },
   "CVE-2026-125615": {
    "epss": 0.8246,
    "percentile": 0.99675,
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
-  "CVE-2026-120017": {
-   "epss": 0.01286,
-   "percentile": 0.71871,
-   "date": "2026-12-29"
+  "CVE-2026-107105": {
+   "epss": 0.00798,
+   "percentile": 0.58412,
+   "date": "2026-12-30"
   },
-  "CVE-2025-54249": {
-   "epss": 0.28867,
-   "percentile": 0.98252,
-   "date": "2026-12-29"
-  },
-  "CVE-2025-46337": {
-   "epss": 0.01602,
-   "percentile": 0.77306,
-   "date": "2026-12-29"
-  },
-  "CVE-2025-4576": {
-   "epss": 0.03507,
-   "percentile": 0.89857,
-   "date": "2026-12-29"
-  },
-  "CVE-2025-4388": {
-   "epss": 0.17143,
-   "percentile": 0.9726,
-   "date": "2026-12-29"
-  },
-  "CVE-2025-4123": {
-   "epss": 0.9881,
-   "percentile": 0.99928,
-   "date": "2026-12-29"
-  },
-  "CVE-2025-29927": {
-   "epss": 0.99026,
-   "percentile": 0.99932,
-   "date": "2026-12-29"
+  "CVE-2026-107101": {
+   "epss": 0.00808,
+   "percentile": 0.58717,
+   "date": "2026-12-30"
   },
   "CVE-2020-15175": {
-   "epss": 0.69859,
-   "percentile": 0.99401,
-   "date": "2026-12-29"
+   "epss": 0.69753,
+   "percentile": 0.994,
+   "date": "2026-12-30"
   }
  },
  "mentions": [
+  {
+   "cve": "CVE-2026-19490",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "published": "2026-12-30T15:18:58Z"
+  },
+  {
+   "cve": "CVE-2026-162355",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "published": "2026-12-30T15:07:26Z"
+  },
   {
    "cve": "CVE-2020-15175",
    "source": "The Hacker News",
@@ -4367,6 +4569,127 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T22:47:28Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "source": "The Record",
+   "published": "2026-12-30T19:55:00Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "source": "The Record",
+   "published": "2026-12-30T18:30:00Z",
+   "themes": [
+    "ransomware"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "source": "SecurityWeek",
+   "published": "2026-12-30T17:34:33Z",
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T16:31:42Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T15:26:18Z",
+   "themes": [
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "source": "The Hacker News",
+   "published": "2026-12-30T15:18:58Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "source": "The Hacker News",
+   "published": "2026-12-30T15:07:26Z",
+   "themes": [
+    "edge-devices",
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T13:58:29Z",
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "source": "The Record",
+   "published": "2026-12-30T13:15:00Z",
+   "themes": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T13:10:18Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T12:51:52Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "source": "The Hacker News",
+   "published": "2026-12-30T11:42:48Z",
+   "themes": [
+    "identity"
+   ]
+  },
   {
    "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
    "title": "Oscar Health Data Breaches Impact 8.1 Million People",

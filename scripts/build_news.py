@@ -86,6 +86,17 @@ EPSS_NUM_RE = re.compile(r"(?:0(?:\.\d{1,12})?|1(?:\.0{1,12})?)")
 # Trending CVEs: distinct news sources naming a CVE in the last 7 days.
 TRENDING_MIN_SOURCES = 2
 TRENDING_MAX = 10
+MENTION_KEEP_DAYS = 9   # the store keeps a little more than a week so a full Sunday-to-Saturday week fits
+
+# Automatic weekly box: facts only, built from the KEV catalog, vendor advisories and news mentions.
+# From this Sunday (Eastern time) on, the front-page box is generated each week and the hand-written
+# content/weekly.html is no longer used. Earlier hand-written weeks stay in the archive.
+WEEKLY_AUTO_START = "2027-01-03"
+WEEK_KEV_MAX = 30
+WEEK_ADV_MAX = 10
+WEEK_TREND_MAX = 5
+ADV_STORE_DAYS = 10
+AUTO_MARK = "<!-- auto-weekly: generated from data, do not edit by hand -->"
 
 # Patch Tuesday pages from Microsoft's own CVRF API.
 MSRC_UPDATES = "https://api.msrc.microsoft.com/cvrf/v3.0/updates"
@@ -330,7 +341,7 @@ def build_kev(data, now):
     out.sort(key=lambda k: (k["date_added"], k["cve"]), reverse=True)
     all_ids = sorted({(v.get("cveID") or "").upper() for v in doc.get("vulnerabilities", [])
                       if CVE_RE.fullmatch((v.get("cveID") or "").upper())})
-    return out[:40], all_ids
+    return out[:40], all_ids, out
 
 
 def build_last24(items, kev, kev_ids, now):
@@ -409,7 +420,7 @@ def news_mentions(items):
 
 def merge_mentions(previous, fresh, now):
     """Keep a rolling 7-day record of which news source named which CVE."""
-    cutoff = (now - timedelta(days=NEWS_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cutoff = (now - timedelta(days=MENTION_KEEP_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
     ceiling = (now + timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
     merged = {}
     for m in list(previous) + list(fresh):
@@ -426,7 +437,8 @@ def merge_mentions(previous, fresh, now):
     return sorted(merged.values(), key=lambda m: (m["published"], m["cve"], m["source"]), reverse=True)
 
 
-def build_trending(mentions, kev_ids):
+def group_mentions(mentions, kev_ids, limit):
+    """CVE IDs named by at least two news sources, most sources first."""
     by_cve = {}
     for m in mentions:  # newest first, so the first one seen per source is its latest
         by_cve.setdefault(m["cve"], {}).setdefault(m["source"], m)
@@ -441,7 +453,172 @@ def build_trending(mentions, kev_ids):
                      "latest": {"title": latest["title"], "url": latest["url"],
                                 "source": latest["source"], "published": latest["published"]}})
     rows.sort(key=lambda r: (r["count"], r["latest"]["published"]), reverse=True)
-    return rows[:TRENDING_MAX]
+    return rows[:limit]
+
+
+def build_trending(mentions, kev_ids, now):
+    cutoff = (now - timedelta(days=NEWS_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return group_mentions([m for m in mentions if m["published"] >= cutoff], kev_ids, TRENDING_MAX)
+
+
+# ---------------------------------------------------------------- automatic weekly box
+
+def merge_adv_store(previous, fresh, now):
+    """Keep about ten days of vendor advisories, so a full week can be summed up on Sunday."""
+    cutoff = (now - timedelta(days=ADV_STORE_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ceiling = (now + timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    merged = {}
+    for i in list(previous) + list(fresh):
+        try:
+            if i.get("kind", "advisory") != "advisory" or i["source"] not in LAST24_SOURCES:
+                continue
+            if not safe_url(i["url"]) or not (cutoff <= i["published"] <= ceiling):
+                continue
+            merged[i["url"]] = {
+                "title": clean_text(i["title"], 300), "url": i["url"], "source": i["source"],
+                "kind": "advisory", "published": i["published"],
+                "cves": [c for c in (i.get("cves") or []) if CVE_RE.fullmatch(c)][:12],
+                "rating": clean_text(i.get("rating") or "", 20), "cvss": clean_text(i.get("cvss") or "", 5),
+                "products": [clean_text(x, 60) for x in (i.get("products") or [])][:5],
+                "revision": bool(i.get("revision"))}
+        except (KeyError, TypeError, AttributeError):
+            continue
+    return sorted(merged.values(), key=lambda i: (i["published"], i["url"]), reverse=True)
+
+
+def week_sunday(now):
+    """The Sunday (Eastern time) that starts the current week."""
+    day = now.astimezone(ET_ZONE).date()
+    return day - timedelta(days=(day.weekday() + 1) % 7)
+
+
+def et_day(iso):
+    return datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ET_ZONE).date().isoformat()
+
+
+def build_week(sunday, kev_recent, kev_ids, adv_store, mentions):
+    """Facts for the seven days before this Sunday, Sunday through Saturday, Eastern time."""
+    start = (sunday - timedelta(days=7)).isoformat()
+    end = (sunday - timedelta(days=1)).isoformat()
+    kev = sorted([k for k in kev_recent if start <= k["date_added"] <= end],
+                 key=lambda k: (k["date_added"], k["cve"]), reverse=True)
+    kev_set = set(kev_ids)
+    adv = [dict(i) for i in adv_store if not i.get("revision") and start <= et_day(i["published"]) <= end]
+    for i in adv:
+        i["kev_cves"] = [c for c in i["cves"] if c in kev_set]
+
+    def score(i):
+        rank = RANK.get(i.get("rating", "").lower(), 0)
+        if not rank and i.get("cvss"):
+            v = float(i["cvss"])
+            rank = 4 if v >= 9 else 3 if v >= 7 else 2 if v >= 4 else 1
+        return (1 if i["kev_cves"] else 0, rank, i["published"])
+
+    adv.sort(key=score, reverse=True)
+    trend = group_mentions([m for m in mentions if start <= et_day(m["published"]) <= end],
+                           kev_ids, WEEK_TREND_MAX)
+    return {"sunday": sunday.isoformat(), "start": start, "end": end, "kev": kev,
+            "advisories": adv[:WEEK_ADV_MAX], "adv_total": len(adv), "trending": trend}
+
+
+def plural(n, one, many):
+    if n == 0:
+        return "no %s" % many
+    return "%d %s" % (n, one if n == 1 else many)
+
+
+def render_week_advisory(item, epss=None):
+    facts = []
+    if item.get("kev_cves"):
+        facts.append(fact("In CISA KEV: %s" % ", ".join(item["kev_cves"]), hot=True))
+    if item.get("rating"):
+        facts.append(fact("Vendor severity: %s" % item["rating"]))
+    if item.get("cvss"):
+        facts.append(fact("CVSS 3 score: %s" % item["cvss"]))
+    if item.get("products"):
+        facts.append(fact("Affected: %s" % ", ".join(item["products"])))
+    title = SEVERITY_TAG_RE.sub("", item["title"]) or item["title"]
+    return (
+        '<li class="l24-item">'
+        '<div class="meta"><span class="tag tag-advisory">Advisory</span>'
+        '<span class="src">%s</span><time datetime="%s">%s ET</time></div>'
+        '<p class="kev-name"><a href="%s">%s</a></p>%s%s</li>'
+    ) % (
+        e(item["source"]), e(item["published"]), e(fmt_dt(item["published"])),
+        e(item["url"]), e(title),
+        '<p class="facts">%s</p>' % "".join(facts) if facts else "",
+        cve_links(item["cves"], epss),
+    )
+
+
+def render_week_box(week, epss, sample=False):
+    """The weekly box from data only. Every sentence is a fixed template filled with counts and dates."""
+    sunday = datetime.strptime(week["sunday"], "%Y-%m-%d").date()
+    nxt = sunday + timedelta(days=7)
+    start = datetime.strptime(week["start"], "%Y-%m-%d")
+    end = datetime.strptime(week["end"], "%Y-%m-%d")
+    title = "Week of %s to %s, %d" % (sunday.strftime("%b %-d"), nxt.strftime("%b %-d"), nxt.year)
+    window = "%s to %s" % (start.strftime("%A, %b %-d, %Y"), end.strftime("%A, %b %-d, %Y"))
+
+    kev, adv, trend = week["kev"], week["advisories"], week["trending"]
+    ransom = sum(1 for k in kev if k["ransomware"])
+    lede = "From %s (Eastern time), CISA added %s to its Known Exploited Vulnerabilities catalog" % (
+        window, plural(len(kev), "vulnerability", "vulnerabilities"))
+    lede += ", %d with known ransomware use." % ransom if ransom else "."
+    lede += " Microsoft, Cisco, Palo Alto Networks and Fortinet published %s." % plural(
+        week["adv_total"], "new advisory", "new advisories")
+    if trend:
+        lede += " %s named by two or more news sources." % plural(len(trend), "CVE was", "CVEs were")
+    else:
+        lede += " No CVE was named by more than one news source."
+
+    shown_kev = kev[:WEEK_KEV_MAX]
+    kev_html = ('<ul class="kev-list">%s</ul>' % "".join(render_kev(k, epss) for k in shown_kev)) if kev else (
+        '<p>No additions to the catalog in this week.</p>')
+    if len(kev) > len(shown_kev):
+        kev_html += '<p class="weekly-more">%d more added this week are listed in the catalog.</p>' % (len(kev) - len(shown_kev))
+    used = [k["cve"] for k in kev] + [c for i in adv for c in i["cves"]] + [r["cve"] for r in trend]
+    days = sorted({(epss or {})[c]["date"] for c in used if (epss or {}).get(c)})
+    epss_note = " EPSS scores from <a href=\"https://www.first.org/epss/\">FIRST</a>, as of %s." % e(fmt_long_day(days[-1])) if days else ""
+
+    adv_html = ('<ul class="l24-list">%s</ul>' % "".join(render_week_advisory(i, epss) for i in adv)) if adv else (
+        '<p>No new advisories from these four vendors in this week.</p>')
+    if week["adv_total"] > len(adv):
+        adv_html += '<p class="weekly-more">%d more advisories from these vendors are not shown. KEV-listed and higher-severity advisories come first.</p>' % (
+            week["adv_total"] - len(adv))
+
+    if trend:
+        rows = []
+        for r in trend:
+            flag = '<span class="flag">In CISA KEV</span>' if r["kev"] else ""
+            latest = r["latest"]
+            rows.append(
+                '<li class="trend"><div class="trend-top">%s<span class="trend-count">%d sources</span>%s</div>'
+                '<p class="trend-latest">Latest: <a href="%s">%s</a> <span class="src">%s</span></p></li>' % (
+                    cve_link(r["cve"], epss), r["count"], flag,
+                    e(latest["url"]), e(latest["title"]), e(latest["source"])))
+        trend_html = '<ol class="trend-list">%s</ol>' % "".join(rows)
+    else:
+        trend_html = "<p>No CVE was named by more than one news source in this week.</p>"
+
+    kicker = "Sample: the week in security, built from data" if sample else "The week in security"
+    return "\n".join([
+        AUTO_MARK,
+        '<p class="weekly-kicker">%s</p>' % e(kicker),
+        '<h2 class="weekly-title">%s</h2>' % e(title),
+        '<p class="weekly-lede">%s</p>' % e(lede),
+        '<p class="weekly-more">Built automatically from the CISA KEV catalog, vendor advisories and news headlines, as each source states it. No commentary.</p>',
+        "",
+        "<h3>Added to the CISA KEV catalog</h3>",
+        kev_html,
+        '<p class="weekly-more">Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>.%s Each CVE links to its CVE Sentinel page.</p>' % epss_note,
+        "",
+        "<h3>Vendor advisories</h3>",
+        adv_html,
+        "",
+        "<h3>Most-reported CVEs in the news</h3>",
+        trend_html,
+    ])
 
 
 # ---------------------------------------------------------------- themes
@@ -1165,7 +1342,7 @@ def render_index(doc, now):
         kev_note = "No additions to the CISA catalog in the last 7 days. Most recent entries:"
         kev_list = doc["kev"][:8]
 
-    weekly = load_weekly()
+    weekly = doc.get("_weekly") or ""
     n_news, n_adv = balance_columns(est_weekly(weekly), est_side_fixed(doc, kev_list), all_news, all_adv)
     news, advisories = all_news[:n_news], all_adv[:n_adv]
     themed = doc.get("themed") or []
@@ -1437,12 +1614,14 @@ def main(argv):
     themes_hash = load_themes()
     retag = previous.get("themes_hash") != themes_hash
 
-    items, status, ok, all_news = [], [], 0, []
+    items, status, ok, all_news, all_adv = [], [], 0, [], []
     for source in config["feeds"]:
         try:
             got = build_items(source, fetch(source["url"], fixtures), now)
             if source["kind"] == "news":
                 all_news.extend(got)
+            else:
+                all_adv.extend(got)
             got = got[: PER_SOURCE[source["kind"]]]
             items.extend(got)
             ok += 1
@@ -1455,12 +1634,13 @@ def main(argv):
         print("%-20s %s" % (source["name"], status[-1]["status"] + " (%d)" % status[-1]["items"]))
 
     try:
-        kev, kev_ids = build_kev(fetch(config["kev"]["url"], fixtures), now)
+        kev, kev_ids, kev_recent = build_kev(fetch(config["kev"]["url"], fixtures), now)
         ok += 1
         print("%-20s ok (%d recent)" % ("CISA KEV", len(kev)))
     except Exception as exc:
         kev = previous.get("kev", [])
-        kev_ids = [k["cve"] for k in kev]
+        kev_recent = previous.get("kev_recent") or kev
+        kev_ids = [k["cve"] for k in kev_recent]
         print("%-20s failed, kept previous (%s)" % ("CISA KEV", type(exc).__name__))
 
     if ok == 0 and not previous.get("items"):
@@ -1501,22 +1681,56 @@ def main(argv):
     picked = [[k["cve"] for k in last24["kev"]], [i["url"] for i in last24["advisories"]], last24["more"]]
     # An empty box says "as of <time>", so refresh it on every run while it is empty.
     stamp = now.isoformat() if not (last24["kev"] or last24["advisories"]) else ""
-    weekly_text = load_weekly()
-    weekly_entries = archive_weekly(weekly_text)
-
     mentions = merge_mentions(previous.get("mentions") or [], news_mentions(all_news), now)
-    trending = build_trending(mentions, kev_ids)
+    trending = build_trending(mentions, kev_ids, now)
+    adv_store = merge_adv_store(previous.get("adv_store") or previous.get("items") or [],
+                                all_adv + [i for i in unique if i["kind"] == "advisory"], now)
+
+    # Weekly box: hand-written until WEEKLY_AUTO_START, then generated from data each Sunday (ET).
+    # A generated week is rebuilt on its Sunday and frozen after that.
+    sunday = week_sunday(now)
+    auto = sunday.isoformat() >= WEEKLY_AUTO_START
+    sample = not auto and os.environ.get("THEKADER_WEEKLY_SAMPLE") == "1"
+    week, weekly_text = None, ""
+    if auto:
+        key = (sunday + timedelta(days=7)).isoformat()
+        frozen = os.path.join(WEEKLY_ARCHIVE_SRC, key + ".html")
+        if now.astimezone(ET_ZONE).date() != sunday and os.path.exists(frozen):
+            with open(frozen, encoding="utf-8") as fh:
+                text = fh.read().strip()
+            if text.startswith(AUTO_MARK):
+                weekly_text = text
+        if not weekly_text:
+            week = build_week(sunday, kev_recent, kev_ids, adv_store, mentions)
+    elif sample:
+        week = build_week(sunday, kev_recent, kev_ids, adv_store, mentions)
 
     wanted = [k["cve"] for k in kev] + [r["cve"] for r in trending]
     for i in last24["advisories"]:
         wanted.extend(i["cves"])
+    if week:
+        wanted += [k["cve"] for k in week["kev"]] + [r["cve"] for r in week["trending"]]
+        for i in week["advisories"]:
+            wanted.extend(i["cves"])
     epss = fetch_epss(wanted, previous.get("epss") or {}, fixtures)
+
+    sample_text = ""
+    if auto and week:
+        weekly_text = render_week_box(week, epss)
+        check_partial(weekly_text, "generated weekly box")
+    elif sample:
+        sample_text = render_week_box(week, epss, sample=True)
+        check_partial(sample_text, "sample weekly box")
+    if not auto:
+        weekly_text = load_weekly()
+    weekly_entries = archive_weekly(weekly_text)
+    front_weekly = sample_text or weekly_text
 
     pt = update_patch_tuesday(load_patch_tuesday(), fixtures, now)
 
     content_hash = hashlib.sha256(
         json.dumps([unique, kev, picked, stamp, script_hash, weekly_entries, trending, epss, pt,
-                    themed, themes_hash, CSS_VERSION],
+                    themed, themes_hash, CSS_VERSION, front_weekly],
                    sort_keys=True).encode()).hexdigest()
     outputs = [INDEX, os.path.join(WEEKLY_DIR, "index.html"), os.path.join(PT_DIR, "index.html"),
                os.path.join(THEME_DIR, "index.html")]
@@ -1530,6 +1744,8 @@ def main(argv):
         "sources": status,
         "items": unique,
         "kev": kev,
+        "kev_recent": kev_recent,
+        "adv_store": adv_store,
         "last24": last24,
         "trending": trending,
         "epss": epss,
@@ -1546,7 +1762,12 @@ def main(argv):
         with open(PT_DATA, "w", encoding="utf-8") as fh:
             json.dump(pt, fh, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
             fh.write("\n")
-    write_page(INDEX, render_index(dict(doc, _pt=pt), now))
+    write_page(INDEX, render_index(dict(doc, _pt=pt, _weekly=re.sub(r"<!--.*?-->", "", front_weekly, flags=re.DOTALL).strip()), now))
+    sample_page = os.path.join(WEEKLY_DIR, "sample.html")
+    if sample_text:
+        write_page(sample_page, render_weekly_page({"key": "sample", "html": sample_text}, year))
+    elif os.path.exists(sample_page):
+        os.remove(sample_page)
     for entry in weekly_entries:
         write_page(os.path.join(WEEKLY_DIR, entry["key"] + ".html"), render_weekly_page(entry, year))
     write_page(os.path.join(WEEKLY_DIR, "index.html"), render_weekly_index(weekly_entries, year))

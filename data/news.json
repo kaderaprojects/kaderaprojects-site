@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T02:13:48Z",
- "hash": "d8ed2ce8903f87a28f1a984967f89cd4ca8e825eac728486e3006daa2270ea40",
+ "updated": "2026-12-30T10:46:18Z",
+ "hash": "dda4b0ab5e71c335135bc3945f3bcd34467a03b6d6765818967659e159935756",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,157 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 5
+   "items": 4
   }
  ],
  "items": [
+  {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T09:16:32Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-30T09:06:43Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-30T09:03:21Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-30T08:22:42Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-30T08:14:11Z",
+   "cves": [],
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-30T07:57:59Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-30T07:23:20Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Companies gave AI agents power they’re struggling to take back",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-30T06:30:40Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Phishers favor free services provided by Google and Cloudflare",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-30T06:00:33Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-30T05:30:31Z",
+   "cves": [],
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-30T05:18:45Z",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "themes": [
+    "data-breaches",
+    "policy"
+   ]
+  },
+  {
+   "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-30T05:00:04Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-30T02:38:42Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
   {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -537,15 +684,6 @@
    ]
   },
   {
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-29T08:22:46Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "Citrix discloses breach, urges customers to rotate credentials",
    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
    "source": "BleepingComputer",
@@ -632,41 +770,6 @@
    ]
   },
   {
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T04:07:44Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T03:48:40Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "edge-devices"
-   ]
-  },
-  {
-   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T03:36:54Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Japan suspends some online services after My Number Portal breach",
    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
    "source": "BleepingComputer",
@@ -675,40 +778,6 @@
    "cves": [],
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-28T21:37:41Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-28T19:59:35Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-28T12:15:22Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "ai-security"
    ]
   },
   {
@@ -727,26 +796,6 @@
    "revision": false
   },
   {
-   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-28T09:57:23Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-28T09:04:53Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "Free open-source scanner finds AWS roles that can make themselves admin",
    "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
    "source": "Help Net Security",
@@ -756,40 +805,6 @@
    "themes": [
     "cloud-saas",
     "supply-chain"
-   ]
-  },
-  {
-   "title": "Companies give AI agents human-level access, often without a key security control",
-   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-28T06:00:46Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
-   "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-28T05:30:31Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "The old data you delete today could be what AI needs tomorrow",
-   "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-28T05:00:31Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
    ]
   },
   {
@@ -822,26 +837,6 @@
    "rating": "Informational",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
-   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-24T06:00:09Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-   "url": "https://isc.sans.edu/diary/rss/33650",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-23T08:24:03Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
@@ -4045,7 +4040,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-29T02:13:48Z",
+  "since": "2026-12-29T10:46:18Z",
   "kev": [
    {
     "cve": "CVE-2026-52728",
@@ -4081,33 +4076,6 @@
     "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
     "date_added": "2026-12-29",
     "due_date": "2027-01-01",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-155261",
-    "vendor": "Rocket Software",
-    "product": "Rocket Terminal Emulator",
-    "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-    "date_added": "2026-12-28",
-    "due_date": "2026-12-31",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-152654",
-    "vendor": "SonicWall",
-    "product": "SMA1000 Appliances",
-    "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "date_added": "2026-12-28",
-    "due_date": "2026-12-31",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-139968",
-    "vendor": "Six Apart",
-    "product": "Movable Type",
-    "name": "Six Apart Movable Type Code Injection Vulnerability",
-    "date_added": "2026-12-28",
-    "due_date": "2026-12-31",
     "ransomware": false
    }
   ],
@@ -4335,6 +4303,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2020-15175",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "published": "2026-12-30T05:18:45Z"
+  },
+  {
    "cve": "CVE-2026-81735",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
@@ -4392,6 +4367,118 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "source": "SecurityWeek",
+   "published": "2026-12-30T09:06:43Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "source": "SecurityWeek",
+   "published": "2026-12-30T09:03:21Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "published": "2026-12-30T08:22:42Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T08:14:11Z",
+   "themes": [
+    "edge-devices",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "source": "The Hacker News",
+   "published": "2026-12-30T07:57:59Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "source": "SecurityWeek",
+   "published": "2026-12-30T07:23:20Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "title": "Companies gave AI agents power they’re struggling to take back",
+   "source": "Help Net Security",
+   "published": "2026-12-30T06:30:40Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+   "title": "Phishers favor free services provided by Google and Cloudflare",
+   "source": "Help Net Security",
+   "published": "2026-12-30T06:00:33Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+   "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+   "source": "Help Net Security",
+   "published": "2026-12-30T05:30:31Z",
+   "themes": [
+    "supply-chain"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "source": "The Hacker News",
+   "published": "2026-12-30T05:18:45Z",
+   "themes": [
+    "data-breaches",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+   "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+   "source": "Help Net Security",
+   "published": "2026-12-30T05:00:04Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "source": "The Hacker News",
+   "published": "2026-12-30T02:38:42Z",
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
    "title": "PaperCut patches seven flaws exploited in zero-day attacks",

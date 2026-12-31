@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T00:28:42Z",
- "hash": "3edbab974e0c8909716c443954c1438b83253d45eb196a3356fcd06eda0f4caa",
+ "updated": "2026-12-31T10:57:08Z",
+ "hash": "8a3679ceddc1ca1d7a96d449a2fd450220ff91684db3b5b339037058a9cefdc4",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,175 @@
   }
  ],
  "items": [
+  {
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-31T10:47:21Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-31T10:30:44Z",
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-31T10:11:07Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T08:51:31Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T08:48:35Z",
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T08:34:19Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-31T08:33:19Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-31T08:15:23Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Chicane: Open-source deception proxy for AI attackers",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-31T06:00:49Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "The identity security blind spots attackers are counting on",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-31T05:30:46Z",
+   "cves": [],
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-31T05:00:21Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T02:17:50Z",
+   "cves": [],
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T01:18:44Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T01:14:13Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-31T00:00:00Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -234,17 +403,6 @@
    "themes": [
     "identity",
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Slovakia confirms cyberattack on government systems",
-   "url": "https://therecord.media/slovakia-cyberattack-government-office",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-30T13:15:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
    ]
   },
   {
@@ -500,39 +658,6 @@
    "themes": []
   },
   {
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T16:11:48Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T16:11:45Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T16:07:53Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
    "source": "Microsoft MSRC",
@@ -646,74 +771,6 @@
    "themes": []
   },
   {
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T15:00:16Z",
-   "cves": [],
-   "themes": [
-    "ai-security",
-    "data-breaches"
-   ]
-  },
-  {
-   "title": "CISO Conversations: James Blake, CISO of CISOs",
-   "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-29T13:02:30Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Red Hat Investigating Ansible Galaxy Hack",
-   "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-29T13:00:19Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T12:46:39Z",
-   "cves": [
-    "CVE-2026-157642"
-   ],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T12:31:15Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "A Defensive Framework to Mitigate Agentic Attacks",
-   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-29T12:15:11Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -737,29 +794,6 @@
    "published": "2026-12-29T11:22:43Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-29T10:50:00Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
-    "cloud-saas"
-   ]
-  },
-  {
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "source": "SecurityWeek",
-   "kind": "news",
-   "published": "2026-12-29T10:25:43Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
   },
   {
    "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
@@ -793,24 +827,6 @@
    "themes": []
   },
   {
-   "title": "Automation overtakes humans in responding to high-impact security incidents",
-   "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-29T05:30:17Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Most public safety workers worry about colleagues snooping in sensitive records",
-   "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-29T05:00:33Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "source": "CISA",
@@ -824,18 +840,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Free open-source scanner finds AWS roles that can make themselves admin",
-   "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
-   "source": "Help Net Security",
-   "kind": "news",
-   "published": "2026-12-28T06:30:17Z",
-   "cves": [],
-   "themes": [
-    "cloud-saas",
-    "supply-chain"
-   ]
   },
   {
    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
@@ -927,13 +931,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0340"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -953,13 +957,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1183,13 +1187,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0334"
+    "CVE-2026-0333"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -4156,7 +4160,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-30T00:28:42Z",
+  "since": "2026-12-30T10:57:08Z",
   "kev": [
    {
     "cve": "CVE-2026-94182",
@@ -4228,42 +4232,6 @@
     "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
     "date_added": "2026-12-30",
     "due_date": "2027-01-02",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-52728",
-    "vendor": "pluginsGLPI",
-    "product": "GenericObject",
-    "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-    "date_added": "2026-12-29",
-    "due_date": "2027-01-01",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-161211",
-    "vendor": "Validator",
-    "product": "Nu.Validator",
-    "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-    "date_added": "2026-12-29",
-    "due_date": "2027-01-01",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-149358",
-    "vendor": "CAREL",
-    "product": "boss Supervisors",
-    "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-    "date_added": "2026-12-29",
-    "due_date": "2027-01-01",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2020-15175",
-    "vendor": "GLPI Project / Teclib",
-    "product": "GLPI",
-    "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-    "date_added": "2026-12-29",
-    "due_date": "2027-01-01",
     "ransomware": false
    }
   ],
@@ -4491,6 +4459,20 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-149566",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "published": "2026-12-31T10:30:44Z"
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "published": "2026-12-31T08:48:35Z"
+  },
+  {
    "cve": "CVE-2026-19490",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
@@ -4569,6 +4551,127 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "source": "SecurityWeek",
+   "published": "2026-12-31T10:47:21Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "source": "SecurityWeek",
+   "published": "2026-12-31T10:30:44Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "source": "SecurityWeek",
+   "published": "2026-12-31T10:11:07Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "source": "The Hacker News",
+   "published": "2026-12-31T08:51:31Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "source": "The Hacker News",
+   "published": "2026-12-31T08:48:35Z",
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "source": "SecurityWeek",
+   "published": "2026-12-31T08:33:19Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T08:15:23Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+   "title": "Chicane: Open-source deception proxy for AI attackers",
+   "source": "Help Net Security",
+   "published": "2026-12-31T06:00:49Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+   "title": "The identity security blind spots attackers are counting on",
+   "source": "Help Net Security",
+   "published": "2026-12-31T05:30:46Z",
+   "themes": [
+    "identity"
+   ]
+  },
+  {
+   "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+   "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+   "source": "Help Net Security",
+   "published": "2026-12-31T05:00:21Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "source": "The Hacker News",
+   "published": "2026-12-31T02:17:50Z",
+   "themes": [
+    "policy",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "source": "The Hacker News",
+   "published": "2026-12-31T01:18:44Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "source": "The Hacker News",
+   "published": "2026-12-31T01:14:13Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -11143,53 +11246,6 @@
    "published": "2026-12-01T12:36:27Z",
    "themes": [
     "supply-chain"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "source": "The Hacker News",
-   "published": "2026-12-01T10:23:27Z",
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-   "source": "The Hacker News",
-   "published": "2026-12-01T07:38:25Z",
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "source": "The Hacker News",
-   "published": "2026-12-01T06:26:48Z",
-   "themes": [
-    "ai-security",
-    "data-breaches"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "source": "The Hacker News",
-   "published": "2026-12-01T06:20:22Z",
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-   "source": "The Hacker News",
-   "published": "2026-12-01T05:27:31Z",
-   "themes": [
-    "ai-security"
    ]
   }
  ],

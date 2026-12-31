@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T10:57:08Z",
- "hash": "8a3679ceddc1ca1d7a96d449a2fd450220ff91684db3b5b339037058a9cefdc4",
+ "updated": "2026-12-31T18:47:05Z",
+ "hash": "fb525002ea2053f7bfa1999b52fdec8b6225b8582931039f216f28248ebfaf28",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,129 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 5
+   "items": 6
   }
  ],
  "items": [
+  {
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-31T16:14:11Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-31T15:49:47Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T15:17:26Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-31T14:45:30Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-31T14:37:00Z",
+   "cves": [],
+   "themes": [
+    "ransomware",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-31T14:15:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-31T13:15:00Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "url": "https://isc.sans.edu/diary/rss/33664",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2026-12-31T12:39:55Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA",
+   "kind": "advisory",
+   "published": "2026-12-31T12:00:00Z",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "rating": "",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-31T11:54:01Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-31T11:00:00Z",
+   "cves": [],
+   "themes": []
+  },
   {
    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
    "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
@@ -158,7 +277,7 @@
    ]
   },
   {
-   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "source": "BleepingComputer",
    "kind": "news",
@@ -237,15 +356,6 @@
    ]
   },
   {
-   "title": "European banks shut off online services as cyberattacks surge",
-   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-31T00:00:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "source": "BleepingComputer",
@@ -264,37 +374,6 @@
    "published": "2026-12-30T22:00:00Z",
    "cves": [],
    "themes": []
-  },
-  {
-   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-   "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-30T20:52:00Z",
-   "cves": [],
-   "themes": []
-  },
-  {
-   "title": "Rhode Island cancels New Year court dates after cyberattack",
-   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-30T19:55:00Z",
-   "cves": [],
-   "themes": [
-    "policy"
-   ]
-  },
-  {
-   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-30T18:30:00Z",
-   "cves": [],
-   "themes": [
-    "ransomware"
-   ]
   },
   {
    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
@@ -567,20 +646,6 @@
    ]
   },
   {
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-30T05:18:45Z",
-   "cves": [
-    "CVE-2020-15175"
-   ],
-   "themes": [
-    "data-breaches",
-    "policy"
-   ]
-  },
-  {
    "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
    "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
    "source": "Help Net Security",
@@ -589,18 +654,6 @@
    "cves": [],
    "themes": [
     "ai-security"
-   ]
-  },
-  {
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-30T02:38:42Z",
-   "cves": [],
-   "themes": [
-    "identity",
-    "data-breaches"
    ]
   },
   {
@@ -613,31 +666,6 @@
    "themes": []
   },
   {
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T20:36:45Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T19:17:32Z",
-   "cves": [
-    "CVE-2026-81735"
-   ],
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
    "source": "SecurityWeek",
@@ -647,15 +675,6 @@
    "themes": [
     "ai-security"
    ]
-  },
-  {
-   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-29T16:32:43Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
@@ -873,19 +892,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -894,6 +900,19 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -931,19 +950,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -964,6 +970,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1042,19 +1061,6 @@
     "CVE-2026-140328",
     "CVE-2026-140438",
     "CVE-2026-140439"
-   ],
-   "rating": "",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "Crebri Technologies ERP",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-   "source": "CISA",
-   "kind": "advisory",
-   "published": "2026-12-17T12:00:00Z",
-   "cves": [
-    "CVE-2026-147536"
    ],
    "rating": "",
    "cvss": "",
@@ -1375,6 +1381,15 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-31",
+   "due_date": "2027-01-03",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-94182",
    "vendor": "PaperCut",
@@ -1725,18 +1740,18 @@
    "date_added": "2026-12-16",
    "due_date": "2026-12-19",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-142383",
-   "vendor": "Fortinet",
-   "product": "FortiWeb",
-   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "date_added": "2026-12-16",
-   "due_date": "2026-12-19",
-   "ransomware": false
   }
  ],
  "kev_recent": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-31",
+   "due_date": "2027-01-03",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-94182",
    "vendor": "PaperCut",
@@ -4160,8 +4175,17 @@
   }
  ],
  "last24": {
-  "since": "2026-12-30T10:57:08Z",
+  "since": "2026-12-30T18:47:05Z",
   "kev": [
+   {
+    "cve": "CVE-2026-160777",
+    "vendor": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-31",
+    "due_date": "2027-01-03",
+    "ransomware": false
+   },
    {
     "cve": "CVE-2026-94182",
     "vendor": "PaperCut",
@@ -4257,204 +4281,204 @@
  ],
  "epss": {
   "CVE-2026-94182": {
-   "epss": 0.0076,
-   "percentile": 0.5711,
-   "date": "2026-12-30"
+   "epss": 0.01693,
+   "percentile": 0.78588,
+   "date": "2026-12-31"
   },
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96024,
-   "date": "2026-12-30"
+   "percentile": 0.96028,
+   "date": "2026-12-31"
   },
   "CVE-2026-81735": {
    "epss": 0.00558,
-   "percentile": 0.47802,
-   "date": "2026-12-30"
+   "percentile": 0.47788,
+   "date": "2026-12-31"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77742,
-   "date": "2026-12-30"
+   "percentile": 0.77754,
+   "date": "2026-12-31"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74903,
-   "date": "2026-12-30"
+   "percentile": 0.74917,
+   "date": "2026-12-31"
   },
   "CVE-2026-52728": {
    "epss": 0.02113,
-   "percentile": 0.82953,
-   "date": "2026-12-30"
+   "percentile": 0.82962,
+   "date": "2026-12-31"
   },
   "CVE-2026-41225": {
    "epss": 0.00879,
-   "percentile": 0.61004,
-   "date": "2026-12-30"
+   "percentile": 0.61013,
+   "date": "2026-12-31"
   },
   "CVE-2026-161211": {
    "epss": 0.06258,
-   "percentile": 0.9396,
-   "date": "2026-12-30"
+   "percentile": 0.93966,
+   "date": "2026-12-31"
+  },
+  "CVE-2026-160777": {
+   "epss": 0.01446,
+   "percentile": 0.74947,
+   "date": "2026-12-31"
   },
   "CVE-2026-160619": {
-   "epss": 0.01479,
-   "percentile": 0.75516,
-   "date": "2026-12-30"
+   "epss": 0.03891,
+   "percentile": 0.90877,
+   "date": "2026-12-31"
   },
   "CVE-2026-160618": {
-   "epss": 0.00613,
-   "percentile": 0.5077,
-   "date": "2026-12-30"
+   "epss": 0.01024,
+   "percentile": 0.65452,
+   "date": "2026-12-31"
   },
   "CVE-2026-160616": {
-   "epss": 0.0054,
-   "percentile": 0.46749,
-   "date": "2026-12-30"
+   "epss": 0.00983,
+   "percentile": 0.6426,
+   "date": "2026-12-31"
   },
   "CVE-2026-156442": {
    "epss": 0.02174,
-   "percentile": 0.8344,
-   "date": "2026-12-30"
+   "percentile": 0.8345,
+   "date": "2026-12-31"
   },
   "CVE-2026-156441": {
    "epss": 0.03033,
-   "percentile": 0.88307,
-   "date": "2026-12-30"
+   "percentile": 0.88316,
+   "date": "2026-12-31"
   },
   "CVE-2026-155261": {
    "epss": 0.01601,
-   "percentile": 0.77337,
-   "date": "2026-12-30"
+   "percentile": 0.7735,
+   "date": "2026-12-31"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48447,
-   "date": "2026-12-30"
+   "percentile": 0.48434,
+   "date": "2026-12-31"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88652,
-   "date": "2026-12-30"
+   "percentile": 0.88663,
+   "date": "2026-12-31"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79144,
-   "date": "2026-12-30"
+   "percentile": 0.79157,
+   "date": "2026-12-31"
   },
   "CVE-2026-154269": {
    "epss": 0.23955,
-   "percentile": 0.9796,
-   "date": "2026-12-30"
+   "percentile": 0.97963,
+   "date": "2026-12-31"
   },
   "CVE-2026-152654": {
-   "epss": 0.02702,
-   "percentile": 0.86853,
-   "date": "2026-12-30"
+   "epss": 0.0739,
+   "percentile": 0.94767,
+   "date": "2026-12-31"
   },
   "CVE-2026-152079": {
    "epss": 0.03171,
-   "percentile": 0.88812,
-   "date": "2026-12-30"
+   "percentile": 0.88822,
+   "date": "2026-12-31"
   },
   "CVE-2026-152070": {
    "epss": 0.00916,
-   "percentile": 0.62127,
-   "date": "2026-12-30"
+   "percentile": 0.62139,
+   "date": "2026-12-31"
   },
   "CVE-2026-151754": {
    "epss": 0.07256,
-   "percentile": 0.94683,
-   "date": "2026-12-30"
+   "percentile": 0.94689,
+   "date": "2026-12-31"
   },
   "CVE-2026-149566": {
-   "epss": 0.01263,
-   "percentile": 0.71444,
-   "date": "2026-12-30"
+   "epss": 0.02206,
+   "percentile": 0.83692,
+   "date": "2026-12-31"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.90757,
-   "date": "2026-12-30"
+   "percentile": 0.90764,
+   "date": "2026-12-31"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73752,
-   "date": "2026-12-30"
+   "percentile": 0.73769,
+   "date": "2026-12-31"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85381,
-   "date": "2026-12-30"
+   "percentile": 0.85391,
+   "date": "2026-12-31"
   },
   "CVE-2026-146859": {
    "epss": 0.0556,
-   "percentile": 0.93304,
-   "date": "2026-12-30"
+   "percentile": 0.93311,
+   "date": "2026-12-31"
   },
   "CVE-2026-146857": {
    "epss": 0.01634,
-   "percentile": 0.7782,
-   "date": "2026-12-30"
+   "percentile": 0.77832,
+   "date": "2026-12-31"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
-   "percentile": 0.9964,
-   "date": "2026-12-30"
+   "percentile": 0.99641,
+   "date": "2026-12-31"
   },
   "CVE-2026-145459": {
    "epss": 0.01835,
-   "percentile": 0.80265,
-   "date": "2026-12-30"
+   "percentile": 0.80275,
+   "date": "2026-12-31"
   },
   "CVE-2026-144980": {
    "epss": 0.01298,
-   "percentile": 0.72168,
-   "date": "2026-12-30"
-  },
-  "CVE-2026-142383": {
-   "epss": 0.78185,
-   "percentile": 0.99594,
-   "date": "2026-12-30"
+   "percentile": 0.72184,
+   "date": "2026-12-31"
   },
   "CVE-2026-139968": {
    "epss": 0.09362,
-   "percentile": 0.95677,
-   "date": "2026-12-30"
+   "percentile": 0.9568,
+   "date": "2026-12-31"
   },
   "CVE-2026-138442": {
    "epss": 0.03327,
-   "percentile": 0.89343,
-   "date": "2026-12-30"
+   "percentile": 0.89353,
+   "date": "2026-12-31"
   },
   "CVE-2026-13403": {
-   "epss": 0.00679,
-   "percentile": 0.54019,
-   "date": "2026-12-30"
+   "epss": 0.0167,
+   "percentile": 0.78287,
+   "date": "2026-12-31"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87665,
-   "date": "2026-12-30"
+   "percentile": 0.87673,
+   "date": "2026-12-31"
   },
   "CVE-2026-125615": {
    "epss": 0.8246,
-   "percentile": 0.99675,
-   "date": "2026-12-30"
+   "percentile": 0.99676,
+   "date": "2026-12-31"
   },
   "CVE-2026-107105": {
-   "epss": 0.00798,
-   "percentile": 0.58412,
-   "date": "2026-12-30"
+   "epss": 0.01399,
+   "percentile": 0.74177,
+   "date": "2026-12-31"
   },
   "CVE-2026-107101": {
-   "epss": 0.00808,
-   "percentile": 0.58717,
-   "date": "2026-12-30"
+   "epss": 0.01346,
+   "percentile": 0.73158,
+   "date": "2026-12-31"
   },
   "CVE-2020-15175": {
    "epss": 0.69753,
-   "percentile": 0.994,
-   "date": "2026-12-30"
+   "percentile": 0.99401,
+   "date": "2026-12-31"
   }
  },
  "mentions": [
@@ -4552,6 +4576,64 @@
  ],
  "themed": [
   {
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T16:14:11Z",
+   "themes": [
+    "ai-security",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T15:49:47Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "source": "The Hacker News",
+   "published": "2026-12-31T15:17:26Z",
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T14:45:30Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "source": "The Record",
+   "published": "2026-12-31T14:37:00Z",
+   "themes": [
+    "ransomware",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "source": "The Hacker News",
+   "published": "2026-12-31T11:54:01Z",
+   "themes": [
+    "supply-chain",
+    "vulnerabilities"
+   ]
+  },
+  {
    "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
    "source": "SecurityWeek",
@@ -4609,7 +4691,7 @@
   },
   {
    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "source": "BleepingComputer",
    "published": "2026-12-31T08:15:23Z",
    "themes": [
@@ -11217,35 +11299,6 @@
    "published": "2026-12-02T06:22:12Z",
    "themes": [
     "ai-security"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "source": "The Hacker News",
-   "published": "2026-12-01T16:31:45Z",
-   "themes": [
-    "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "source": "The Hacker News",
-   "published": "2026-12-01T15:40:23Z",
-   "themes": [
-    "ai-security",
-    "cloud-saas"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "source": "The Hacker News",
-   "published": "2026-12-01T12:36:27Z",
-   "themes": [
-    "supply-chain"
    ]
   }
  ],

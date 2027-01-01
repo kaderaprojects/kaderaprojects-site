@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T00:37:21Z",
- "hash": "72550238bace2c496b5904b56cd9b5b28077f4a120e3bae332b33ec2b1b70d18",
+ "updated": "2027-01-01T11:06:28Z",
+ "hash": "7d1964f82d45a8be21e60b3118e158e796496d628e0ea5710cb300a7056276f9",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,70 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 6
+   "items": 5
   }
  ],
  "items": [
+  {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-01T10:32:44Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-01T07:02:29Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-01T06:54:38Z",
+   "cves": [],
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-01T05:47:13Z",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-01T02:03:26Z",
+   "cves": [],
+   "themes": [
+    "ransomware",
+    "data-breaches"
+   ]
+  },
   {
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
@@ -356,17 +416,6 @@
    ]
   },
   {
-   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T01:14:13Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "source": "BleepingComputer",
@@ -456,34 +505,6 @@
    ]
   },
   {
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-30T15:18:58Z",
-   "cves": [
-    "CVE-2026-19490"
-   ],
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-30T15:07:26Z",
-   "cves": [
-    "CVE-2026-162355"
-   ],
-   "themes": [
-    "edge-devices",
-    "identity"
-   ]
-  },
-  {
    "title": "Apache Software Foundation discloses breach, resets credentials",
    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
    "source": "BleepingComputer",
@@ -536,17 +557,6 @@
    "revision": false
   },
   {
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-30T11:42:48Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
    "source": "BleepingComputer",
@@ -587,17 +597,6 @@
    "themes": [
     "ai-security",
     "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-30T07:57:59Z",
-   "cves": [],
-   "themes": [
-    "identity"
    ]
   },
   {
@@ -871,15 +870,6 @@
    ]
   },
   {
-   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-   "url": "https://isc.sans.edu/diary/rss/33654",
-   "source": "SANS ISC",
-   "kind": "news",
-   "published": "2026-12-25T10:15:10Z",
-   "cves": [],
-   "themes": []
-  },
-  {
    "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
    "source": "Palo Alto Networks",
@@ -949,19 +939,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
@@ -969,6 +946,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0332"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1136,19 +1126,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1158,6 +1135,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -1192,13 +1182,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0333"
+    "CVE-2026-0334"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -4156,7 +4146,7 @@
   }
  ],
  "last24": {
-  "since": "2026-12-31T00:37:21Z",
+  "since": "2026-12-31T11:06:28Z",
   "kev": [
    {
     "cve": "CVE-2026-160777",
@@ -4165,78 +4155,6 @@
     "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
     "date_added": "2026-12-31",
     "due_date": "2027-01-03",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-94182",
-    "vendor": "PaperCut",
-    "product": "PaperCut NG/MF",
-    "name": "PaperCut NG/MF Weak Authentication Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-02",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-160619",
-    "vendor": "PaperCut",
-    "product": "MF",
-    "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-02",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-160618",
-    "vendor": "PaperCut",
-    "product": "NG/MF",
-    "name": "PaperCut MF External Control of File Name or Path Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-13",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-160616",
-    "vendor": "PaperCut",
-    "product": "PaperCut NG/MF",
-    "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-13",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-149566",
-    "vendor": "Broadcom",
-    "product": "VMware vCenter",
-    "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-02",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-13403",
-    "vendor": "Trellix",
-    "product": "Trellix HX Console",
-    "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-02",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-107105",
-    "vendor": "Trellix",
-    "product": "Trellix HX Console",
-    "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-02",
-    "ransomware": false
-   },
-   {
-    "cve": "CVE-2026-107101",
-    "vendor": "Trellix",
-    "product": "Trellix HX Console",
-    "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-    "date_added": "2026-12-30",
-    "due_date": "2027-01-02",
     "ransomware": false
    }
   ],
@@ -4464,6 +4382,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-160777",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "published": "2027-01-01T05:47:13Z"
+  },
+  {
    "cve": "CVE-2026-149566",
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
@@ -4556,6 +4481,54 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "source": "The Hacker News",
+   "published": "2027-01-01T10:32:44Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "source": "The Hacker News",
+   "published": "2027-01-01T07:02:29Z",
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "source": "The Hacker News",
+   "published": "2027-01-01T06:54:38Z",
+   "themes": [
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "source": "The Hacker News",
+   "published": "2027-01-01T05:47:13Z",
+   "themes": [
+    "policy",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "source": "The Hacker News",
+   "published": "2027-01-01T02:03:26Z",
+   "themes": [
+    "ransomware",
+    "data-breaches"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -11278,15 +11251,6 @@
    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
    "source": "The Hacker News",
    "published": "2026-12-02T11:30:00Z",
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "source": "The Hacker News",
-   "published": "2026-12-02T06:22:12Z",
    "themes": [
     "ai-security"
    ]

@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T11:06:28Z",
- "hash": "7d1964f82d45a8be21e60b3118e158e796496d628e0ea5710cb300a7056276f9",
+ "updated": "2027-01-01T18:52:19Z",
+ "hash": "7ddc37dcdad5ba3fff289de81105f3cb6727e5ca35f2cf65367f778d64368cfd",
  "sources": [
   {
    "name": "CISA",
@@ -72,10 +72,54 @@
    "name": "SANS ISC",
    "kind": "news",
    "status": "ok",
-   "items": 5
+   "items": 6
   }
  ],
  "items": [
+  {
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2027-01-01T13:31:39Z",
+   "cves": [],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "url": "https://isc.sans.edu/diary/rss/33666",
+   "source": "SANS ISC",
+   "kind": "news",
+   "published": "2027-01-01T13:20:57Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-01T11:30:00Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-01T11:20:28Z",
+   "cves": [],
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
   {
    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
@@ -393,29 +437,6 @@
    ]
   },
   {
-   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T02:17:50Z",
-   "cves": [],
-   "themes": [
-    "policy",
-    "ai-security"
-   ]
-  },
-  {
-   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T01:18:44Z",
-   "cves": [],
-   "themes": [
-    "data-breaches"
-   ]
-  },
-  {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "source": "BleepingComputer",
@@ -555,15 +576,6 @@
    "rating": "",
    "cvss": "",
    "revision": false
-  },
-  {
-   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-30T09:16:32Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "Oscar Health Data Breaches Impact 8.1 Million People",
@@ -881,6 +893,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -889,19 +914,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -939,13 +951,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0340"
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -965,13 +977,13 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-19T00:20:00Z",
    "cves": [
-    "CVE-2026-0339"
+    "CVE-2026-0340"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1126,19 +1138,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1148,6 +1147,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -1182,13 +1194,13 @@
    ]
   },
   {
-   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "source": "Palo Alto Networks",
    "kind": "advisory",
    "published": "2026-12-09T22:20:00Z",
    "cves": [
-    "CVE-2026-0334"
+    "CVE-2026-0333"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -4115,38 +4127,10 @@
    "cvss": "",
    "products": [],
    "revision": false
-  },
-  {
-   "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-22T16:00:00Z",
-   "cves": [
-    "CVE-2026-96321"
-   ],
-   "rating": "",
-   "cvss": "",
-   "products": [],
-   "revision": true
-  },
-  {
-   "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-22T16:00:00Z",
-   "cves": [
-    "CVE-2026-105537"
-   ],
-   "rating": "",
-   "cvss": "",
-   "products": [],
-   "revision": true
   }
  ],
  "last24": {
-  "since": "2026-12-31T11:06:28Z",
+  "since": "2026-12-31T18:52:19Z",
   "kev": [
    {
     "cve": "CVE-2026-160777",
@@ -4181,203 +4165,203 @@
  "epss": {
   "CVE-2026-94182": {
    "epss": 0.01693,
-   "percentile": 0.78588,
-   "date": "2026-12-31"
+   "percentile": 0.78607,
+   "date": "2027-01-01"
   },
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96028,
-   "date": "2026-12-31"
+   "percentile": 0.96031,
+   "date": "2027-01-01"
   },
   "CVE-2026-81735": {
    "epss": 0.00558,
-   "percentile": 0.47788,
-   "date": "2026-12-31"
+   "percentile": 0.47807,
+   "date": "2027-01-01"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77754,
-   "date": "2026-12-31"
+   "percentile": 0.77774,
+   "date": "2027-01-01"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.74917,
-   "date": "2026-12-31"
+   "percentile": 0.7494,
+   "date": "2027-01-01"
   },
   "CVE-2026-52728": {
    "epss": 0.02113,
-   "percentile": 0.82962,
-   "date": "2026-12-31"
+   "percentile": 0.82976,
+   "date": "2027-01-01"
   },
   "CVE-2026-41225": {
    "epss": 0.00879,
-   "percentile": 0.61013,
-   "date": "2026-12-31"
+   "percentile": 0.61043,
+   "date": "2027-01-01"
   },
   "CVE-2026-161211": {
    "epss": 0.06258,
-   "percentile": 0.93966,
-   "date": "2026-12-31"
+   "percentile": 0.93973,
+   "date": "2027-01-01"
   },
   "CVE-2026-160777": {
-   "epss": 0.01446,
-   "percentile": 0.74947,
-   "date": "2026-12-31"
+   "epss": 0.08548,
+   "percentile": 0.95366,
+   "date": "2027-01-01"
   },
   "CVE-2026-160619": {
    "epss": 0.03891,
-   "percentile": 0.90877,
-   "date": "2026-12-31"
+   "percentile": 0.90886,
+   "date": "2027-01-01"
   },
   "CVE-2026-160618": {
    "epss": 0.01024,
-   "percentile": 0.65452,
-   "date": "2026-12-31"
+   "percentile": 0.6548,
+   "date": "2027-01-01"
   },
   "CVE-2026-160616": {
    "epss": 0.00983,
-   "percentile": 0.6426,
-   "date": "2026-12-31"
+   "percentile": 0.64289,
+   "date": "2027-01-01"
   },
   "CVE-2026-156442": {
    "epss": 0.02174,
-   "percentile": 0.8345,
-   "date": "2026-12-31"
+   "percentile": 0.83464,
+   "date": "2027-01-01"
   },
   "CVE-2026-156441": {
    "epss": 0.03033,
-   "percentile": 0.88316,
-   "date": "2026-12-31"
+   "percentile": 0.88327,
+   "date": "2027-01-01"
   },
   "CVE-2026-155261": {
    "epss": 0.01601,
-   "percentile": 0.7735,
-   "date": "2026-12-31"
+   "percentile": 0.7737,
+   "date": "2027-01-01"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48434,
-   "date": "2026-12-31"
+   "percentile": 0.48453,
+   "date": "2027-01-01"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88663,
-   "date": "2026-12-31"
+   "percentile": 0.88673,
+   "date": "2027-01-01"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79157,
-   "date": "2026-12-31"
+   "percentile": 0.79175,
+   "date": "2027-01-01"
   },
   "CVE-2026-154269": {
    "epss": 0.23955,
-   "percentile": 0.97963,
-   "date": "2026-12-31"
+   "percentile": 0.97965,
+   "date": "2027-01-01"
   },
   "CVE-2026-152654": {
    "epss": 0.0739,
-   "percentile": 0.94767,
-   "date": "2026-12-31"
+   "percentile": 0.94771,
+   "date": "2027-01-01"
   },
   "CVE-2026-152079": {
    "epss": 0.03171,
-   "percentile": 0.88822,
-   "date": "2026-12-31"
+   "percentile": 0.88832,
+   "date": "2027-01-01"
   },
   "CVE-2026-152070": {
    "epss": 0.00916,
-   "percentile": 0.62139,
-   "date": "2026-12-31"
+   "percentile": 0.62169,
+   "date": "2027-01-01"
   },
   "CVE-2026-151754": {
    "epss": 0.07256,
-   "percentile": 0.94689,
-   "date": "2026-12-31"
+   "percentile": 0.94694,
+   "date": "2027-01-01"
   },
   "CVE-2026-149566": {
-   "epss": 0.02206,
-   "percentile": 0.83692,
-   "date": "2026-12-31"
+   "epss": 0.04528,
+   "percentile": 0.92083,
+   "date": "2027-01-01"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.90764,
-   "date": "2026-12-31"
+   "percentile": 0.90773,
+   "date": "2027-01-01"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73769,
-   "date": "2026-12-31"
+   "percentile": 0.73792,
+   "date": "2027-01-01"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85391,
-   "date": "2026-12-31"
+   "percentile": 0.85403,
+   "date": "2027-01-01"
   },
   "CVE-2026-146859": {
    "epss": 0.0556,
-   "percentile": 0.93311,
-   "date": "2026-12-31"
+   "percentile": 0.93317,
+   "date": "2027-01-01"
   },
   "CVE-2026-146857": {
    "epss": 0.01634,
-   "percentile": 0.77832,
-   "date": "2026-12-31"
+   "percentile": 0.77851,
+   "date": "2027-01-01"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
    "percentile": 0.99641,
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "CVE-2026-145459": {
    "epss": 0.01835,
-   "percentile": 0.80275,
-   "date": "2026-12-31"
+   "percentile": 0.80288,
+   "date": "2027-01-01"
   },
   "CVE-2026-144980": {
    "epss": 0.01298,
-   "percentile": 0.72184,
-   "date": "2026-12-31"
+   "percentile": 0.72208,
+   "date": "2027-01-01"
   },
   "CVE-2026-139968": {
-   "epss": 0.09362,
-   "percentile": 0.9568,
-   "date": "2026-12-31"
+   "epss": 0.10898,
+   "percentile": 0.9614,
+   "date": "2027-01-01"
   },
   "CVE-2026-138442": {
    "epss": 0.03327,
-   "percentile": 0.89353,
-   "date": "2026-12-31"
+   "percentile": 0.89363,
+   "date": "2027-01-01"
   },
   "CVE-2026-13403": {
-   "epss": 0.0167,
-   "percentile": 0.78287,
-   "date": "2026-12-31"
+   "epss": 0.03171,
+   "percentile": 0.88833,
+   "date": "2027-01-01"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87673,
-   "date": "2026-12-31"
+   "percentile": 0.87684,
+   "date": "2027-01-01"
   },
   "CVE-2026-125615": {
    "epss": 0.8246,
    "percentile": 0.99676,
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "CVE-2026-107105": {
    "epss": 0.01399,
-   "percentile": 0.74177,
-   "date": "2026-12-31"
+   "percentile": 0.74199,
+   "date": "2027-01-01"
   },
   "CVE-2026-107101": {
    "epss": 0.01346,
-   "percentile": 0.73158,
-   "date": "2026-12-31"
+   "percentile": 0.73184,
+   "date": "2027-01-01"
   },
   "CVE-2020-15175": {
    "epss": 0.69753,
    "percentile": 0.99401,
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   }
  },
  "mentions": [
@@ -4471,16 +4455,38 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
    "published": "2026-12-24T05:48:28Z"
-  },
-  {
-   "cve": "CVE-2026-155101",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "published": "2026-12-23T16:09:00Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "source": "BleepingComputer",
+   "published": "2027-01-01T13:31:39Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:30:00Z",
+   "themes": [
+    "ai-security",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:20:28Z",
+   "themes": [
+    "ai-security",
+    "identity"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
@@ -11207,52 +11213,6 @@
    "themes": [
     "ai-security",
     "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "source": "The Hacker News",
-   "published": "2026-12-02T15:30:43Z",
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "source": "Krebs on Security",
-   "published": "2026-12-02T15:17:48Z",
-   "themes": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "source": "The Hacker News",
-   "published": "2026-12-02T14:57:04Z",
-   "themes": [
-    "edge-devices",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "source": "The Hacker News",
-   "published": "2026-12-02T13:30:23Z",
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "source": "The Hacker News",
-   "published": "2026-12-02T11:30:00Z",
-   "themes": [
-    "ai-security"
    ]
   }
  ],

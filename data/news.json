@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T18:47:05Z",
- "hash": "fb525002ea2053f7bfa1999b52fdec8b6225b8582931039f216f28248ebfaf28",
+ "updated": "2027-01-01T00:37:21Z",
+ "hash": "72550238bace2c496b5904b56cd9b5b28077f4a120e3bae332b33ec2b1b70d18",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-31T20:56:54Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -575,18 +586,6 @@
    "cves": [],
    "themes": [
     "ai-security",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-30T08:14:11Z",
-   "cves": [],
-   "themes": [
-    "edge-devices",
     "vulnerabilities"
    ]
   },
@@ -4154,28 +4153,10 @@
    "cvss": "",
    "products": [],
    "revision": true
-  },
-  {
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "source": "Cisco",
-   "kind": "advisory",
-   "published": "2026-12-21T21:31:42Z",
-   "cves": [
-    "CVE-2026-113425",
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "products": [],
-   "revision": false
   }
  ],
  "last24": {
-  "since": "2026-12-30T18:47:05Z",
+  "since": "2026-12-31T00:37:21Z",
   "kev": [
    {
     "cve": "CVE-2026-160777",
@@ -4575,6 +4556,15 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T20:56:54Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",

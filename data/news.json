@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T10:25:06Z",
- "hash": "776693f056064d4b5b4aee49131017fcda32748f44f03e79d19a0f3ac31bd0a3",
+ "updated": "2027-01-02T17:25:17Z",
+ "hash": "a4364d8957c1abb769b729c77a63e81024ed1c5b75fee8db600fdedba11658fa",
  "sources": [
   {
    "name": "CISA",
@@ -77,14 +77,91 @@
  ],
  "items": [
   {
+   "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+   "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-02T17:10:18Z",
+   "cves": [],
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+   "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2027-01-02T16:04:44Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-02T15:34:53Z",
+   "cves": [],
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2027-01-02T15:11:21Z",
+   "cves": [],
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-02T12:30:52Z",
+   "cves": [],
+   "themes": [
+    "cloud-saas"
+   ]
+  },
+  {
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-02T12:25:16Z",
+   "cves": [],
+   "themes": []
+  },
+  {
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-02T12:00:38Z",
+   "cves": [],
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
+  {
    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "source": "The Hacker News",
    "kind": "news",
    "published": "2027-01-02T01:52:58Z",
-   "cves": [
-    "CVE-2026-132519"
-   ],
+   "cves": [],
    "themes": [
     "vulnerabilities"
    ]
@@ -182,18 +259,6 @@
    ]
   },
   {
-   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2027-01-01T02:03:26Z",
-   "cves": [],
-   "themes": [
-    "ransomware",
-    "data-breaches"
-   ]
-  },
-  {
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
    "source": "BleepingComputer",
@@ -225,18 +290,6 @@
    "cves": [],
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T15:17:26Z",
-   "cves": [],
-   "themes": [
-    "data-breaches",
-    "vulnerabilities"
    ]
   },
   {
@@ -303,18 +356,6 @@
    "revision": false
   },
   {
-   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T11:54:01Z",
-   "cves": [],
-   "themes": [
-    "supply-chain",
-    "vulnerabilities"
-   ]
-  },
-  {
    "title": "European banks shut off online services as cyberattacks surge",
    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
    "source": "The Record",
@@ -356,31 +397,6 @@
    "cves": [],
    "themes": [
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T08:51:31Z",
-   "cves": [],
-   "themes": [
-    "ai-security"
-   ]
-  },
-  {
-   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T08:48:35Z",
-   "cves": [
-    "CVE-2026-107101"
-   ],
-   "themes": [
-    "policy",
-    "vulnerabilities"
    ]
   },
   {
@@ -539,28 +555,6 @@
    "themes": [
     "identity",
     "data-breaches"
-   ]
-  },
-  {
-   "title": "Webinar: Why protecting passwords is no longer enough",
-   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-30T13:10:18Z",
-   "cves": [],
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-   "source": "BleepingComputer",
-   "kind": "news",
-   "published": "2026-12-30T12:51:52Z",
-   "cves": [],
-   "themes": [
-    "vulnerabilities"
    ]
   },
   {
@@ -897,6 +891,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -905,19 +912,6 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -955,6 +949,19 @@
    "revision": false
   },
   {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -975,19 +982,6 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -4074,38 +4068,10 @@
    "cvss": "",
    "products": [],
    "revision": false
-  },
-  {
-   "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-23T16:00:00Z",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "rating": "",
-   "cvss": "",
-   "products": [],
-   "revision": true
-  },
-  {
-   "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
-   "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
-   "source": "Microsoft MSRC",
-   "kind": "advisory",
-   "published": "2026-12-23T16:00:00Z",
-   "cves": [
-    "CVE-2026-126983"
-   ],
-   "rating": "",
-   "cvss": "",
-   "products": [],
-   "revision": false
   }
  ],
  "last24": {
-  "since": "2027-01-01T10:25:06Z",
+  "since": "2027-01-01T17:25:17Z",
   "kev": [],
   "advisories": [],
   "more": 0
@@ -4130,203 +4096,208 @@
  "epss": {
   "CVE-2026-94182": {
    "epss": 0.01693,
-   "percentile": 0.78607,
-   "date": "2027-01-01"
+   "percentile": 0.78614,
+   "date": "2027-01-02"
   },
   "CVE-2026-86934": {
    "epss": 0.10487,
-   "percentile": 0.96031,
-   "date": "2027-01-01"
+   "percentile": 0.96033,
+   "date": "2027-01-02"
   },
   "CVE-2026-81735": {
    "epss": 0.00558,
-   "percentile": 0.47807,
-   "date": "2027-01-01"
+   "percentile": 0.47809,
+   "date": "2027-01-02"
   },
   "CVE-2026-58073": {
    "epss": 0.0163,
-   "percentile": 0.77774,
-   "date": "2027-01-01"
+   "percentile": 0.77784,
+   "date": "2027-01-02"
   },
   "CVE-2026-58072": {
    "epss": 0.01444,
-   "percentile": 0.7494,
-   "date": "2027-01-01"
+   "percentile": 0.74952,
+   "date": "2027-01-02"
   },
   "CVE-2026-52728": {
-   "epss": 0.02113,
-   "percentile": 0.82976,
-   "date": "2027-01-01"
+   "epss": 0.02401,
+   "percentile": 0.85093,
+   "date": "2027-01-02"
   },
   "CVE-2026-41225": {
    "epss": 0.00879,
-   "percentile": 0.61043,
-   "date": "2027-01-01"
+   "percentile": 0.61048,
+   "date": "2027-01-02"
   },
   "CVE-2026-161211": {
-   "epss": 0.06258,
-   "percentile": 0.93973,
-   "date": "2027-01-01"
+   "epss": 0.06489,
+   "percentile": 0.94158,
+   "date": "2027-01-02"
   },
   "CVE-2026-160777": {
    "epss": 0.08548,
-   "percentile": 0.95366,
-   "date": "2027-01-01"
+   "percentile": 0.95368,
+   "date": "2027-01-02"
   },
   "CVE-2026-160619": {
    "epss": 0.03891,
-   "percentile": 0.90886,
-   "date": "2027-01-01"
+   "percentile": 0.90891,
+   "date": "2027-01-02"
   },
   "CVE-2026-160618": {
    "epss": 0.01024,
-   "percentile": 0.6548,
-   "date": "2027-01-01"
+   "percentile": 0.6549,
+   "date": "2027-01-02"
   },
   "CVE-2026-160616": {
    "epss": 0.00983,
-   "percentile": 0.64289,
-   "date": "2027-01-01"
+   "percentile": 0.64295,
+   "date": "2027-01-02"
   },
   "CVE-2026-156442": {
    "epss": 0.02174,
-   "percentile": 0.83464,
-   "date": "2027-01-01"
+   "percentile": 0.83471,
+   "date": "2027-01-02"
   },
   "CVE-2026-156441": {
    "epss": 0.03033,
-   "percentile": 0.88327,
-   "date": "2027-01-01"
+   "percentile": 0.88332,
+   "date": "2027-01-02"
   },
   "CVE-2026-155261": {
    "epss": 0.01601,
-   "percentile": 0.7737,
-   "date": "2027-01-01"
+   "percentile": 0.77381,
+   "date": "2027-01-02"
   },
   "CVE-2026-155117": {
    "epss": 0.0057,
-   "percentile": 0.48453,
-   "date": "2027-01-01"
+   "percentile": 0.48455,
+   "date": "2027-01-02"
   },
   "CVE-2026-155112": {
    "epss": 0.03128,
-   "percentile": 0.88673,
-   "date": "2027-01-01"
+   "percentile": 0.88678,
+   "date": "2027-01-02"
   },
   "CVE-2026-155111": {
    "epss": 0.01739,
-   "percentile": 0.79175,
-   "date": "2027-01-01"
+   "percentile": 0.79183,
+   "date": "2027-01-02"
   },
   "CVE-2026-154269": {
    "epss": 0.23955,
-   "percentile": 0.97965,
-   "date": "2027-01-01"
+   "percentile": 0.97966,
+   "date": "2027-01-02"
   },
   "CVE-2026-152654": {
    "epss": 0.0739,
-   "percentile": 0.94771,
-   "date": "2027-01-01"
+   "percentile": 0.94774,
+   "date": "2027-01-02"
   },
   "CVE-2026-152079": {
    "epss": 0.03171,
-   "percentile": 0.88832,
-   "date": "2027-01-01"
+   "percentile": 0.88837,
+   "date": "2027-01-02"
   },
   "CVE-2026-152070": {
    "epss": 0.00916,
-   "percentile": 0.62169,
-   "date": "2027-01-01"
+   "percentile": 0.62178,
+   "date": "2027-01-02"
   },
   "CVE-2026-151754": {
    "epss": 0.07256,
-   "percentile": 0.94694,
-   "date": "2027-01-01"
+   "percentile": 0.94696,
+   "date": "2027-01-02"
   },
   "CVE-2026-149566": {
    "epss": 0.04528,
-   "percentile": 0.92083,
-   "date": "2027-01-01"
+   "percentile": 0.92086,
+   "date": "2027-01-02"
+  },
+  "CVE-2026-149358": {
+   "epss": 0.02265,
+   "percentile": 0.84124,
+   "date": "2027-01-02"
   },
   "CVE-2026-146888": {
    "epss": 0.03843,
-   "percentile": 0.90773,
-   "date": "2027-01-01"
+   "percentile": 0.90779,
+   "date": "2027-01-02"
   },
   "CVE-2026-146879": {
    "epss": 0.01376,
-   "percentile": 0.73792,
-   "date": "2027-01-01"
+   "percentile": 0.73802,
+   "date": "2027-01-02"
   },
   "CVE-2026-146868": {
    "epss": 0.02451,
-   "percentile": 0.85403,
-   "date": "2027-01-01"
+   "percentile": 0.8541,
+   "date": "2027-01-02"
   },
   "CVE-2026-146859": {
    "epss": 0.0556,
-   "percentile": 0.93317,
-   "date": "2027-01-01"
+   "percentile": 0.93321,
+   "date": "2027-01-02"
   },
   "CVE-2026-146857": {
    "epss": 0.01634,
-   "percentile": 0.77851,
-   "date": "2027-01-01"
+   "percentile": 0.77861,
+   "date": "2027-01-02"
   },
   "CVE-2026-145705": {
    "epss": 0.80786,
-   "percentile": 0.99641,
-   "date": "2027-01-01"
+   "percentile": 0.99642,
+   "date": "2027-01-02"
   },
   "CVE-2026-145459": {
    "epss": 0.01835,
-   "percentile": 0.80288,
-   "date": "2027-01-01"
+   "percentile": 0.80296,
+   "date": "2027-01-02"
   },
   "CVE-2026-144980": {
    "epss": 0.01298,
-   "percentile": 0.72208,
-   "date": "2027-01-01"
+   "percentile": 0.7222,
+   "date": "2027-01-02"
   },
   "CVE-2026-139968": {
    "epss": 0.10898,
-   "percentile": 0.9614,
-   "date": "2027-01-01"
+   "percentile": 0.96142,
+   "date": "2027-01-02"
   },
   "CVE-2026-138442": {
-   "epss": 0.03327,
-   "percentile": 0.89363,
-   "date": "2027-01-01"
+   "epss": 0.08344,
+   "percentile": 0.95273,
+   "date": "2027-01-02"
   },
   "CVE-2026-13403": {
    "epss": 0.03171,
-   "percentile": 0.88833,
-   "date": "2027-01-01"
+   "percentile": 0.88839,
+   "date": "2027-01-02"
   },
   "CVE-2026-133146": {
    "epss": 0.02874,
-   "percentile": 0.87684,
-   "date": "2027-01-01"
+   "percentile": 0.87691,
+   "date": "2027-01-02"
   },
   "CVE-2026-125615": {
    "epss": 0.8246,
    "percentile": 0.99676,
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   "CVE-2026-107105": {
    "epss": 0.01399,
-   "percentile": 0.74199,
-   "date": "2027-01-01"
+   "percentile": 0.7421,
+   "date": "2027-01-02"
   },
   "CVE-2026-107101": {
    "epss": 0.01346,
-   "percentile": 0.73184,
-   "date": "2027-01-01"
+   "percentile": 0.73194,
+   "date": "2027-01-02"
   },
   "CVE-2020-15175": {
-   "epss": 0.69753,
-   "percentile": 0.99401,
-   "date": "2027-01-01"
+   "epss": 0.70535,
+   "percentile": 0.99421,
+   "date": "2027-01-02"
   }
  },
  "mentions": [
@@ -4416,6 +4387,64 @@
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+   "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+   "source": "The Hacker News",
+   "published": "2027-01-02T17:10:18Z",
+   "themes": [
+    "supply-chain",
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+   "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+   "source": "BleepingComputer",
+   "published": "2027-01-02T16:04:44Z",
+   "themes": [
+    "identity",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+   "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "source": "The Hacker News",
+   "published": "2027-01-02T15:34:53Z",
+   "themes": [
+    "identity",
+    "data-breaches"
+   ]
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "source": "BleepingComputer",
+   "published": "2027-01-02T15:11:21Z",
+   "themes": [
+    "ai-security"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "source": "The Hacker News",
+   "published": "2027-01-02T12:30:52Z",
+   "themes": [
+    "cloud-saas"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "source": "The Hacker News",
+   "published": "2027-01-02T12:00:38Z",
+   "themes": [
+    "data-breaches",
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -11073,53 +11102,6 @@
    "published": "2026-12-03T17:43:10Z",
    "themes": [
     "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "source": "The Hacker News",
-   "published": "2026-12-03T17:24:41Z",
-   "themes": [
-    "supply-chain"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "source": "The Hacker News",
-   "published": "2026-12-03T17:04:49Z",
-   "themes": [
-    "supply-chain",
-    "ai-security"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "source": "The Hacker News",
-   "published": "2026-12-03T14:13:09Z",
-   "themes": [
-    "identity"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "source": "The Hacker News",
-   "published": "2026-12-03T12:34:55Z",
-   "themes": [
-    "identity",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "title": "Patches Take Weeks, Here's What to Do Until Then",
-   "source": "The Hacker News",
-   "published": "2026-12-03T12:03:32Z",
-   "themes": [
     "vulnerabilities"
    ]
   }

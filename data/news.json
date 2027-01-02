@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T00:43:45Z",
- "hash": "a3ea60ebe3e789dd448abca7550372f9a1d88add56252b54d886220b634016a2",
+ "updated": "2027-01-02T10:25:06Z",
+ "hash": "776693f056064d4b5b4aee49131017fcda32748f44f03e79d19a0f3ac31bd0a3",
  "sources": [
   {
    "name": "CISA",
@@ -76,6 +76,19 @@
   }
  ],
  "items": [
+  {
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2027-01-02T01:52:58Z",
+   "cves": [
+    "CVE-2026-132519"
+   ],
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
@@ -369,15 +382,6 @@
     "policy",
     "vulnerabilities"
    ]
-  },
-  {
-   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-12-31T08:34:19Z",
-   "cves": [],
-   "themes": []
   },
   {
    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
@@ -893,19 +897,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "source": "Palo Alto Networks",
@@ -914,6 +905,19 @@
    "cves": [
     "CVE-2026-109618",
     "CVE-2026-109619"
+   ],
+   "rating": "Critical",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-23T00:00:00Z",
+   "cves": [
+    "CVE-2026-111497"
    ],
    "rating": "Critical",
    "cvss": "",
@@ -1138,19 +1142,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "rating": "High",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
    "source": "Palo Alto Networks",
@@ -1160,6 +1151,19 @@
     "CVE-2026-0343"
    ],
    "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "rating": "High",
    "cvss": "",
    "revision": false
   },
@@ -4101,18 +4105,8 @@
   }
  ],
  "last24": {
-  "since": "2027-01-01T00:43:45Z",
-  "kev": [
-   {
-    "cve": "CVE-2026-160777",
-    "vendor": "Halo Service Solutions",
-    "product": "HaloPSA",
-    "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "date_added": "2026-12-31",
-    "due_date": "2027-01-03",
-    "ransomware": false
-   }
-  ],
+  "since": "2027-01-01T10:25:06Z",
+  "kev": [],
   "advisories": [],
   "more": 0
  },
@@ -4337,6 +4331,13 @@
  },
  "mentions": [
   {
+   "cve": "CVE-2026-132519",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "published": "2027-01-02T01:52:58Z"
+  },
+  {
    "cve": "CVE-2026-160777",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -4412,23 +4413,18 @@
    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
    "published": "2026-12-25T06:53:34Z"
-  },
-  {
-   "cve": "CVE-2026-107101",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "published": "2026-12-24T09:24:16Z"
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "published": "2026-12-24T05:48:28Z"
   }
  ],
  "themed": [
+  {
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "source": "The Hacker News",
+   "published": "2027-01-02T01:52:58Z",
+   "themes": [
+    "vulnerabilities"
+   ]
+  },
   {
    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -11124,45 +11120,6 @@
    "source": "The Hacker News",
    "published": "2026-12-03T12:03:32Z",
    "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "source": "The Hacker News",
-   "published": "2026-12-03T09:33:45Z",
-   "themes": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "source": "The Hacker News",
-   "published": "2026-12-03T08:56:46Z",
-   "themes": [
-    "data-breaches",
-    "ai-security"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "source": "The Hacker News",
-   "published": "2026-12-03T07:03:36Z",
-   "themes": [
-    "policy",
-    "ai-security"
-   ]
-  },
-  {
-   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "source": "The Hacker News",
-   "published": "2026-12-03T06:44:42Z",
-   "themes": [
-    "supply-chain",
     "vulnerabilities"
    ]
   }

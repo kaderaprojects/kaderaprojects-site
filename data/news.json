@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T18:52:19Z",
- "hash": "7ddc37dcdad5ba3fff289de81105f3cb6727e5ca35f2cf65367f778d64368cfd",
+ "updated": "2027-01-02T00:43:45Z",
+ "hash": "a3ea60ebe3e789dd448abca7550372f9a1d88add56252b54d886220b634016a2",
  "sources": [
   {
    "name": "CISA",
@@ -951,19 +951,6 @@
    "revision": false
   },
   {
-   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-19T00:20:00Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "source": "Palo Alto Networks",
@@ -984,6 +971,19 @@
    "published": "2026-12-19T00:20:00Z",
    "cves": [
     "CVE-2026-0340"
+   ],
+   "rating": "Medium",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-19T00:20:00Z",
+   "cves": [
+    "CVE-2026-0339"
    ],
    "rating": "Medium",
    "cvss": "",
@@ -1138,19 +1138,6 @@
    "products": []
   },
   {
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-14T04:45:00Z",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "rating": "Medium",
-   "cvss": "",
-   "revision": false
-  },
-  {
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
    "source": "Palo Alto Networks",
@@ -1160,6 +1147,19 @@
     "CVE-2026-0342"
    ],
    "rating": "High",
+   "cvss": "",
+   "revision": false
+  },
+  {
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "Palo Alto Networks",
+   "kind": "advisory",
+   "published": "2026-12-14T04:45:00Z",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "rating": "Medium",
    "cvss": "",
    "revision": false
   },
@@ -4098,39 +4098,10 @@
    "cvss": "",
    "products": [],
    "revision": false
-  },
-  {
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "products": [],
-   "revision": false
-  },
-  {
-   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
-   "source": "Palo Alto Networks",
-   "kind": "advisory",
-   "published": "2026-12-23T00:00:00Z",
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "rating": "Critical",
-   "cvss": "",
-   "products": [],
-   "revision": false
   }
  ],
  "last24": {
-  "since": "2026-12-31T18:52:19Z",
+  "since": "2027-01-01T00:43:45Z",
   "kev": [
    {
     "cve": "CVE-2026-160777",
@@ -11192,26 +11163,6 @@
    "published": "2026-12-03T06:44:42Z",
    "themes": [
     "supply-chain",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "url": "https://isc.sans.edu/diary/rss/33570",
-   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "source": "SANS ISC",
-   "published": "2026-12-02T20:15:39Z",
-   "themes": [
-    "ai-security",
-    "identity"
-   ]
-  },
-  {
-   "url": "https://isc.sans.edu/diary/rss/33562",
-   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "source": "SANS ISC",
-   "published": "2026-12-02T19:03:55Z",
-   "themes": [
-    "ai-security",
     "vulnerabilities"
    ]
   }
